@@ -31,7 +31,6 @@ original graphic, the size and/or position of the filter may need to be adjusted
 | [setPos](#setpos) |Sets the size of the resulting image.|
 | [setSize](#setsize) |Sets the size of the resulting image.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

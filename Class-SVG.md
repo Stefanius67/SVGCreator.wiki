@@ -49,7 +49,6 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [setSize](#setsize) |Sets the size of the image.|
 | [setViewbox](#setviewbox) |Sets the viewbox for the image.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

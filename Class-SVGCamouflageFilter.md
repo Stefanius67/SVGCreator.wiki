@@ -18,7 +18,6 @@ Inspired by {@link https://css-tricks.com/creating-patterns-with-svg-filters/}
 |:---  |:---         |
 | [__construct](#__construct) |Filter that creates a random 'camouflage' pattern.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addEffect](#addeffect) ||

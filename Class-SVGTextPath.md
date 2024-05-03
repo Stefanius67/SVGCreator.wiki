@@ -29,7 +29,6 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [setSide](#setside) |Sets which side of the path the text should be rendered.|
 | [setTextLength](#settextlength) |Sets the width that the text must fit in.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

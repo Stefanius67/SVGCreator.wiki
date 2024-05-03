@@ -20,7 +20,6 @@ This class is used to add style definitions to the SVG image.
 | [getData](#getdata) ||
 | [setData](#setdata) ||
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

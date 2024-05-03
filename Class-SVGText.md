@@ -41,7 +41,6 @@ path, mask, or filter to <text>, like any other SVG graphics element.
 | [setVAlign](#setvalign) |Sets the vertical alignment of the text.|
 | [shift](#shift) |Shifts the text position relative from a previous text element.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

@@ -22,7 +22,6 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 |:---  |:---         |
 | [__construct](#__construct) |Element to draw a ellipse.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

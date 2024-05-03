@@ -22,7 +22,6 @@ defines the bell-curve.
 |:---  |:---         |
 | [__construct](#__construct) |Blurs the input image by the amount specified in stdDeviation, which defines the bell-curve.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

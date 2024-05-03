@@ -19,7 +19,6 @@ filter to a logical group of elements inside of an image.
 |:---  |:---         |
 | [__construct](#__construct) |Create a group.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

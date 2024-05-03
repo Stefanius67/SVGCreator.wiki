@@ -21,7 +21,6 @@ Uses the of the SVGColorMatrixEffect by setting the type to 'saturate'.
 |:---  |:---         |
 | [__construct](#__construct) |Simple filter that controls the color saturation.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addEffect](#addeffect) ||

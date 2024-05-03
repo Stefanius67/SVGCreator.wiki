@@ -20,7 +20,6 @@ raster image files or other SVG files.
 | [__construct](#__construct) |Element that draws text.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the image is scaled.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

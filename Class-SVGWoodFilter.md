@@ -11,11 +11,11 @@ Currently supported types
 - beech
 - mahogany
 
-![svgwoodfiltertypes](./images/SVGWoodFilterTypes.png
-
-Inspired by {@link https://css-tricks.com/creating-patterns-with-svg-filters/})
+![SVGWoodFilterTypes](./images/SVGWoodFilterTypes.png)
 
 
+**See Also:**
+- <a target="_blank" href="https://css-tricks.com/creating-patterns-with-svg-filters/">https://css-tricks.com/creating-patterns-with-svg-filters/</a> 
 
 
 
@@ -36,7 +36,6 @@ Inspired by {@link https://css-tricks.com/creating-patterns-with-svg-filters/})
 |:---  |:---         |
 | [__construct](#__construct) |Filter that creates a wood texture.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addEffect](#addeffect) ||

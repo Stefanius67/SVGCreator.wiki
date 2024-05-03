@@ -19,7 +19,6 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [__construct](#__construct) |Creates a comment.|
 | [appendToDOM](#appendtodom) |Suppress comments, if the `bPrettyOutput` for the image is not set.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

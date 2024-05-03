@@ -24,7 +24,6 @@ balance or thresholding.
 | [addLinearFunc](#addlinearfunc) |Adds a linear transfer function for the given component.|
 | [addTableFunc](#addtablefunc) |Adds a table transfer function for the given component.|
 |**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||
