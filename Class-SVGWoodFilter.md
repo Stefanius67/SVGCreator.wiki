@@ -11,7 +11,10 @@ Currently supported types
 - beech
 - mahogany
 
-Inspired by {@link https://css-tricks.com/creating-patterns-with-svg-filters/}
+![svgwoodfiltertypes](./images/SVGWoodFilterTypes.png
+
+Inspired by {@link https://css-tricks.com/creating-patterns-with-svg-filters/})
+
 
 
 

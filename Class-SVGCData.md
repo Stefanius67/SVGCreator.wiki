@@ -4,9 +4,9 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ---
 
-### Base class for all SVG elements.
+### Class to create CData elements inside of the SVG image.
 
-
+This class is used to add style definitions to the SVG image.
 
 
 

@@ -8,10 +8,10 @@
 | Class | Description |
 |---    |---          |
 | [SVG](./Class-SVG) | Another package: {@link https://github.com/meyfa/php-svg/tree/main}|
-| [SVGCData](./Class-SVGCData) | Base class for all SVG elements.|
-| [SVGComment](./Class-SVGComment) | Base class for all SVG elements.|
+| [SVGCData](./Class-SVGCData) | Class to create CData elements inside of the SVG image.|
+| [SVGComment](./Class-SVGComment) | Class to insert a comment to the SVG image.|
 | [SVGElement](./Class-SVGElement) | Base class for all SVG elements.|
-| [SVGGroup](./Class-SVGGroup) | Base class for all SVG elements.|
+| [SVGGroup](./Class-SVGGroup) | Class to group multiple elements.|
 | [SVGImage](./Class-SVGImage) | Element that includes other images inside the SVG document. It can display<br />raster image files or other SVG files.|
 
 

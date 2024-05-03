@@ -4,7 +4,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ---
 
-### Base class for all SVG elements.
+### Class to insert a comment to the SVG image.
 
 
 
@@ -16,7 +16,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Initialization of the core element properties.|
+| [__construct](#__construct) |Creates a comment.|
 | [appendToDOM](#appendtodom) |Suppress comments, if the `bPrettyOutput` for the image is not set.|
 |**Inherited methods**| |
 | [__construct](#__construct) |Initialization of the core element properties.|
@@ -58,7 +58,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Methods
 
 ### __construct
-Initialization of the core element properties.
+Creates a comment.
 
 
 ```php

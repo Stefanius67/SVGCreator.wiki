@@ -6,12 +6,18 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ### Container element for several filter effects.
 
-## examples
-{@link https://docs.aspose.com/svg/de/net/drawing-basics/filters-and-gradients/}
+A plain filter has no attributes. The `id` does not necessarily have to be
+set, as each filter automatically receives a unique ID when added to the
+SVG defs by calling `SVG::addFilter()` if not already has been set.
+
+If the result after applying the included effects is more than 10% of the
+original graphic, the size and/or position of the filter may need to be adjusted.
 
 
 **See Also:**
-- [\SKien\SVGCreator\Filter\SVGFilter::__construct()](Class-SVGFilter#__construct)
+- [\SKien\SVGCreator\Filter\SVGFilter::setPos()](Class-SVGFilter#setpos)
+- [\SKien\SVGCreator\Filter\SVGFilter::setSize()](Class-SVGFilter#setsize)
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/filter">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/filter</a> 
 
 
 
@@ -20,7 +26,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Plain filter has no attributes.|
+| [__construct](#__construct) |Creates the container for filter effects.|
 | [addEffect](#addeffect) ||
 | [setPos](#setpos) |Sets the size of the resulting image.|
 | [setSize](#setsize) |Sets the size of the resulting image.|
@@ -64,23 +70,17 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Methods
 
 ### __construct
-Plain filter has no attributes.
+Creates the container for filter effects.
 
 
 ```php
 public SVGFilter::__construct()
 ```
-An `id` does not necessarily have to be set, as each filter automatically
-receives a unique ID when added to the SVG defs if not already has been
-set.
-If the result after applying the included effects is more than 10% of the
-original graphic, the size and/or position may need to be adjusted.
+
 
 
 
 **See Also:**
-- [\SKien\SVGCreator\Filter\SVGFilter::setPos()](Class-SVGFilter#setpos)
-- [\SKien\SVGCreator\Filter\SVGFilter::setSize()](Class-SVGFilter#setsize)
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/filter">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/filter</a> 
 
 [[go to top]](#svgfilter)

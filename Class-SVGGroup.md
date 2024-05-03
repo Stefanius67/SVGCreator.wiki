@@ -4,9 +4,10 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ---
 
-### Base class for all SVG elements.
+### Class to group multiple elements.
 
-
+Grouping elements can be helpful to perform transformations or apply
+filter to a logical group of elements inside of an image.
 
 
 
@@ -16,7 +17,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Initialization of the core element properties.|
+| [__construct](#__construct) |Create a group.|
 |**Inherited methods**| |
 | [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
@@ -57,7 +58,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Methods
 
 ### __construct
-Initialization of the core element properties.
+Create a group.
 
 
 ```php
