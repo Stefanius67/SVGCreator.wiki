@@ -23,6 +23,8 @@ line segments. The last point is connected to the first point.
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Element that creates  a closed shape consisting of a set of connected straight line segments. The last point is connected to the first point.|
+|**Inherited methods**| |
+| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

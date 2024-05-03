@@ -23,14 +23,20 @@ moved to the `SVGAttributesTrait` helper trait.
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||
-| [addTransformation](#addtransformation) |Adds the requested transformation.|
 | [appendToDOM](#appendtodom) |Create DOM element and append it to the requested parent node.|
+| [getName](#getname) ||
+| [getValue](#getvalue) ||
+| [setRoot](#setroot) ||
+| [setStyle](#setstyle) ||
+| [setStyleOrClass](#setstyleorclass) |Sets either the class or style of the element.|
+| [setTitle](#settitle) |Adds an optional title for the element.|
+| [setValue](#setvalue) ||
+|**Inherited methods**| |
+| [addTransformation](#addtransformation) |Adds the requested transformation.|
 | [flipHorz](#fliphorz) |Flips the element horizontal.|
 | [flipVert](#flipvert) |Flips the element vertical.|
 | [getAttribute](#getattribute) |Gets any attribute.|
 | [getID](#getid) |Returns the 'id' attribute.|
-| [getName](#getname) ||
-| [getValue](#getvalue) ||
 | [hasAttribute](#hasattribute) |Checks, if the requested attribute exists.|
 | [matrix](#matrix) |Specifies a transformation in the form of a transformation matrix of six values.|
 | [rotate](#rotate) |Rotates the element by degrees.|
@@ -43,14 +49,9 @@ moved to the `SVGAttributesTrait` helper trait.
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
-| [setRoot](#setroot) ||
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
-| [setStyle](#setstyle) ||
-| [setStyleOrClass](#setstyleorclass) |Sets either the class or style of the element.|
-| [setTitle](#settitle) |Adds an optional title for the element.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
-| [setValue](#setvalue) ||
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
 | [translate](#translate) |Moves the object by y and y.|

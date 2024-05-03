@@ -25,6 +25,8 @@ of the Porter-Duff compositing operations: <br>
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |This effect performs the combination of two input images pixel-wise.|
+|**Inherited methods**| |
+| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

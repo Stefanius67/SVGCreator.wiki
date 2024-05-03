@@ -32,6 +32,16 @@ path, mask, or filter to <text>, like any other SVG graphics element.
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Element that draws text.|
+| [setFontSize](#setfontsize) |Sets the font size.|
+| [setFontWeight](#setfontweight) |Sets the font weight.|
+| [setLengthAdjust](#setlengthadjust) |Sets, how the text should be compressed or stretched to fit the width defined by the textLength attribute.|
+| [setRotation](#setrotation) |Sets the rotation (in degrees) applied to each letter of the text.|
+| [setTextAlign](#settextalign) |Sets the vertical alignment of the text.|
+| [setTextLength](#settextlength) |Sets the width that the text must fit in.|
+| [setVAlign](#setvalign) |Sets the vertical alignment of the text.|
+| [shift](#shift) |Shifts the text position relative from a previous text element.|
+|**Inherited methods**| |
+| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||
@@ -52,25 +62,17 @@ path, mask, or filter to <text>, like any other SVG graphics element.
 | [setDashArray](#setdasharray) |Sets the 'stroke-dasharray' attribute to define the stroke pattern.|
 | [setFillColor](#setfillcolor) |Sets the 'fill' attribute.|
 | [setFilter](#setfilter) |Sets a filter.|
-| [setFontSize](#setfontsize) |Sets the font size.|
-| [setFontWeight](#setfontweight) |Sets the font weight.|
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
-| [setLengthAdjust](#setlengthadjust) |Sets, how the text should be compressed or stretched to fit the width defined by the textLength attribute.|
 | [setRoot](#setroot) ||
-| [setRotation](#setrotation) |Sets the rotation (in degrees) applied to each letter of the text.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) ||
 | [setStyleOrClass](#setstyleorclass) |Sets either the class or style of the element.|
-| [setTextAlign](#settextalign) |Sets the vertical alignment of the text.|
-| [setTextLength](#settextlength) |Sets the width that the text must fit in.|
 | [setTitle](#settitle) |Adds an optional title for the element.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
-| [setVAlign](#setvalign) |Sets the vertical alignment of the text.|
 | [setValue](#setvalue) ||
-| [shift](#shift) |Shifts the text position relative from a previous text element.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
 | [translate](#translate) |Moves the object by y and y.|

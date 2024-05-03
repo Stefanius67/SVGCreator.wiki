@@ -17,6 +17,8 @@ Parent class:    **[\SKien\SVGCreator\Filter\SVGFilter](./Class-SVGFilter)
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Filter that creates a 'roughplaster' texture.|
+|**Inherited methods**| |
+| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addEffect](#addeffect) ||

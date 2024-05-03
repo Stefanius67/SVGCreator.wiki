@@ -46,6 +46,10 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates a filter effect.|
+| [setInput](#setinput) |Sets the input image to use.|
+| [setResult](#setresult) |Sets the name of the effect result.|
+|**Inherited methods**| |
+| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||
@@ -68,9 +72,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [setFilter](#setfilter) |Sets a filter.|
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
-| [setInput](#setinput) |Sets the input image to use.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
-| [setResult](#setresult) |Sets the name of the effect result.|
 | [setRoot](#setroot) ||
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|

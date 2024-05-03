@@ -17,11 +17,14 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Initialization of the core element properties.|
+| [appendToDOM](#appendtodom) |Suppress comments, if the `bPrettyOutput` for the image is not set.|
+|**Inherited methods**| |
+| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
-| [appendToDOM](#appendtodom) |Suppress comments, if the `bPrettyOutput` for the image is not set.|
+| [appendToDOM](#appendtodom) |Create DOM element and append it to the requested parent node.|
 | [flipHorz](#fliphorz) |Flips the element horizontal.|
 | [flipVert](#flipvert) |Flips the element vertical.|
 | [getAttribute](#getattribute) |Gets any attribute.|

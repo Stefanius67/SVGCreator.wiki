@@ -17,6 +17,10 @@ Parent class:    **[\SKien\SVGCreator\Filter\Effects\SVGEffect](./Class-SV
 ## Overview
 | Method | Description |
 |:---  |:---         |
+| [setDistantLight](#setdistantlight) ||
+| [setPointLight](#setpointlight) ||
+| [setSpotLight](#setspotlight) ||
+|**Inherited methods**| |
 | [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
@@ -36,17 +40,14 @@ Parent class:    **[\SKien\SVGCreator\Filter\Effects\SVGEffect](./Class-SV
 | [setAttribute](#setattribute) |Sets any attribute.|
 | [setClass](#setclass) |Sets the 'class' attribute.|
 | [setDashArray](#setdasharray) |Sets the 'stroke-dasharray' attribute to define the stroke pattern.|
-| [setDistantLight](#setdistantlight) ||
 | [setFillColor](#setfillcolor) |Sets the 'fill' attribute.|
 | [setFilter](#setfilter) |Sets a filter.|
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setInput](#setinput) |Sets the input image to use.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
-| [setPointLight](#setpointlight) ||
 | [setResult](#setresult) |Sets the name of the effect result.|
 | [setRoot](#setroot) ||
-| [setSpotLight](#setspotlight) ||
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) ||
