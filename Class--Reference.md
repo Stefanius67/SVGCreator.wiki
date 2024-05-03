@@ -31,7 +31,7 @@
 | Class | Description |
 |---    |---          |
 | [SVGBlurShadowFilter](./Class-SVGBlurShadowFilter) | Filter that creates a blur drop shadow of the input image.|
-| [SVGCamouflageFilter](./Class-SVGCamouflageFilter) | Filter that creates a wood texture.|
+| [SVGCamouflageFilter](./Class-SVGCamouflageFilter) | Filter that creates a random &#039;camouflage&#039; pattern.|
 | [SVGDropShadowFilter](./Class-SVGDropShadowFilter) | Simple filter that uses the DropShaddowEffect.|
 | [SVGFilter](./Class-SVGFilter) | Container element for several filter effects.|
 | [SVGRoughplasterFilter](./Class-SVGRoughplasterFilter) | Filter that creates a &#039;roughplaster&#039; texture.|
@@ -55,7 +55,7 @@
 | [SVGDropShadowEffect](./Class-SVGDropShadowEffect) | Baseclass for any filter effects.|
 | [SVGEffect](./Class-SVGEffect) | Baseclass for any filter effects.|
 | [SVGFloodEffect](./Class-SVGFloodEffect) | This filter fills the filter subregion with the given color and opacity.|
-| [SVGGaussianBlurEffect](./Class-SVGGaussianBlurEffect) | This filter primitive composes two objects together ruled by a certain blending mode.|
+| [SVGGaussianBlurEffect](./Class-SVGGaussianBlurEffect) | This filter blurs the input image by the amount specified in stdDeviation, which<br />defines the bell-curve.|
 | [SVGLightingEffect](./Class-SVGLightingEffect) | Base class for ligting effects.|
 | [SVGMergeEffect](./Class-SVGMergeEffect) | This filter primitive composes two objects together ruled by a certain blending mode.|
 | [SVGOffsetEffect](./Class-SVGOffsetEffect) | Baseclass for any filter effects.|
@@ -72,7 +72,7 @@
 | Class | Description |
 |---    |---          |
 | [SVGGradient](./Class-SVGGradient) | Base class for all SVG elements.|
-| [SVGGradientStop](./Class-SVGGradientStop) | Base class for all SVG elements.|
+| [SVGGradientStop](./Class-SVGGradientStop) | Stop elemnt for a gradient definition.|
 | [SVGLinearGradient](./Class-SVGLinearGradient) | Base class for all SVG elements.|
 | [SVGRadialGradient](./Class-SVGRadialGradient) | Base class for all SVG elements.|
 
@@ -85,8 +85,8 @@
 
 | Class | Description |
 |---    |---          |
-| [Attrib](./Class-Attrib) | |
-| [Style](./Class-Style) | |
+| [Attrib](./Class-Attrib) | Class to maintain a list of attributes.|
+| [Style](./Class-Style) | Class to maintain a list of styles.|
 
 
 

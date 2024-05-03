@@ -5,7 +5,7 @@ Full name:     **\SKien\SVGCreator\SVGAttributesTrait**
 
 ### Trait for the maintenance of the SVG core attributes and transformations.
 
-### Supported transformations:
+#### Supported transformations:
 - translate()
 - scale()
 - flipHorz()  => scale(-1, 1)
@@ -24,24 +24,24 @@ Full name:     **\SKien\SVGCreator\SVGAttributesTrait**
 | Method | Description |
 |:---  |:---         |
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
-| [flipHorz](#fliphorz) |Flips the elemnt horizontal.|
-| [flipVert](#flipvert) |Flips the elemnt vertical.|
+| [flipHorz](#fliphorz) |Flips the element horizontal.|
+| [flipVert](#flipvert) |Flips the element vertical.|
 | [getAttribute](#getattribute) |Gets any attribute.|
-| [getID](#getid) ||
-| [hasAttribute](#hasattribute) |Gets any attribute.|
+| [getID](#getid) |Returns the 'id' attribute.|
+| [hasAttribute](#hasattribute) |Checks, if the requested attribute exists.|
 | [matrix](#matrix) |Specifies a transformation in the form of a transformation matrix of six values.|
 | [rotate](#rotate) |Rotates the element by degrees.|
 | [scale](#scale) |Scales then object by x and y.|
 | [setAttribute](#setattribute) |Sets any attribute.|
-| [setClass](#setclass) ||
-| [setDashArray](#setdasharray) ||
-| [setFillColor](#setfillcolor) ||
-| [setFilter](#setfilter) ||
-| [setGradient](#setgradient) ||
-| [setID](#setid) ||
+| [setClass](#setclass) |Sets the 'class' attribute.|
+| [setDashArray](#setdasharray) |Sets the 'stroke-dasharray' attribute to define the stroke pattern.|
+| [setFillColor](#setfillcolor) |Sets the 'fill' attribute.|
+| [setFilter](#setfilter) |Sets a filter.|
+| [setGradient](#setgradient) |Sets a gradient.|
+| [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
-| [setStrokeColor](#setstrokecolor) ||
-| [setStrokeWidth](#setstrokewidth) ||
+| [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
+| [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
@@ -71,14 +71,14 @@ a blank.
 
 ---
 ### flipHorz
-Flips the elemnt horizontal.
+Flips the element horizontal.
 
 
 ```php
 public SVGAttributesTrait::flipHorz(float|string $xOrg = null, float|string $yOrg = null) : void
 
 ```
-Note that the element is also moved by the horizontal flipping it. Therefore it
+Note that the element is also moved by the horizontal flipping. Therefore it
 is recommended  to set the X-origin of the transformation to the center of the
 element to be mirrored.
 
@@ -98,14 +98,14 @@ element to be mirrored.
 
 ---
 ### flipVert
-Flips the elemnt vertical.
+Flips the element vertical.
 
 
 ```php
 public SVGAttributesTrait::flipVert(float|string $xOrg = null, float|string $yOrg = null) : void
 
 ```
-Note that the element is also moved by the horizontal flipping it. Therefore it
+Note that the element is also moved by the horizontal flipping. Therefore it
 is recommended  to set the Y-origin of the transformation to the center of the
 element to be mirrored.
 
@@ -132,7 +132,8 @@ Gets any attribute.
 public SVGAttributesTrait::getAttribute(string $strName) : string
 
 ```
-
+For not existing attributes, this method returns an empty string.
+Use `self::hasAttribute()` to check, if an attribute has been set so far or not.
 
 **Parameters:**
 
@@ -148,7 +149,7 @@ public SVGAttributesTrait::getAttribute(string $strName) : string
 
 ---
 ### getID
-
+Returns the 'id' attribute.
 
 
 ```php
@@ -166,7 +167,7 @@ public SVGAttributesTrait::getID() : string
 
 ---
 ### hasAttribute
-Gets any attribute.
+Checks, if the requested attribute exists.
 
 
 ```php
@@ -193,7 +194,7 @@ Specifies a transformation in the form of a transformation matrix of six values.
 
 
 ```php
-public SVGAttributesTrait::matrix(array|string $matrix, float|string $xOrg = null, float|string $yOrg = null) : void
+public SVGAttributesTrait::matrix((float|string)[]|string $matrix, float|string $xOrg = null, float|string $yOrg = null) : void
 
 ```
 The matrix(a,b,c,d,e,f) is equivalent to applying the transformation matrix:
@@ -207,7 +208,7 @@ The matrix(a,b,c,d,e,f) is equivalent to applying the transformation matrix:
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `matrix` | **array &#124; string**  |  |
+| `matrix` | **(float &#124; string)[] &#124; string**  |  |
 | `xOrg` | **float &#124; string**  |  |
 | `yOrg` | **float &#124; string**  |  |
 
@@ -288,7 +289,9 @@ Sets any attribute.
 public SVGAttributesTrait::setAttribute(string $strName, mixed $value, bool $bUnset = false) : void
 
 ```
-
+In case of a '**null**' `$value`, the `$bUnset` controls the behaviour: <br>
+`$bUnset == true`:   if the attribute already existst, it is removed <br>
+`$bUnset == false`:  the attribute will not be set nor created
 
 **Parameters:**
 
@@ -303,14 +306,15 @@ public SVGAttributesTrait::setAttribute(string $strName, mixed $value, bool $bUn
 
 ---
 ### setClass
-
+Sets the 'class' attribute.
 
 
 ```php
 public SVGAttributesTrait::setClass(string $strClass) : void
 
 ```
-
+The class have to be defined inside of a style definition using the
+`SVG::addStyleDef()` method.
 
 **Parameters:**
 
@@ -319,31 +323,40 @@ public SVGAttributesTrait::setClass(string $strClass) : void
 | `strClass` | **string**  |  |
 
 
+**See Also:**
+- [\SKien\SVGCreator\SVG::addStyleDef()](Class-SVG#addstyledef)
+
 [[go to top]](#svgattributestrait)
 
 ---
 ### setDashArray
-
+Sets the 'stroke-dasharray' attribute to define the stroke pattern.
 
 
 ```php
-public SVGAttributesTrait::setDashArray(string|array $dashArray) : void
+public SVGAttributesTrait::setDashArray(string|(float|string)[] $dashArray) : void
 
 ```
-
+The stroke array consists of any number of values. The dash and gap are drawn
+alternately, each using the next value from the array. After the last value
+it starts again from the beginning. <br>
+If only one value is specified, line and gap have the same length.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `dashArray` | **string &#124; array**  |  |
+| `dashArray` | **string &#124; (float &#124; string)[]**  |  |
 
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray</a> 
 
 [[go to top]](#svgattributestrait)
 
 ---
 ### setFillColor
-
+Sets the 'fill' attribute.
 
 
 ```php
@@ -356,21 +369,21 @@ public SVGAttributesTrait::setFillColor(string $strFillColor) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strFillColor` | **string**  |  |
+| `strFillColor` | **string**  | Can be any valid CSS color def. ('#RGB' &#124; '#RRGGBB' &#124; '#RRGGBBAA', 'colorname') |
 
 
 [[go to top]](#svgattributestrait)
 
 ---
 ### setFilter
-
+Sets a filter.
 
 
 ```php
 public SVGAttributesTrait::setFilter(string|\SKien\SVGCreator\Filter\SVGFilter $id) : void
 
 ```
-
+The Filter ahve to be set to the SVG using the `SVG::addFilter` method.
 
 **Parameters:**
 
@@ -383,7 +396,7 @@ public SVGAttributesTrait::setFilter(string|\SKien\SVGCreator\Filter\SVGFilter $
 
 ---
 ### setGradient
-
+Sets a gradient.
 
 
 ```php
@@ -403,7 +416,7 @@ public SVGAttributesTrait::setGradient(string|\SKien\SVGCreator\Gradients\SVGGra
 
 ---
 ### setID
-
+Sets the 'id' attribute.
 
 
 ```php
@@ -446,7 +459,7 @@ The property has only effact, if the element is a child of a `switch` element!
 
 ---
 ### setStrokeColor
-
+Sets the 'fill' attribute.
 
 
 ```php
@@ -459,14 +472,14 @@ public SVGAttributesTrait::setStrokeColor(string $strStrokeColor) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strStrokeColor` | **string**  |  |
+| `strStrokeColor` | **string**  | Can be any valid CSS color def. ('#RGB' &#124; '#RRGGBB' &#124; '#RRGGBBAA', 'colorname') |
 
 
 [[go to top]](#svgattributestrait)
 
 ---
 ### setStrokeWidth
-
+Sets the 'stroke-width' attribute.
 
 
 ```php
@@ -495,8 +508,8 @@ public SVGAttributesTrait::setTransformOrigin(float|string $xOrg = null, float|s
 ```
 By default, the origin from which the element is transformed is the upper
 left corner of the context to which the element belongs (SVG, group). <br>
-> Exception ist the root &ltsvg&gt elements and &ltsvg&gt elements that are a direct
-  child of a foreignObject whose transform-origin is 50% 50%. <br>
+> Exception ist the root &lt;svg&gt; element and &lt;svg&gt; elements that are a direct
+  child of a `foreignObject` whose transform-origin is 50% 50%. <br>
 By specifying xOrg and yOrg, the element can be transformed relative to any
 other point. <br>
 
