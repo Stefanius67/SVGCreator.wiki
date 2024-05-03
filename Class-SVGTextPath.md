@@ -22,14 +22,6 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Element to render text along the shape of a `path`.|
-| [setGlyphSpacing](#setglyphspacing) |Sets how space between glyphs should be handled.|
-| [setLengthAdjust](#setlengthadjust) |Sets, how the text should be compressed or stretched to fit the width defined by the textLength attribute.|
-| [setMethod](#setmethod) |Sets, which method to use to render individual glyphs along the path.|
-| [setOffset](#setoffset) |Sets the offset from the start of zhe path.|
-| [setSide](#setside) |Sets which side of the path the text should be rendered.|
-| [setTextLength](#settextlength) |Sets the width that the text must fit in.|
-|**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||
@@ -50,14 +42,20 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [setDashArray](#setdasharray) |Sets the 'stroke-dasharray' attribute to define the stroke pattern.|
 | [setFillColor](#setfillcolor) |Sets the 'fill' attribute.|
 | [setFilter](#setfilter) |Sets a filter.|
+| [setGlyphSpacing](#setglyphspacing) |Sets how space between glyphs should be handled.|
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setLengthAdjust](#setlengthadjust) |Sets, how the text should be compressed or stretched to fit the width defined by the textLength attribute.|
+| [setMethod](#setmethod) |Sets, which method to use to render individual glyphs along the path.|
+| [setOffset](#setoffset) |Sets the offset from the start of zhe path.|
 | [setRoot](#setroot) ||
+| [setSide](#setside) |Sets which side of the path the text should be rendered.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) ||
 | [setStyleOrClass](#setstyleorclass) |Sets either the class or style of the element.|
+| [setTextLength](#settextlength) |Sets the width that the text must fit in.|
 | [setTitle](#settitle) |Adds an optional title for the element.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
 | [setValue](#setvalue) ||

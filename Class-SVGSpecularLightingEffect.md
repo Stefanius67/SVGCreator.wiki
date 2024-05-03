@@ -22,8 +22,6 @@ Phong lighting model {@link https://en.wikipedia.org/wiki/Phong_reflection_model
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |This effect lights an image using the alpha channel as a bump map.|
-|**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

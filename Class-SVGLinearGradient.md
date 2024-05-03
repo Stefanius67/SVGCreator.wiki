@@ -17,8 +17,6 @@ Parent class:    **[\SKien\SVGCreator\Gradients\SVGGradient](./Class-SVGGr
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates a radial gradient.|
-|**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

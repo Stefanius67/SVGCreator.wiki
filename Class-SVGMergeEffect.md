@@ -17,11 +17,9 @@ Parent class:    **[\SKien\SVGCreator\Filter\Effects\SVGEffect](./Class-SV
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates a filter effect.|
-| [addInput](#addinput) ||
-|**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
+| [addInput](#addinput) ||
 | [addStyle](#addstyle) ||
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
 | [appendToDOM](#appendtodom) |Create DOM element and append it to the requested parent node.|

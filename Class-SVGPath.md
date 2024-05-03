@@ -22,32 +22,16 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Generic element to define a shape.|
-| [arc](#arc) ||
-| [arcAt](#arcat) ||
-| [close](#close) |Closes the path.|
-| [curve](#curve) ||
-| [curveTo](#curveto) ||
-| [horzLine](#horzline) ||
-| [horzLineTo](#horzlineto) ||
-| [line](#line) ||
-| [lineTo](#lineto) ||
-| [move](#move) ||
-| [moveTo](#moveto) ||
-| [quadraticCurve](#quadraticcurve) ||
-| [quadraticCurveTo](#quadraticcurveto) ||
-| [smoothCurve](#smoothcurve) ||
-| [smoothCurveTo](#smoothcurveto) ||
-| [smoothQuadraticCurve](#smoothquadraticcurve) ||
-| [smoothQuadraticCurveTo](#smoothquadraticcurveto) ||
-| [vertLine](#vertline) ||
-| [vertLineTo](#vertlineto) ||
-|**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
 | [appendToDOM](#appendtodom) |Create DOM element and append it to the requested parent node.|
+| [arc](#arc) ||
+| [arcAt](#arcat) ||
+| [close](#close) |Closes the path.|
+| [curve](#curve) ||
+| [curveTo](#curveto) ||
 | [flipHorz](#fliphorz) |Flips the element horizontal.|
 | [flipVert](#flipvert) |Flips the element vertical.|
 | [getAttribute](#getattribute) |Gets any attribute.|
@@ -55,7 +39,15 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 | [getName](#getname) ||
 | [getValue](#getvalue) ||
 | [hasAttribute](#hasattribute) |Checks, if the requested attribute exists.|
+| [horzLine](#horzline) ||
+| [horzLineTo](#horzlineto) ||
+| [line](#line) ||
+| [lineTo](#lineto) ||
 | [matrix](#matrix) |Specifies a transformation in the form of a transformation matrix of six values.|
+| [move](#move) ||
+| [moveTo](#moveto) ||
+| [quadraticCurve](#quadraticcurve) ||
+| [quadraticCurveTo](#quadraticcurveto) ||
 | [rotate](#rotate) |Rotates the element by degrees.|
 | [scale](#scale) |Scales then object by x and y.|
 | [setAttribute](#setattribute) |Sets any attribute.|
@@ -77,7 +69,13 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 | [setValue](#setvalue) ||
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
+| [smoothCurve](#smoothcurve) ||
+| [smoothCurveTo](#smoothcurveto) ||
+| [smoothQuadraticCurve](#smoothquadraticcurve) ||
+| [smoothQuadraticCurveTo](#smoothquadraticcurveto) ||
 | [translate](#translate) |Moves the object by y and y.|
+| [vertLine](#vertline) ||
+| [vertLineTo](#vertlineto) ||
 
 ## Methods
 

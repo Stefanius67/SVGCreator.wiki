@@ -36,34 +36,29 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Initialization of the core element properties.|
-| [addDef](#adddef) ||
-| [addFilter](#addfilter) |Adds a filter to the SVG defs.|
-| [addStyleDef](#addstyledef) |Adds global style to the image.|
-| [buildDOM](#builddom) |Create DOM element and append it to the requested parent node.|
-| [buildID](#buildid) |Build an unique ID for the requested element.|
-| [getSVG](#getsvg) |Gets the SVG - source as string.|
-| [isPrettyOutput](#isprettyoutput) ||
-| [output](#output) |Outputs the image preceeded by the HTTP header.|
-| [save](#save) ||
-| [setPrettyOutput](#setprettyoutput) ||
-| [setSize](#setsize) |Sets the size of the image.|
-| [setViewbox](#setviewbox) |Sets the viewbox for the image.|
-|**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
+| [addDef](#adddef) ||
+| [addFilter](#addfilter) |Adds a filter to the SVG defs.|
 | [addStyle](#addstyle) ||
+| [addStyleDef](#addstyledef) |Adds global style to the image.|
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
 | [appendToDOM](#appendtodom) |Create DOM element and append it to the requested parent node.|
+| [buildDOM](#builddom) |Create DOM element and append it to the requested parent node.|
+| [buildID](#buildid) |Build an unique ID for the requested element.|
 | [flipHorz](#fliphorz) |Flips the element horizontal.|
 | [flipVert](#flipvert) |Flips the element vertical.|
 | [getAttribute](#getattribute) |Gets any attribute.|
 | [getID](#getid) |Returns the 'id' attribute.|
 | [getName](#getname) ||
+| [getSVG](#getsvg) |Gets the SVG - source as string.|
 | [getValue](#getvalue) ||
 | [hasAttribute](#hasattribute) |Checks, if the requested attribute exists.|
+| [isPrettyOutput](#isprettyoutput) ||
 | [matrix](#matrix) |Specifies a transformation in the form of a transformation matrix of six values.|
+| [output](#output) |Outputs the image preceeded by the HTTP header.|
 | [rotate](#rotate) |Rotates the element by degrees.|
+| [save](#save) ||
 | [scale](#scale) |Scales then object by x and y.|
 | [setAttribute](#setattribute) |Sets any attribute.|
 | [setClass](#setclass) |Sets the 'class' attribute.|
@@ -73,7 +68,9 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPrettyOutput](#setprettyoutput) ||
 | [setRoot](#setroot) ||
+| [setSize](#setsize) |Sets the size of the image.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) ||
@@ -81,6 +78,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [setTitle](#settitle) |Adds an optional title for the element.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
 | [setValue](#setvalue) ||
+| [setViewbox](#setviewbox) |Sets the viewbox for the image.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
 | [translate](#translate) |Moves the object by y and y.|

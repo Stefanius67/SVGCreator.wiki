@@ -21,13 +21,9 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Plain filter has no attributes.|
-| [addEffect](#addeffect) ||
-| [setPos](#setpos) |Sets the size of the resulting image.|
-| [setSize](#setsize) |Sets the size of the resulting image.|
-|**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
+| [addEffect](#addeffect) ||
 | [addStyle](#addstyle) ||
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
 | [appendToDOM](#appendtodom) |Create DOM element and append it to the requested parent node.|
@@ -49,7 +45,9 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPos](#setpos) |Sets the size of the resulting image.|
 | [setRoot](#setroot) ||
+| [setSize](#setsize) |Sets the size of the resulting image.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) ||

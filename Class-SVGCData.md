@@ -17,10 +17,6 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Initialization of the core element properties.|
-| [getData](#getdata) ||
-| [setData](#setdata) ||
-|**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||
@@ -29,6 +25,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [flipHorz](#fliphorz) |Flips the element horizontal.|
 | [flipVert](#flipvert) |Flips the element vertical.|
 | [getAttribute](#getattribute) |Gets any attribute.|
+| [getData](#getdata) ||
 | [getID](#getid) |Returns the 'id' attribute.|
 | [getName](#getname) ||
 | [getValue](#getvalue) ||
@@ -39,6 +36,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [setAttribute](#setattribute) |Sets any attribute.|
 | [setClass](#setclass) |Sets the 'class' attribute.|
 | [setDashArray](#setdasharray) |Sets the 'stroke-dasharray' attribute to define the stroke pattern.|
+| [setData](#setdata) ||
 | [setFillColor](#setfillcolor) |Sets the 'fill' attribute.|
 | [setFilter](#setfilter) |Sets a filter.|
 | [setGradient](#setgradient) |Sets a gradient.|

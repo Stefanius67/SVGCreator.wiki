@@ -17,8 +17,6 @@ Parent class:    **[\SKien\SVGCreator\Filter\Effects\SVGEffect](./Class-SV
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |This filter primitive creates an image using the Perlin turbulence function.|
-|**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||

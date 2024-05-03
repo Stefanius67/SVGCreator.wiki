@@ -32,8 +32,6 @@ Inspired by {@link https://css-tricks.com/creating-patterns-with-svg-filters/}
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Filter that creates a wood texture.|
-|**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addEffect](#addeffect) ||

@@ -22,9 +22,6 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Element to draw a rect.|
-| [setCornerRadius](#setcornerradius) ||
-|**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||
@@ -42,6 +39,7 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 | [scale](#scale) |Scales then object by x and y.|
 | [setAttribute](#setattribute) |Sets any attribute.|
 | [setClass](#setclass) |Sets the 'class' attribute.|
+| [setCornerRadius](#setcornerradius) ||
 | [setDashArray](#setdasharray) |Sets the 'stroke-dasharray' attribute to define the stroke pattern.|
 | [setFillColor](#setfillcolor) |Sets the 'fill' attribute.|
 | [setFilter](#setfilter) |Sets a filter.|

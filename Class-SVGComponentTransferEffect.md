@@ -18,16 +18,14 @@ balance or thresholding.
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |This effect performs color-component-wise remapping of data for each pixel.|
+| [add](#add) ||
+| [addComment](#addcomment) |Adds a comment to the image.|
 | [addDiscreteFunc](#adddiscretefunc) |Adds a discrete transfer function for the given component.|
 | [addGammaFunc](#addgammafunc) |Adds a gamma transfer function for the given component.|
 | [addIdentityFunc](#addidentityfunc) |Adds a identity transfer function for the given component.|
 | [addLinearFunc](#addlinearfunc) |Adds a linear transfer function for the given component.|
-| [addTableFunc](#addtablefunc) |Adds a table transfer function for the given component.|
-|**Inherited methods**| |
-| [__construct](#__construct) |Initialization of the core element properties.|
-| [add](#add) ||
-| [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) ||
+| [addTableFunc](#addtablefunc) |Adds a table transfer function for the given component.|
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
 | [appendToDOM](#appendtodom) |Create DOM element and append it to the requested parent node.|
 | [flipHorz](#fliphorz) |Flips the element horizontal.|

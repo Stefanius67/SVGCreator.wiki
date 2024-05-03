@@ -16,7 +16,6 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Overview
 | Method | Description |
 |:---  |:---         |
-|**Inherited methods**| |
 | [__construct](#__construct) |Initialization of the core element properties.|
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
