@@ -123,7 +123,7 @@
 | Class | Description |
 |---    |---          |
 | [SVGText](./Class-SVGText) | Element that draws text. It&#039;s possible to apply a gradient, pattern, clipping<br />path, mask, or filter to &lt;text&gt;, like any other SVG graphics element.|
-| [SVGTextPath](./Class-SVGTextPath) | Element to render text along the shape of a `path`.|
+| [SVGTextPath](./Class-SVGTextPath) | Element that renders text along the shape of a `path`.|
 
 
 

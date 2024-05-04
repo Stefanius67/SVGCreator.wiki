@@ -7,11 +7,17 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ### Element that draws text. It's possible to apply a gradient, pattern, clipping
 path, mask, or filter to <text>, like any other SVG graphics element.
 
+The alignment of the text relative to the given position can be set with the
+`setTextAlign()`and `setVAlign()` methods.
 
+The adjustment of the text glyphs can be controled by setting the text length
+and the glyph adjustment.
 
 
 **See Also:**
-- [\SKien\SVGCreator\Text\SVGText::__construct](Class-SVGText#__construct)
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/textPath">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/textPath</a> 
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Texts#textpath">https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Texts#textpath</a> 
+- <a target="_blank" href="https://www.w3schools.com/graphics/svg_textpath.asp">https://www.w3schools.com/graphics/svg_textpath.asp</a> 
 
 
 
@@ -163,6 +169,11 @@ Valid values are
 | `strAdjust` | **string**  |  |
 
 
+**See Also:**
+- [\SKien\SVGCreator\Text\SVGText::setTextLength()](Class-SVGText#settextlength)
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/textLength">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/textLength</a> 
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/lengthAdjust">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/lengthAdjust</a> 
+
 [[go to top]](#svgtext)
 
 ---
@@ -217,7 +228,10 @@ Sets the width that the text must fit in.
 public SVGText::setTextLength(float|string $length) : void
 
 ```
-
+The text is compressed or stretched to fit in the defined width.
+By default, only the spacing between characters is adjusted, but the
+glyph size can also be adjusted by setting lengthAdjust to
+`SVG::LENGTH_ADJUST_SPACING_AND_GLYPHS`.
 
 **Parameters:**
 
@@ -225,6 +239,9 @@ public SVGText::setTextLength(float|string $length) : void
 |-----------|------|-------------|
 | `length` | **float &#124; string**  |  |
 
+
+**See Also:**
+- [\SKien\SVGCreator\Text\SVGText::setLengthAdjust()](Class-SVGText#setlengthadjust)
 
 [[go to top]](#svgtext)
 

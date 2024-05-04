@@ -21,10 +21,10 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 |<a name="valign_auto">`VALIGN_AUTO`|valid values for Text vertical align|
 |<a name="valign_middle">`VALIGN_MIDDLE`||
 |<a name="valign_hanging">`VALIGN_HANGING`||
-|<a name="length_adjust_spacing">`LENGTH_ADJUST_SPACING`|valid values for Text/TextPath length adjustment|
-|<a name="length_adjust_spacing_and_glyphs">`LENGTH_ADJUST_SPACING_AND_GLYPHS`||
-|<a name="render_left">`RENDER_LEFT`|valid values for TextPath rendering|
-|<a name="render_ricght">`RENDER_RICGHT`||
+|<a name="length_adjust_spacing">`LENGTH_ADJUST_SPACING`|lengthAdjust: only the spacing between the glyphs is adjusted|
+|<a name="length_adjust_spacing_and_glyphs">`LENGTH_ADJUST_SPACING_AND_GLYPHS`|lengthAdjust: spacing and the glyphs are adjusted|
+|<a name="render_left">`RENDER_LEFT`|Renders the text at the left side of the path|
+|<a name="render_right">`RENDER_RIGHT`|Renders the text at the left right of the path|
 |<a name="method_align">`METHOD_ALIGN`||
 |<a name="method_stretch">`METHOD_STRETCH`||
 |<a name="glyph_spacing_auto">`GLYPH_SPACING_AUTO`||

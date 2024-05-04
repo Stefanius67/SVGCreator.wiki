@@ -4,14 +4,29 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ---
 
-### Element to render text along the shape of a `path`.
+### Element that renders text along the shape of a `path`.
 
+The text can be rendered along any visible path (as long as the paths
+unique id is set - and known) or along a invisble path that has been
+added to the images `defs`.
+
+The position and adjustment of the text within the path can be controled
+by setting the side, the offset, the text length and the length/glyph adjustment.
+
+The example below shows the different settings while all are rendered along
+the same path with same font settings:
+1. wether 'offset' nor 'texLength' set.
+2. defined 'offset' to move the text along the path.
+3. 'textLength' specified and using default length adjustment
+4. 'textLength' specified and using `LENGTH_ADJUST_SPACING_AND_GLYPHS`
+
+![svgtextlengthadjust](./images/SVGTextLengthAdjust.png) 
 
 
 
 **See Also:**
-- [\SKien\SVGCreator\Text\SVGTextPath::__construct](Class-SVGTextPath#__construct)
-- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Basic_Shapes#textpath">https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Basic_Shapes#textpath</a> 
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/textPath">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/textPath</a> 
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Texts#textpath">https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Texts#textpath</a> 
 - <a target="_blank" href="https://www.w3schools.com/graphics/svg_textpath.asp">https://www.w3schools.com/graphics/svg_textpath.asp</a> 
 
 
@@ -73,9 +88,7 @@ Element to render text along the shape of a `path`.
 ```php
 public SVGTextPath::__construct(string|\SKien\SVGCreator\Shapes\SVGPath $path, string $strText, float|string $offset = null, string $strStyleOrClass = null)
 ```
-The text can be rendered along any visible path (as long as the paths
-unique id is set - and known) or along a invisble path that has been
-added to the `defs`
+
 
 **Parameters:**
 
@@ -88,6 +101,7 @@ added to the `defs`
 
 
 **See Also:**
+- [\SKien\SVGCreator\Text\SVGTextPath](Class-SVGTextPath)
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/textPath">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/textPath</a> 
 
 [[go to top]](#svgtextpath)
@@ -134,6 +148,9 @@ Valid values are
 |-----------|------|-------------|
 | `strAdjust` | **string**  |  |
 
+
+**See Also:**
+- [\SKien\SVGCreator\Text\SVGText::setLengthAdjust()](Class-SVGText#setlengthadjust)
 
 [[go to top]](#svgtextpath)
 
@@ -218,6 +235,10 @@ public SVGTextPath::setTextLength(float|string $length) : void
 |-----------|------|-------------|
 | `length` | **float &#124; string**  |  |
 
+
+**See Also:**
+- [\SKien\SVGCreator\Text\SVGText::setTextLength()](Class-SVGText#settextlength)
+- [\SKien\SVGCreator\Text\SVGText::setLengthAdjust()](Class-SVGText#setlengthadjust)
 
 [[go to top]](#svgtextpath)
 

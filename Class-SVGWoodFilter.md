@@ -11,7 +11,8 @@ Currently supported types
 - beech
 - mahogany
 
-![SVGWoodFilterTypes](./images/SVGWoodFilterTypes.png)
+![svgwoodfiltertypes](./images/SVGWoodFilterTypes.png) 
+
 
 
 **See Also:**
