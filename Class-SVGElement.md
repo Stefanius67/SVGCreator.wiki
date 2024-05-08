@@ -3,9 +3,17 @@ Full name:     **\SKien\SVGCreator\SVGElement**
 
 ---
 
-### 
+### TODO: REVIEW
 
+Base class for all SVG elements.
 
+Just as an SVG graphic is built in an XML structure, this package is based on
+elements that are hierarchically linked to one another in a parent-child
+relationship. This class represents the basis for all elements appearing in
+the graphic.
+
+The maintenance of the SVG core attributes and transformations is
+moved to the `SVGAttributesTrait` helper trait.
 
 
 **See Also:**
@@ -19,19 +27,19 @@ Full name:     **\SKien\SVGCreator\SVGElement**
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Initialization of the core element properties.|
-| [add](#add) ||
+| [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) |Adds the specified style property.|
 | [appendToDOM](#appendtodom) |Create DOM element and append it to the requested parent node.|
 | [getChildByName](#getchildbyname) |Gets first child element having requested name.|
-| [getName](#getname) ||
+| [getName](#getname) |Returns the current element name.|
 | [getStyle](#getstyle) |Gets the requested style.|
-| [getValue](#getvalue) ||
-| [setRoot](#setroot) ||
+| [getValue](#getvalue) |Returns the current element value.|
+| [setRoot](#setroot) |Sets the root element of the image.|
 | [setStyle](#setstyle) |Sets a style definition.|
 | [setStyleOrClass](#setstyleorclass) |Sets either the class or style of the element.|
 | [setTitle](#settitle) |Adds an optional title for the element.|
-| [setValue](#setvalue) ||
+| [setValue](#setvalue) |Sets the element value.|
 |**Inherited methods**| |
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
 | [flipHorz](#fliphorz) |Flips the element horizontal.|
@@ -84,14 +92,14 @@ use the `setStyle(), addStyle()` or `setClass()` methods in addition.
 
 ---
 ### add
-
+Adds any child element to this element.
 
 
 ```php
 public SVGElement::add(\SKien\SVGCreator\SVGElement $oElement) : \SKien\SVGCreator\SVGElement
 
 ```
-
+The root element is passed recursive to all childsif valid.
 
 **Parameters:**
 
@@ -195,7 +203,7 @@ public SVGElement::getChildByName(string $strName) : \SKien\SVGCreator\SVGElemen
 
 ---
 ### getName
-
+Returns the current element name.
 
 
 ```php
@@ -237,7 +245,7 @@ of this property is returned, otherwise, the whole style definition is returned.
 
 ---
 ### getValue
-
+Returns the current element value.
 
 
 ```php
@@ -255,14 +263,14 @@ public SVGElement::getValue() : string
 
 ---
 ### setRoot
-
+Sets the root element of the image.
 
 
 ```php
 public SVGElement::setRoot(\SKien\SVGCreator\SVG $oRoot) : void
 
 ```
-
+The root element represents the `&gt;svg&lt;` root node of the SVG defiition.
 
 **Parameters:**
 
@@ -345,7 +353,7 @@ The title will not be rendered as part of the image
 
 ---
 ### setValue
-
+Sets the element value.
 
 
 ```php

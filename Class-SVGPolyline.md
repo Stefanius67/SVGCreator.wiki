@@ -4,7 +4,7 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 
 ---
 
-### 
+### TODO: REVIEW
 
 
 
@@ -23,7 +23,7 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 |:---  |:---         |
 | [__construct](#__construct) |Element that creates straight lines connecting several points.|
 |**Inherited methods**| |
-| [add](#add) ||
+| [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) |Adds the specified style property.|
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
@@ -34,9 +34,9 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 | [getAttribute](#getattribute) |Gets any attribute.|
 | [getChildByName](#getchildbyname) |Gets first child element having requested name.|
 | [getID](#getid) |Returns the 'id' attribute.|
-| [getName](#getname) ||
+| [getName](#getname) |Returns the current element name.|
 | [getStyle](#getstyle) |Gets the requested style.|
-| [getValue](#getvalue) ||
+| [getValue](#getvalue) |Returns the current element value.|
 | [hasAttribute](#hasattribute) |Checks, if the requested attribute exists.|
 | [matrix](#matrix) |Specifies a transformation in the form of a transformation matrix of six values.|
 | [rotate](#rotate) |Rotates the element by degrees.|
@@ -50,14 +50,14 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
 | [setPathLength](#setpathlength) |Specifys a total length for the path.|
-| [setRoot](#setroot) ||
+| [setRoot](#setroot) |Sets the root element of the image.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
 | [setStyleOrClass](#setstyleorclass) |Sets either the class or style of the element.|
 | [setTitle](#settitle) |Adds an optional title for the element.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
-| [setValue](#setvalue) ||
+| [setValue](#setvalue) |Sets the element value.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
 | [translate](#translate) |Moves the object by y and y.|
@@ -93,14 +93,14 @@ public SVGPolyline::__construct(array $aPoints, string $strStyleOrClass = null)
 ## Inherited methods
 
 ### add
-
+Adds any child element to this element.
 
 
 ```php
 public SVGElement::add(\SKien\SVGCreator\SVGElement $oElement) : \SKien\SVGCreator\SVGElement
 
 ```
-
+The root element is passed recursive to all childsif valid.
 
 **Parameters:**
 
@@ -357,7 +357,7 @@ public SVGAttributesTrait::getID() : string
 
 ---
 ### getName
-
+Returns the current element name.
 
 
 ```php
@@ -399,7 +399,7 @@ of this property is returned, otherwise, the whole style definition is returned.
 
 ---
 ### getValue
-
+Returns the current element value.
 
 
 ```php
@@ -732,14 +732,14 @@ public SVGShape::setPathLength(float|string $length) : void
 
 ---
 ### setRoot
-
+Sets the root element of the image.
 
 
 ```php
 public SVGElement::setRoot(\SKien\SVGCreator\SVG $oRoot) : void
 
 ```
-
+The root element represents the `&gt;svg&lt;` root node of the SVG defiition.
 
 **Parameters:**
 
@@ -891,7 +891,7 @@ other point. <br>
 
 ---
 ### setValue
-
+Sets the element value.
 
 
 ```php
