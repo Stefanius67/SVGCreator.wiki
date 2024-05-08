@@ -1,0 +1,942 @@
+<a name="svgsimplegradient"></a>
+Full name:     **\SKien\SVGCreator\Gradients\SVGSimpleGradient**    
+Parent class:    **[\SKien\SVGCreator\Gradients\SVGGradient](./Class-SVGGradient)**  
+
+---
+
+### 
+
+
+
+
+
+
+## Constants
+
+| Constant  | Description |
+|:---       |:---  |
+|<a name="linear_horz">`LINEAR_HORZ`|Linear gradient horizontal left to right|
+|<a name="linear_vert">`LINEAR_VERT`|Linear gradient vertical top to bottom|
+|<a name="linear_tl2br">`LINEAR_TL2BR`|Linear gradient top left to bottom right corner|
+|<a name="linear_bl2tr">`LINEAR_BL2TR`|Linear gradient bottom left to top right corner|
+|<a name="radial">`RADIAL`|Radial gradient from 10% to 100%|
+
+
+
+## Overview
+| Method | Description |
+|:---  |:---         |
+| [__construct](#__construct) |Creates a simple gradient from color1 to color2.|
+|**Inherited methods**| |
+| [add](#add) ||
+| [addComment](#addcomment) |Adds a comment to the image.|
+| [addStop](#addstop) ||
+| [addStyle](#addstyle) |Adds the specified style property.|
+| [addTransformation](#addtransformation) |Adds the requested transformation.|
+| [appendToDOM](#appendtodom) |Create DOM element and append it to the requested parent node.|
+| [flipHorz](#fliphorz) |Flips the element horizontal.|
+| [flipVert](#flipvert) |Flips the element vertical.|
+| [getAttribute](#getattribute) |Gets any attribute.|
+| [getChildByName](#getchildbyname) |Gets first child element having requested name.|
+| [getID](#getid) |Returns the 'id' attribute.|
+| [getName](#getname) ||
+| [getStyle](#getstyle) |Gets the requested style.|
+| [getValue](#getvalue) ||
+| [hasAttribute](#hasattribute) |Checks, if the requested attribute exists.|
+| [matrix](#matrix) |Specifies a transformation in the form of a transformation matrix of six values.|
+| [rotate](#rotate) |Rotates the element by degrees.|
+| [scale](#scale) |Scales the object by x and y.|
+| [setAttribute](#setattribute) |Sets any attribute.|
+| [setClass](#setclass) |Sets the 'class' attribute.|
+| [setDashArray](#setdasharray) |Sets the 'stroke-dasharray' attribute to define the stroke pattern.|
+| [setFillColor](#setfillcolor) |Sets the 'fill' attribute.|
+| [setFilter](#setfilter) |Sets a filter.|
+| [setGradient](#setgradient) |Sets a gradient.|
+| [setID](#setid) |Sets the 'id' attribute.|
+| [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setRoot](#setroot) ||
+| [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
+| [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
+| [setStyle](#setstyle) |Sets a style definition.|
+| [setStyleOrClass](#setstyleorclass) |Sets either the class or style of the element.|
+| [setTitle](#settitle) |Adds an optional title for the element.|
+| [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
+| [setValue](#setvalue) ||
+| [skewX](#skewx) |Skews the element along the x axis by a degree.|
+| [skewY](#skewy) |Skews the element along the y axis by a degree.|
+| [translate](#translate) |Moves the object by y and y.|
+
+## Methods
+
+### __construct
+Creates a simple gradient from color1 to color2.
+
+
+```php
+public SVGSimpleGradient::__construct(string $colorFrom, string $colorTo, int $iType = self::LINEAR_HORZ)
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `colorFrom` | **string**  |  |
+| `colorTo` | **string**  |  |
+| `iType` | **int**  | SVGSimpleGradient::RADIAL &#124; SVGSimpleGradient::LINEAR_xxx |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+
+
+## Inherited methods
+
+### add
+
+
+
+```php
+public SVGElement::add(\SKien\SVGCreator\SVGElement $oElement) : \SKien\SVGCreator\SVGElement
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `oElement` | **\SKien\SVGCreator\SVGElement**  |  |
+
+**Return Type:** *\SKien\SVGCreator\SVGElement*
+
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### addComment
+Adds a comment to the image.
+
+
+```php
+public SVGElement::addComment(string $strComment) : void
+
+```
+When building the DOM, comments are only added, if the `bPrettyOutput` for
+the image is set to true.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strComment` | **string**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### addStop
+
+
+
+```php
+public SVGGradient::addStop(\SKien\SVGCreator\Gradients\SVGGradientStop $oStop) : \SKien\SVGCreator\Gradients\SVGGradientStop
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `oStop` | **\SKien\SVGCreator\Gradients\SVGGradientStop**  |  |
+
+**Return Type:** *\SKien\SVGCreator\Gradients\SVGGradientStop*
+
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### addStyle
+Adds the specified style property.
+
+
+```php
+public SVGElement::addStyle(string $strName, float|string $value) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strName` | **string**  |  |
+| `value` | **float &#124; string**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### addTransformation
+Adds the requested transformation.
+
+
+```php
+public SVGAttributesTrait::addTransformation(string $strTransform) : void
+
+```
+Multiple transformations can be combined just by concatenate them separated by
+a blank.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strTransform` | **string**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### appendToDOM
+Create DOM element and append it to the requested parent node.
+
+
+```php
+public SVGElement::appendToDOM(\DOMNode $oParent) : \DOMNode|false
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `oParent` | **\DOMNode**  |  |
+
+**Return Type:** *\DOMNode|false*
+
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### flipHorz
+Flips the element horizontal.
+
+
+```php
+public SVGAttributesTrait::flipHorz(float|string $xOrg = null, float|string $yOrg = null) : void
+
+```
+Note that the element is also moved by the horizontal flipping. Therefore it
+is recommended  to set the X-origin of the transformation to the center of the
+element to be mirrored.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `xOrg` | **float &#124; string**  | x-position of the transformation origin |
+| `yOrg` | **float &#124; string**  | y-position of the transformation origin |
+
+
+**See Also:**
+- [\SKien\SVGCreator\SVGAttributesTrait::setTransformOrigin()](Class-SVGAttributesTrait#settransformorigin)
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale</a> 
+
+[[go to top]](#svgsimplegradient)
+
+---
+### flipVert
+Flips the element vertical.
+
+
+```php
+public SVGAttributesTrait::flipVert(float|string $xOrg = null, float|string $yOrg = null) : void
+
+```
+Note that the element is also moved by the horizontal flipping. Therefore it
+is recommended  to set the Y-origin of the transformation to the center of the
+element to be mirrored.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `xOrg` | **float &#124; string**  | x-position of the transformation origin |
+| `yOrg` | **float &#124; string**  | y-position of the transformation origin |
+
+
+**See Also:**
+- [\SKien\SVGCreator\SVGAttributesTrait::setTransformOrigin()](Class-SVGAttributesTrait#settransformorigin)
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale</a> 
+
+[[go to top]](#svgsimplegradient)
+
+---
+### getAttribute
+Gets any attribute.
+
+
+```php
+public SVGAttributesTrait::getAttribute(string $strName) : string
+
+```
+For not existing attributes, this method returns an empty string.
+Use `self::hasAttribute()` to check, if an attribute has been set so far or not.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strName` | **string**  |  |
+
+**Return Type:** *string*
+
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### getChildByName
+Gets first child element having requested name.
+
+
+```php
+public SVGElement::getChildByName(string $strName) : \SKien\SVGCreator\SVGElement|false
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strName` | **string**  |  |
+
+**Return Type:** *\SKien\SVGCreator\SVGElement|false*
+
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### getID
+Returns the 'id' attribute.
+
+
+```php
+public SVGAttributesTrait::getID() : string
+
+```
+
+
+
+**Return Type:** *string*
+
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### getName
+
+
+
+```php
+public SVGElement::getName() : string
+
+```
+
+
+
+**Return Type:** *string*
+
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### getStyle
+Gets the requested style.
+
+
+```php
+public SVGElement::getStyle(string $strName = null) : string
+
+```
+Gets the requested style. If a specific property is requested by name, the value
+of this property is returned, otherwise, the whole style definition is returned.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strName` | **string**  |  |
+
+**Return Type:** *string*
+
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### getValue
+
+
+
+```php
+public SVGElement::getValue() : string
+
+```
+
+
+
+**Return Type:** *string*
+
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### hasAttribute
+Checks, if the requested attribute exists.
+
+
+```php
+public SVGAttributesTrait::hasAttribute(string $strName) : bool
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strName` | **string**  |  |
+
+**Return Type:** *bool*
+
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### matrix
+Specifies a transformation in the form of a transformation matrix of six values.
+
+
+```php
+public SVGAttributesTrait::matrix((float|string)[]|string $matrix, float|string $xOrg = null, float|string $yOrg = null) : void
+
+```
+The matrix(a,b,c,d,e,f) is equivalent to applying the transformation matrix:
+<pre>
+    [a, c, e]
+    [b, d, f]
+    [0, 0, 1]
+</pre>
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `matrix` | **(float &#124; string)[] &#124; string**  |  |
+| `xOrg` | **float &#124; string**  |  |
+| `yOrg` | **float &#124; string**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#matrix">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#matrix</a> 
+
+[[go to top]](#svgsimplegradient)
+
+---
+### rotate
+Rotates the element by degrees.
+
+
+```php
+public SVGAttributesTrait::rotate(float $degree, float|string $xOrg = null, float|string $yOrg = null) : void
+
+```
+The origin around which the element is rotated by default is the top left
+corner (x=0, y=0).
+By specifying xOrg and yOrg, the element can be rotated around any other point.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `degree` | **float**  |  |
+| `xOrg` | **float &#124; string**  | x-position of the transformation origin |
+| `yOrg` | **float &#124; string**  | y-position of the transformation origin |
+
+
+**See Also:**
+- [\SKien\SVGCreator\SVGAttributesTrait::setTransformOrigin()](Class-SVGAttributesTrait#settransformorigin)
+
+[[go to top]](#svgsimplegradient)
+
+---
+### scale
+Scales the object by x and y.
+
+
+```php
+public SVGAttributesTrait::scale(float $x, float $y = null, float|string $xOrg = null, float|string $yOrg = null) : void
+
+```
+If y is not provided, it is set to be equal to x.
+Be aware that scaling will additionally move the element if the top left
+corner (in the element context - SVG or group) is different from 0, 0.
+<pre>
+rect(100, 100, 200, 50);
+scale(2, 0);
+// results in
+rect(200, 200, 400, 100);
+</pre>
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float**  |  |
+| `y` | **float**  |  |
+| `xOrg` | **float &#124; string**  | x-position of the transformation origin |
+| `yOrg` | **float &#124; string**  | y-position of the transformation origin |
+
+
+**See Also:**
+- [\SKien\SVGCreator\SVGAttributesTrait::setTransformOrigin()](Class-SVGAttributesTrait#settransformorigin)
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale</a> 
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setAttribute
+Sets any attribute.
+
+
+```php
+public SVGAttributesTrait::setAttribute(string $strName, mixed $value, bool $bUnset = false) : void
+
+```
+In case of a '**null**' `$value`, the `$bUnset` controls the behaviour: <br>
+`$bUnset == true`:   if the attribute already existst, it is removed <br>
+`$bUnset == false`:  the attribute will not be set nor created
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strName` | **string**  |  |
+| `value` | **mixed**  |  |
+| `bUnset` | **bool**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setClass
+Sets the 'class' attribute.
+
+
+```php
+public SVGAttributesTrait::setClass(string $strClass) : void
+
+```
+The class have to be defined inside of a style definition using the
+`SVG::addStyleDef()` method.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strClass` | **string**  |  |
+
+
+**See Also:**
+- [\SKien\SVGCreator\SVG::addStyleDef()](Class-SVG#addstyledef)
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setDashArray
+Sets the 'stroke-dasharray' attribute to define the stroke pattern.
+
+
+```php
+public SVGAttributesTrait::setDashArray(string|(float|string)[] $dashArray) : void
+
+```
+The stroke array consists of any number of values. The dash and gap are drawn
+alternately, each using the next value from the array. After the last value
+it starts again from the beginning. <br>
+If only one value is specified, line and gap have the same length.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `dashArray` | **string &#124; (float &#124; string)[]**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray</a> 
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setFillColor
+Sets the 'fill' attribute.
+
+
+```php
+public SVGAttributesTrait::setFillColor(string $strFillColor) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strFillColor` | **string**  | Can be any valid CSS color def. ('#RGB' &#124; '#RRGGBB' &#124; '#RRGGBBAA', 'colorname') |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setFilter
+Sets a filter.
+
+
+```php
+public SVGAttributesTrait::setFilter(string|\SKien\SVGCreator\Filter\SVGFilter $id) : void
+
+```
+The Filter ahve to be set to the SVG using the `SVG::addFilter` method.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Filter\SVGFilter**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setGradient
+Sets a gradient.
+
+
+```php
+public SVGAttributesTrait::setGradient(string|\SKien\SVGCreator\Gradients\SVGGradient $id) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Gradients\SVGGradient**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setID
+Sets the 'id' attribute.
+
+
+```php
+public SVGAttributesTrait::setID(string $strID) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strID` | **string**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setLanguage
+Sets the language(s), this element is intended for.
+
+
+```php
+public SVGAttributesTrait::setLanguage(string $strLang) : void
+
+```
+The property has only effact, if the element is a child of a `switch` element!
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strLang` | **string**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/systemLanguage">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/systemLanguage</a> 
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setRoot
+
+
+
+```php
+public SVGElement::setRoot(\SKien\SVGCreator\SVG $oRoot) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `oRoot` | **\SKien\SVGCreator\SVG**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setStrokeColor
+Sets the 'fill' attribute.
+
+
+```php
+public SVGAttributesTrait::setStrokeColor(string $strStrokeColor) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strStrokeColor` | **string**  | Can be any valid CSS color def. ('#RGB' &#124; '#RRGGBB' &#124; '#RRGGBBAA', 'colorname') |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setStrokeWidth
+Sets the 'stroke-width' attribute.
+
+
+```php
+public SVGAttributesTrait::setStrokeWidth(float $fltStrokeWidth) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `fltStrokeWidth` | **float**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setStyle
+Sets a style definition.
+
+
+```php
+public SVGElement::setStyle(string $strStyle) : void
+
+```
+The definition can contain one or more style properties (separated by a semicolon';')
+in CSS notation:
+<pre>
+propertyName1: propertyValue1; propertyName2: propertyValue2;
+</pre>
+If a specified property already exists in the styles, the existing value is overwritten.
+Other properties not included in this call will not be touched!
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strStyle` | **string**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setStyleOrClass
+Sets either the class or style of the element.
+
+
+```php
+public SVGElement::setStyleOrClass(string $strStyleOrClass) : void
+
+```
+If the parameter contains at least one ":", it is a style definition, otherwise
+the value is treated as a class name.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strStyleOrClass` | **string**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setTitle
+Adds an optional title for the element.
+
+
+```php
+public SVGElement::setTitle(string $strTitle) : void
+
+```
+The title will not be rendered as part of the image
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strTitle` | **string**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/title">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/title</a> 
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setTransformOrigin
+Sets the origin for an item's transformations.
+
+
+```php
+public SVGAttributesTrait::setTransformOrigin(float|string $xOrg = null, float|string $yOrg = null) : void
+
+```
+By default, the origin from which the element is transformed is the upper
+left corner of the context to which the element belongs (SVG, group). <br>
+> Exception ist the root &lt;svg&gt; element and &lt;svg&gt; elements that are a direct
+  child of a `foreignObject` whose transform-origin is 50% 50%. <br>
+By specifying xOrg and yOrg, the element can be transformed relative to any
+other point. <br>
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `xOrg` | **float &#124; string**  | x-position of the transformation origin |
+| `yOrg` | **float &#124; string**  | y-position of the transformation origin |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform-origin">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform-origin</a> 
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setValue
+
+
+
+```php
+public SVGElement::setValue(string $strValue) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strValue` | **string**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### skewX
+Skews the element along the x axis by a degree.
+
+
+```php
+public SVGAttributesTrait::skewX(float $degree) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `degree` | **float**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### skewY
+Skews the element along the y axis by a degree.
+
+
+```php
+public SVGAttributesTrait::skewY(float $degree) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `degree` | **float**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### translate
+Moves the object by y and y.
+
+
+```php
+public SVGAttributesTrait::translate(float $x, float $y = null) : void
+
+```
+If y is not provided, it is set to be equal to x.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float**  |  |
+| `y` | **float**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#translate">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#translate</a> 
+
+[[go to top]](#svgsimplegradient)
+
+---
+

@@ -5,7 +5,7 @@ Parent class:    **[\SKien\SVGCreator\Filter\Effects\SVGEffect](./Class-SV
 
 ---
 
-### Base class for ligting effects.
+### 
 
 
 
@@ -23,19 +23,21 @@ Parent class:    **[\SKien\SVGCreator\Filter\Effects\SVGEffect](./Class-SV
 |**Inherited methods**| |
 | [add](#add) ||
 | [addComment](#addcomment) |Adds a comment to the image.|
-| [addStyle](#addstyle) ||
+| [addStyle](#addstyle) |Adds the specified style property.|
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
 | [appendToDOM](#appendtodom) |Create DOM element and append it to the requested parent node.|
 | [flipHorz](#fliphorz) |Flips the element horizontal.|
 | [flipVert](#flipvert) |Flips the element vertical.|
 | [getAttribute](#getattribute) |Gets any attribute.|
+| [getChildByName](#getchildbyname) |Gets first child element having requested name.|
 | [getID](#getid) |Returns the 'id' attribute.|
 | [getName](#getname) ||
+| [getStyle](#getstyle) |Gets the requested style.|
 | [getValue](#getvalue) ||
 | [hasAttribute](#hasattribute) |Checks, if the requested attribute exists.|
 | [matrix](#matrix) |Specifies a transformation in the form of a transformation matrix of six values.|
 | [rotate](#rotate) |Rotates the element by degrees.|
-| [scale](#scale) |Scales then object by x and y.|
+| [scale](#scale) |Scales the object by x and y.|
 | [setAttribute](#setattribute) |Sets any attribute.|
 | [setClass](#setclass) |Sets the 'class' attribute.|
 | [setDashArray](#setdasharray) |Sets the 'stroke-dasharray' attribute to define the stroke pattern.|
@@ -49,7 +51,7 @@ Parent class:    **[\SKien\SVGCreator\Filter\Effects\SVGEffect](./Class-SV
 | [setRoot](#setroot) ||
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
-| [setStyle](#setstyle) ||
+| [setStyle](#setstyle) |Sets a style definition.|
 | [setStyleOrClass](#setstyleorclass) |Sets either the class or style of the element.|
 | [setTitle](#settitle) |Adds an optional title for the element.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
@@ -212,7 +214,7 @@ the image is set to true.
 
 ---
 ### addStyle
-
+Adds the specified style property.
 
 
 ```php
@@ -354,6 +356,29 @@ Use `self::hasAttribute()` to check, if an attribute has been set so far or not.
 [[go to top]](#svglightingeffect)
 
 ---
+### getChildByName
+Gets first child element having requested name.
+
+
+```php
+public SVGElement::getChildByName(string $strName) : \SKien\SVGCreator\SVGElement|false
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strName` | **string**  |  |
+
+**Return Type:** *\SKien\SVGCreator\SVGElement|false*
+
+
+
+[[go to top]](#svglightingeffect)
+
+---
 ### getID
 Returns the 'id' attribute.
 
@@ -382,6 +407,30 @@ public SVGElement::getName() : string
 ```
 
 
+
+**Return Type:** *string*
+
+
+
+[[go to top]](#svglightingeffect)
+
+---
+### getStyle
+Gets the requested style.
+
+
+```php
+public SVGElement::getStyle(string $strName = null) : string
+
+```
+Gets the requested style. If a specific property is requested by name, the value
+of this property is returned, otherwise, the whole style definition is returned.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strName` | **string**  |  |
 
 **Return Type:** *string*
 
@@ -489,7 +538,7 @@ By specifying xOrg and yOrg, the element can be rotated around any other point.
 
 ---
 ### scale
-Scales then object by x and y.
+Scales the object by x and y.
 
 
 ```php
@@ -803,14 +852,20 @@ public SVGAttributesTrait::setStrokeWidth(float $fltStrokeWidth) : void
 
 ---
 ### setStyle
-
+Sets a style definition.
 
 
 ```php
 public SVGElement::setStyle(string $strStyle) : void
 
 ```
-
+The definition can contain one or more style properties (separated by a semicolon';')
+in CSS notation:
+<pre>
+propertyName1: propertyValue1; propertyName2: propertyValue2;
+</pre>
+If a specified property already exists in the styles, the existing value is overwritten.
+Other properties not included in this call will not be touched!
 
 **Parameters:**
 

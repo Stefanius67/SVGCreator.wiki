@@ -4,7 +4,7 @@ Implements:    **\Stringable**
 
 ---
 
-### Class to maintain a list of styles.
+### 
 
 
 
@@ -19,6 +19,7 @@ Implements:    **\Stringable**
 | [__construct](#__construct) |Maintains a list of styles.|
 | [__toString](#__tostring) |Converts the object to a readable string to use in CSS or other style definitions.|
 | [addToDOMNode](#addtodomnode) |Adds the style definition to a DOM element.|
+| [clear](#clear) |Clears the ArrayObject data.|
 | [parse](#parse) |Parses the given style definitions into the internal list.|
 
 ## Methods
@@ -68,7 +69,7 @@ Adds the style definition to a DOM element.
 
 
 ```php
-public Style::addToDOMNode(\DOMElement $oNode) : void
+public Style::addToDOMNode(\DOMElement $oNode) : \DOMElement
 
 ```
 The composed style string is set as 'style' attribute.
@@ -78,6 +79,24 @@ The composed style string is set as 'style' attribute.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oNode` | **\DOMElement**  |  |
+
+**Return Type:** *\DOMElement*
+
+
+
+[[go to top]](#style)
+
+---
+### clear
+Clears the ArrayObject data.
+
+
+```php
+public Style::clear() : void
+
+```
+
+
 
 
 [[go to top]](#style)

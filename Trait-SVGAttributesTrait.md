@@ -3,17 +3,9 @@ Full name:     **\SKien\SVGCreator\SVGAttributesTrait**
 
 ---
 
-### Trait for the maintenance of the SVG core attributes and transformations.
+### 
 
-#### Supported transformations:
-- translate()
-- scale()
-- flipHorz()  => scale(-1, 1)
-- flipVert()  => scale(1, -1)
-- rotate()
-- skewX()
-- skewY()
-- matrix()
+
 
 
 
@@ -31,7 +23,7 @@ Full name:     **\SKien\SVGCreator\SVGAttributesTrait**
 | [hasAttribute](#hasattribute) |Checks, if the requested attribute exists.|
 | [matrix](#matrix) |Specifies a transformation in the form of a transformation matrix of six values.|
 | [rotate](#rotate) |Rotates the element by degrees.|
-| [scale](#scale) |Scales then object by x and y.|
+| [scale](#scale) |Scales the object by x and y.|
 | [setAttribute](#setattribute) |Sets any attribute.|
 | [setClass](#setclass) |Sets the 'class' attribute.|
 | [setDashArray](#setdasharray) |Sets the 'stroke-dasharray' attribute to define the stroke pattern.|
@@ -247,7 +239,7 @@ By specifying xOrg and yOrg, the element can be rotated around any other point.
 
 ---
 ### scale
-Scales then object by x and y.
+Scales the object by x and y.
 
 
 ```php

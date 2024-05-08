@@ -4,7 +4,7 @@ Implements:    **\Stringable**
 
 ---
 
-### Class to maintain a list of attributes.
+### 
 
 
 
@@ -19,6 +19,7 @@ Implements:    **\Stringable**
 | [__construct](#__construct) |Maintains a list of attributes.|
 | [__toString](#__tostring) |Converts the object to a readable string to use in HTML or other attribute definitions.|
 | [addToDOMNode](#addtodomnode) |Adds the attributes to a DOM element.|
+| [clear](#clear) |Clears the ArrayObject data.|
 | [parse](#parse) |Parses the given list of attributes into the internal list.|
 
 ## Methods
@@ -68,7 +69,7 @@ Adds the attributes to a DOM element.
 
 
 ```php
-public Attrib::addToDOMNode(\DOMElement $oNode) : void
+public Attrib::addToDOMNode(\DOMElement $oNode) : \DOMElement
 
 ```
 
@@ -78,6 +79,24 @@ public Attrib::addToDOMNode(\DOMElement $oNode) : void
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oNode` | **\DOMElement**  |  |
+
+**Return Type:** *\DOMElement*
+
+
+
+[[go to top]](#attrib)
+
+---
+### clear
+Clears the ArrayObject data.
+
+
+```php
+public Attrib::clear() : void
+
+```
+
+
 
 
 [[go to top]](#attrib)

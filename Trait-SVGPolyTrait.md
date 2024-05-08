@@ -3,9 +3,7 @@ Full name:     **\SKien\SVGCreator\Shapes\SVGPolyTrait**
 
 ---
 
-### Helper trait for poly elements
-- Polyline
-- Polygon
+### 
 
 
 
