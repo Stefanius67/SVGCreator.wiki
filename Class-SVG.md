@@ -4,9 +4,9 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ---
 
-### TODO: REVIEW
+### Class to maintain the root element of a SVG image.
 
-
+TODO: REVIEW
 
 
 
@@ -35,17 +35,17 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Initialization of the core element properties.|
+| [__construct](#__construct) |Creates a SVG root element.|
 | [addDef](#adddef) ||
 | [addFilter](#addfilter) |Adds a filter to the SVG defs.|
 | [addStyleDef](#addstyledef) |Adds global style to the image.|
 | [buildDOM](#builddom) |Create DOM element and append it to the requested parent node.|
 | [buildID](#buildid) |Build an unique ID for the requested element.|
 | [getSVG](#getsvg) |Gets the SVG - source as string.|
-| [isPrettyOutput](#isprettyoutput) ||
+| [isPrettyOutput](#isprettyoutput) |Gets the 'pretty output' mode.|
 | [output](#output) |Outputs the image preceeded by the HTTP header.|
 | [save](#save) ||
-| [setPrettyOutput](#setprettyoutput) ||
+| [setPrettyOutput](#setprettyoutput) |Sets or resets the 'pretty output' mode.|
 | [setSize](#setsize) |Sets the size of the image.|
 | [setViewbox](#setviewbox) |Sets the viewbox for the image.|
 |**Inherited methods**| |
@@ -53,11 +53,11 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) |Adds the specified style property.|
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
-| [appendToDOM](#appendtodom) |Create DOM element and append it to the requested parent node.|
+| [appendToDOM](#appendtodom) |Creates a DOM element and append it to the requested parent node.|
 | [flipHorz](#fliphorz) |Flips the element horizontal.|
 | [flipVert](#flipvert) |Flips the element vertical.|
 | [getAttribute](#getattribute) |Gets any attribute.|
-| [getChildByName](#getchildbyname) |Gets first child element having requested name.|
+| [getChildByName](#getchildbyname) |Gets the first child element having the requested name.|
 | [getID](#getid) |Returns the 'id' attribute.|
 | [getName](#getname) |Returns the current element name.|
 | [getStyle](#getstyle) |Gets the requested style.|
@@ -79,7 +79,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
 | [setStyleOrClass](#setstyleorclass) |Sets either the class or style of the element.|
-| [setTitle](#settitle) |Adds an optional title for the element.|
+| [setTitle](#settitle) |Adds an optional title to the element.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
 | [setValue](#setvalue) |Sets the element value.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
@@ -89,16 +89,13 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Methods
 
 ### __construct
-Initialization of the core element properties.
+Creates a SVG root element.
 
 
 ```php
 public SVG::__construct()
 ```
-The `$strStyleOrClass` parameter can be used to assign either a class or a
-style to the element at creation (in most cases only one of both is needed).
-If some styles are needed in addition to a given class (or vice versa), simply
-use the `setStyle(), addStyle()` or `setClass()` methods in addition.
+
 
 
 
@@ -231,7 +228,7 @@ public SVG::getSVG() : string
 
 ---
 ### isPrettyOutput
-
+Gets the 'pretty output' mode.
 
 
 ```php
@@ -284,20 +281,22 @@ public SVG::save(string $strFilename) : void
 
 ---
 ### setPrettyOutput
-
+Sets or resets the 'pretty output' mode.
 
 
 ```php
 public SVG::setPrettyOutput(bool $bPretty) : void
 
 ```
-
+If the 'pretty output' mode is enabled, the resulting SVG image is formatted
+for better human readability and comments are inserted. If the mode is
+deactivate (default), white spaces are preserved and no comments are included.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bPretty` | **bool**  |  |
+| `bPretty` | **bool**  | set or reset the 'pretty output' mode |
 
 
 [[go to top]](#svg)
@@ -361,17 +360,17 @@ Adds any child element to this element.
 public SVGElement::add(\SKien\SVGCreator\SVGElement $oElement) : \SKien\SVGCreator\SVGElement
 
 ```
-The root element is passed recursive to all childsif valid.
+If an own valid root is set, it is passed to the new child element.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oElement` | **\SKien\SVGCreator\SVGElement**  |  |
+| `oElement` | **\SKien\SVGCreator\SVGElement**  | element to add |
 
 **Return Type:** *\SKien\SVGCreator\SVGElement*
 
-
+added element
 
 [[go to top]](#svg)
 
@@ -391,7 +390,7 @@ the image is set to true.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strComment` | **string**  |  |
+| `strComment` | **string**  | comment to add |
 
 
 [[go to top]](#svg)
@@ -405,14 +404,14 @@ Adds the specified style property.
 public SVGElement::addStyle(string $strName, float|string $value) : void
 
 ```
-
+Numeric values will be converted to strings.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string**  |  |
-| `value` | **float &#124; string**  |  |
+| `strName` | **string**  | name of the property to set |
+| `value` | **float &#124; string**  | value of the property to set |
 
 
 [[go to top]](#svg)
@@ -440,7 +439,7 @@ a blank.
 
 ---
 ### appendToDOM
-Create DOM element and append it to the requested parent node.
+Creates a DOM element and append it to the requested parent node.
 
 
 ```php
@@ -453,11 +452,11 @@ public SVGElement::appendToDOM(\DOMNode $oParent) : \DOMNode|false
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oParent` | **\DOMNode**  |  |
+| `oParent` | **\DOMNode**  | the parent node to append the created node |
 
 **Return Type:** *\DOMNode|false*
 
-
+the created node
 
 [[go to top]](#svg)
 
@@ -541,7 +540,7 @@ Use `self::hasAttribute()` to check, if an attribute has been set so far or not.
 
 ---
 ### getChildByName
-Gets first child element having requested name.
+Gets the first child element having the requested name.
 
 
 ```php
@@ -614,11 +613,11 @@ of this property is returned, otherwise, the whole style definition is returned.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string**  |  |
+| `strName` | **string**  | name of the property to get or `null` for whole style definition |
 
 **Return Type:** *string*
 
-
+value of the property or the whole style definition
 
 [[go to top]](#svg)
 
@@ -941,13 +940,13 @@ Sets the root element of the image.
 public SVGElement::setRoot(\SKien\SVGCreator\SVG $oRoot) : void
 
 ```
-The root element represents the `&gt;svg&lt;` root node of the SVG defiition.
+The root element represents the `[svg]` root node of the SVG defiition.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oRoot` | **\SKien\SVGCreator\SVG**  |  |
+| `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
 
 
 [[go to top]](#svg)
@@ -1001,19 +1000,19 @@ Sets a style definition.
 public SVGElement::setStyle(string $strStyle) : void
 
 ```
-The definition can contain one or more style properties (separated by a semicolon';')
+The definition can contain one or more style properties (separated by a semicolon ';')
 in CSS notation:
 <pre>
 propertyName1: propertyValue1; propertyName2: propertyValue2;
 </pre>
-If a specified property already exists in the styles, the existing value is overwritten.
-Other properties not included in this call will not be touched!
+If a specified property already exists in the elements styles, the existing value is
+overwritten. Other properties not included in this definition will not be touched!
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strStyle` | **string**  |  |
+| `strStyle` | **string**  | style definition |
 
 
 [[go to top]](#svg)
@@ -1027,21 +1026,21 @@ Sets either the class or style of the element.
 public SVGElement::setStyleOrClass(string $strStyleOrClass) : void
 
 ```
-If the parameter contains at least one ":", it is a style definition, otherwise
-the value is treated as a class name.
+If the parameter contains at least one ":", it is seen as a style definition,
+otherwise the value is treated as a class name.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strStyleOrClass` | **string**  |  |
+| `strStyleOrClass` | **string**  | style definition or classname |
 
 
 [[go to top]](#svg)
 
 ---
 ### setTitle
-Adds an optional title for the element.
+Adds an optional title to the element.
 
 
 ```php

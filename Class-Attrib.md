@@ -4,7 +4,7 @@ Implements:    **\Stringable**
 
 ---
 
-### 
+### Class to maintain a list of attributes.
 
 
 
@@ -37,26 +37,29 @@ public Attrib::__construct(string|array<string,string|float> $attrib = '')
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `attrib` | **string &#124; array<string,string &#124; float>**  |  |
+| `attrib` | **string &#124; array<string,string &#124; float>**  | initial attributes |
 
 
 [[go to top]](#attrib)
 
 ---
 ### __toString
-Converts the object to a readable string to use in HTML or other attribute definitions.
+Converts the object to a readable string to use in HTML or other attribute
+definitions.
 
 
 ```php
 public Attrib::__toString() : string
 
 ```
-{@inheritDoc}
+An attribute is represented by its name, which is assigned its value in double
+quotation marks using the '=' character. Multiple attributes are separated from
+each other by spaces.
 
 
 **Return Type:** *string*
 
-
+the complete attribute list
 
 **See Also:**
 - [\Stringable::__toString()](Class-Stringable#__tostring)
@@ -78,7 +81,7 @@ public Attrib::addToDOMNode(\DOMElement $oNode) : \DOMElement
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oNode` | **\DOMElement**  |  |
+| `oNode` | **\DOMElement**  | node to add the attributes to |
 
 **Return Type:** *\DOMElement*
 
@@ -110,13 +113,14 @@ Parses the given list of attributes into the internal list.
 public Attrib::parse(string $strAttributes) : void
 
 ```
-
+Attributes can only be recognized correctly, if the value is enclosed in double
+quotation marks.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strAttributes` | **string**  |  |
+| `strAttributes` | **string**  | list of attributes |
 
 
 [[go to top]](#attrib)

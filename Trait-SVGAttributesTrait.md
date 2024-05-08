@@ -3,9 +3,19 @@ Full name:     **\SKien\SVGCreator\SVGAttributesTrait**
 
 ---
 
-### 
+### Trait for the maintenance of the SVG core attributes and transformations.
 
+TODO: REVIEW
 
+#### Supported transformations:
+- translate()
+- scale()
+- flipHorz()  => scale(-1, 1)
+- flipVert()  => scale(1, -1)
+- rotate()
+- skewX()
+- skewY()
+- matrix()
 
 
 

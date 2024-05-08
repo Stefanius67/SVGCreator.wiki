@@ -7,19 +7,19 @@
 
 | Class | Description |
 |---    |---          |
-| [SVG](./Class-SVG) | TODO: REVIEW|
-| [SVGCData](./Class-SVGCData) | TODO: REVIEW|
-| [SVGComment](./Class-SVGComment) | TODO: REVIEW|
-| [SVGElement](./Class-SVGElement) | TODO: REVIEW|
-| [SVGGroup](./Class-SVGGroup) | TODO: REVIEW|
-| [SVGImage](./Class-SVGImage) | TODO: REVIEW|
+| [SVG](./Class-SVG) | Class to maintain the root element of a SVG image.|
+| [SVGCData](./Class-SVGCData) | Class to create CData elements inside of the SVG image.|
+| [SVGComment](./Class-SVGComment) | Class to insert a comment to the SVG image.|
+| [SVGElement](./Class-SVGElement) | Base class for all SVG elements.|
+| [SVGGroup](./Class-SVGGroup) | Class to group multiple elements.|
+| [SVGImage](./Class-SVGImage) | Element that includes other images inside the SVG document.|
 
 
 #### Traits
 
 | Trait | Description |
 |---    |---          |
-| [SVGAttributesTrait](./Trait-SVGAttributesTrait) | |
+| [SVGAttributesTrait](./Trait-SVGAttributesTrait) | Trait for the maintenance of the SVG core attributes and transformations.|
 
 
 
@@ -30,13 +30,13 @@
 
 | Class | Description |
 |---    |---          |
-| [SVGBlurShadowFilter](./Class-SVGBlurShadowFilter) | TODO: REVIEW|
-| [SVGCamouflageFilter](./Class-SVGCamouflageFilter) | TODO: REVIEW|
-| [SVGDropShadowFilter](./Class-SVGDropShadowFilter) | TODO: REVIEW|
-| [SVGFilter](./Class-SVGFilter) | TODO: REVIEW|
-| [SVGRoughplasterFilter](./Class-SVGRoughplasterFilter) | TODO: REVIEW|
-| [SVGSaturationFilter](./Class-SVGSaturationFilter) | TODO: REVIEW|
-| [SVGWoodFilter](./Class-SVGWoodFilter) | TODO: REVIEW|
+| [SVGBlurShadowFilter](./Class-SVGBlurShadowFilter) | Filter that creates a blur drop shadow of the input image.|
+| [SVGCamouflageFilter](./Class-SVGCamouflageFilter) | Filter that creates a random &#039;camouflage&#039; pattern.|
+| [SVGDropShadowFilter](./Class-SVGDropShadowFilter) | Simple filter that uses the DropShaddowEffect.|
+| [SVGFilter](./Class-SVGFilter) | Container element for several filter effects.|
+| [SVGRoughplasterFilter](./Class-SVGRoughplasterFilter) | Filter that creates a &#039;roughplaster&#039; texture.|
+| [SVGSaturationFilter](./Class-SVGSaturationFilter) | Simple filter that controls the color saturation.|
+| [SVGWoodFilter](./Class-SVGWoodFilter) | Filter that creates a wood texture.|
 
 
 
@@ -47,20 +47,20 @@
 
 | Class | Description |
 |---    |---          |
-| [SVGBlendEffect](./Class-SVGBlendEffect) | TODO: REVIEW|
-| [SVGColorMatrixEffect](./Class-SVGColorMatrixEffect) | TODO: REVIEW|
-| [SVGComponentTransferEffect](./Class-SVGComponentTransferEffect) | TODO: REVIEW|
-| [SVGCompositeEffect](./Class-SVGCompositeEffect) | TODO: REVIEW|
-| [SVGDiffuseLightingEffect](./Class-SVGDiffuseLightingEffect) | TODO: REVIEW|
-| [SVGDropShadowEffect](./Class-SVGDropShadowEffect) | TODO: REVIEW|
-| [SVGEffect](./Class-SVGEffect) | TODO: REVIEW|
-| [SVGFloodEffect](./Class-SVGFloodEffect) | TODO: REVIEW|
-| [SVGGaussianBlurEffect](./Class-SVGGaussianBlurEffect) | TODO: REVIEW|
-| [SVGLightingEffect](./Class-SVGLightingEffect) | TODO: REVIEW|
-| [SVGMergeEffect](./Class-SVGMergeEffect) | TODO: REVIEW|
+| [SVGBlendEffect](./Class-SVGBlendEffect) | This effect composes two objects together ruled by a certain blending mode.|
+| [SVGColorMatrixEffect](./Class-SVGColorMatrixEffect) | This filter changes colors based on a transformation matrix.|
+| [SVGComponentTransferEffect](./Class-SVGComponentTransferEffect) | This effect performs color-component-wise remapping of data for each pixel.|
+| [SVGCompositeEffect](./Class-SVGCompositeEffect) | This effect performs the combination of two input images pixel-wise.|
+| [SVGDiffuseLightingEffect](./Class-SVGDiffuseLightingEffect) | This effect lights an image using the alpha channel as a bump map.|
+| [SVGDropShadowEffect](./Class-SVGDropShadowEffect) | Effect creating a drop shadow of the input image.|
+| [SVGEffect](./Class-SVGEffect) | Baseclass for any filter effects.|
+| [SVGFloodEffect](./Class-SVGFloodEffect) | This filter fills the filter subregion with the given color and opacity.|
+| [SVGGaussianBlurEffect](./Class-SVGGaussianBlurEffect) | This filter blurs the input image.|
+| [SVGLightingEffect](./Class-SVGLightingEffect) | Base class for ligting effects.|
+| [SVGMergeEffect](./Class-SVGMergeEffect) | This filter primitive composes two objects together ruled by a certain blending mode.|
 | [SVGOffsetEffect](./Class-SVGOffsetEffect) | TODO: REVIEW|
-| [SVGSpecularLightingEffect](./Class-SVGSpecularLightingEffect) | TODO: REVIEW|
-| [SVGTurbulenceEffect](./Class-SVGTurbulenceEffect) | TODO: REVIEW|
+| [SVGSpecularLightingEffect](./Class-SVGSpecularLightingEffect) | This effect lights an image using the alpha channel as a bump map.|
+| [SVGTurbulenceEffect](./Class-SVGTurbulenceEffect) | This effect fills the filter subregion with the given color and opacity.|
 
 
 
@@ -72,10 +72,10 @@
 | Class | Description |
 |---    |---          |
 | [SVGGradient](./Class-SVGGradient) | TODO: REVIEW|
-| [SVGGradientStop](./Class-SVGGradientStop) | TODO: REVIEW|
+| [SVGGradientStop](./Class-SVGGradientStop) | Stop element for a gradient definition.|
 | [SVGLinearGradient](./Class-SVGLinearGradient) | TODO: REVIEW|
-| [SVGRadialGradient](./Class-SVGRadialGradient) | TODO: REVIEW|
-| [SVGSimpleGradient](./Class-SVGSimpleGradient) | TODO: REVIEW|
+| [SVGRadialGradient](./Class-SVGRadialGradient) | Creates a radial gradient.|
+| [SVGSimpleGradient](./Class-SVGSimpleGradient) | Creates a simple gradient from colorFrom to colorTo.|
 
 
 
@@ -86,8 +86,8 @@
 
 | Class | Description |
 |---    |---          |
-| [Attrib](./Class-Attrib) | |
-| [Style](./Class-Style) | |
+| [Attrib](./Class-Attrib) | Class to maintain a list of attributes.|
+| [Style](./Class-Style) | Class to maintain a list of styles.|
 
 
 
@@ -98,21 +98,21 @@
 
 | Class | Description |
 |---    |---          |
-| [SVGCircle](./Class-SVGCircle) | TODO: REVIEW|
-| [SVGEllipse](./Class-SVGEllipse) | TODO: REVIEW|
-| [SVGLine](./Class-SVGLine) | TODO: REVIEW|
+| [SVGCircle](./Class-SVGCircle) | Element to draw a circle.|
+| [SVGEllipse](./Class-SVGEllipse) | Element to draw a ellipse.|
+| [SVGLine](./Class-SVGLine) | Element to draw a line.|
 | [SVGPath](./Class-SVGPath) | TODO: REVIEW|
-| [SVGPolygon](./Class-SVGPolygon) | TODO: REVIEW|
-| [SVGPolyline](./Class-SVGPolyline) | TODO: REVIEW|
-| [SVGRect](./Class-SVGRect) | TODO: REVIEW|
-| [SVGShape](./Class-SVGShape) | TODO: REVIEW|
+| [SVGPolygon](./Class-SVGPolygon) | Element that creates a closed shape consisting of a set of connected straight<br />lines.|
+| [SVGPolyline](./Class-SVGPolyline) | Element that creates straight lines connecting several points.|
+| [SVGRect](./Class-SVGRect) | Element to draw a rect.|
+| [SVGShape](./Class-SVGShape) | Base class for all shapes.|
 
 
 #### Traits
 
 | Trait | Description |
 |---    |---          |
-| [SVGPolyTrait](./Trait-SVGPolyTrait) | |
+| [SVGPolyTrait](./Trait-SVGPolyTrait) | Helper trait for poly elements.|
 
 
 
@@ -123,8 +123,8 @@
 
 | Class | Description |
 |---    |---          |
-| [SVGText](./Class-SVGText) | TODO: REVIEW|
-| [SVGTextPath](./Class-SVGTextPath) | TODO: REVIEW|
+| [SVGText](./Class-SVGText) | Element that draws text.|
+| [SVGTextPath](./Class-SVGTextPath) | Element that renders text along the shape of a `path`.|
 
 
 

@@ -3,9 +3,7 @@ Full name:     **\SKien\SVGCreator\SVGElement**
 
 ---
 
-### TODO: REVIEW
-
-Base class for all SVG elements.
+### Base class for all SVG elements.
 
 Just as an SVG graphic is built in an XML structure, this package is based on
 elements that are hierarchically linked to one another in a parent-child
@@ -30,15 +28,15 @@ moved to the `SVGAttributesTrait` helper trait.
 | [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) |Adds the specified style property.|
-| [appendToDOM](#appendtodom) |Create DOM element and append it to the requested parent node.|
-| [getChildByName](#getchildbyname) |Gets first child element having requested name.|
+| [appendToDOM](#appendtodom) |Creates a DOM element and append it to the requested parent node.|
+| [getChildByName](#getchildbyname) |Gets the first child element having the requested name.|
 | [getName](#getname) |Returns the current element name.|
 | [getStyle](#getstyle) |Gets the requested style.|
 | [getValue](#getvalue) |Returns the current element value.|
 | [setRoot](#setroot) |Sets the root element of the image.|
 | [setStyle](#setstyle) |Sets a style definition.|
 | [setStyleOrClass](#setstyleorclass) |Sets either the class or style of the element.|
-| [setTitle](#settitle) |Adds an optional title for the element.|
+| [setTitle](#settitle) |Adds an optional title to the element.|
 | [setValue](#setvalue) |Sets the element value.|
 |**Inherited methods**| |
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
@@ -99,17 +97,17 @@ Adds any child element to this element.
 public SVGElement::add(\SKien\SVGCreator\SVGElement $oElement) : \SKien\SVGCreator\SVGElement
 
 ```
-The root element is passed recursive to all childsif valid.
+If an own valid root is set, it is passed to the new child element.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oElement` | **\SKien\SVGCreator\SVGElement**  |  |
+| `oElement` | **\SKien\SVGCreator\SVGElement**  | element to add |
 
 **Return Type:** *\SKien\SVGCreator\SVGElement*
 
-
+added element
 
 [[go to top]](#svgelement)
 
@@ -129,7 +127,7 @@ the image is set to true.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strComment` | **string**  |  |
+| `strComment` | **string**  | comment to add |
 
 
 [[go to top]](#svgelement)
@@ -143,21 +141,21 @@ Adds the specified style property.
 public SVGElement::addStyle(string $strName, float|string $value) : void
 
 ```
-
+Numeric values will be converted to strings.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string**  |  |
-| `value` | **float &#124; string**  |  |
+| `strName` | **string**  | name of the property to set |
+| `value` | **float &#124; string**  | value of the property to set |
 
 
 [[go to top]](#svgelement)
 
 ---
 ### appendToDOM
-Create DOM element and append it to the requested parent node.
+Creates a DOM element and append it to the requested parent node.
 
 
 ```php
@@ -170,17 +168,17 @@ public SVGElement::appendToDOM(\DOMNode $oParent) : \DOMNode|false
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oParent` | **\DOMNode**  |  |
+| `oParent` | **\DOMNode**  | the parent node to append the created node |
 
 **Return Type:** *\DOMNode|false*
 
-
+the created node
 
 [[go to top]](#svgelement)
 
 ---
 ### getChildByName
-Gets first child element having requested name.
+Gets the first child element having the requested name.
 
 
 ```php
@@ -235,11 +233,11 @@ of this property is returned, otherwise, the whole style definition is returned.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string**  |  |
+| `strName` | **string**  | name of the property to get or `null` for whole style definition |
 
 **Return Type:** *string*
 
-
+value of the property or the whole style definition
 
 [[go to top]](#svgelement)
 
@@ -270,13 +268,13 @@ Sets the root element of the image.
 public SVGElement::setRoot(\SKien\SVGCreator\SVG $oRoot) : void
 
 ```
-The root element represents the `&gt;svg&lt;` root node of the SVG defiition.
+The root element represents the `[svg]` root node of the SVG defiition.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oRoot` | **\SKien\SVGCreator\SVG**  |  |
+| `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
 
 
 [[go to top]](#svgelement)
@@ -290,19 +288,19 @@ Sets a style definition.
 public SVGElement::setStyle(string $strStyle) : void
 
 ```
-The definition can contain one or more style properties (separated by a semicolon';')
+The definition can contain one or more style properties (separated by a semicolon ';')
 in CSS notation:
 <pre>
 propertyName1: propertyValue1; propertyName2: propertyValue2;
 </pre>
-If a specified property already exists in the styles, the existing value is overwritten.
-Other properties not included in this call will not be touched!
+If a specified property already exists in the elements styles, the existing value is
+overwritten. Other properties not included in this definition will not be touched!
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strStyle` | **string**  |  |
+| `strStyle` | **string**  | style definition |
 
 
 [[go to top]](#svgelement)
@@ -316,21 +314,21 @@ Sets either the class or style of the element.
 public SVGElement::setStyleOrClass(string $strStyleOrClass) : void
 
 ```
-If the parameter contains at least one ":", it is a style definition, otherwise
-the value is treated as a class name.
+If the parameter contains at least one ":", it is seen as a style definition,
+otherwise the value is treated as a class name.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strStyleOrClass` | **string**  |  |
+| `strStyleOrClass` | **string**  | style definition or classname |
 
 
 [[go to top]](#svgelement)
 
 ---
 ### setTitle
-Adds an optional title for the element.
+Adds an optional title to the element.
 
 
 ```php
