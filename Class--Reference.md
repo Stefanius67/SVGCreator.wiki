@@ -11,7 +11,7 @@
 | [SVGCData](./Class-SVGCData) | Class to create CData elements inside of the SVG image.|
 | [SVGComment](./Class-SVGComment) | Class to insert a comment to the SVG image.|
 | [SVGElement](./Class-SVGElement) | Base class for all SVG elements.|
-| [SVGGroup](./Class-SVGGroup) | Class to group multiple elements.|
+| [SVGGroup](./Class-SVGGroup) | Class to group other elements.|
 | [SVGImage](./Class-SVGImage) | Element that includes other images inside the SVG document.|
 
 

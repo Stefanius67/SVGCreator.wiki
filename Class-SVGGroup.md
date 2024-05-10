@@ -4,12 +4,16 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ---
 
-### Class to group multiple elements.
+### Class to group other elements.
 
 TODO: REVIEW
 
 Grouping elements can be helpful to perform transformations or apply
 filter to a logical group of elements inside of an image.
+
+Transformations applied to a group element are performed on its child elements, and
+its attributes are inherited by its children. It can also group multiple elements to
+be referenced later with the `use` element.
 
 
 
@@ -454,7 +458,7 @@ Scales the object by x and y.
 public SVGAttributesTrait::scale(float $x, float $y = null, float|string $xOrg = null, float|string $yOrg = null) : void
 
 ```
-If y is not provided, it is set to be equal to x.
+If `y` is not provided, it is set to be equal to `x`.
 Be aware that scaling will additionally move the element if the top left
 corner (in the element context - SVG or group) is different from 0, 0.
 <pre>

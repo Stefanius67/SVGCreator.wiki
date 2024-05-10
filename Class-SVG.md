@@ -8,6 +8,14 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 TODO: REVIEW
 
+An instance of this class can be used to
+- generate a '*.svg' image file using the `save()` method.
+- for direct output including appropriate http header using the `output()` method.
+- embedd it into another svg image using the `add()` method of the image where to embed.
+- directly insert the resulting code in html code using the `getSVG()` method.
+
+To get a more readable output, the 'pretty output' can be enabled.
+
 
 
 
@@ -36,15 +44,15 @@ TODO: REVIEW
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates a SVG root element.|
-| [addDef](#adddef) ||
+| [addDef](#adddef) |Adds a element to the imag definitions (`defs`).|
 | [addFilter](#addfilter) |Adds a filter to the SVG defs.|
 | [addStyleDef](#addstyledef) |Adds global style to the image.|
-| [buildDOM](#builddom) |Create DOM element and append it to the requested parent node.|
-| [buildID](#buildid) |Build an unique ID for the requested element.|
+| [buildDOM](#builddom) |Creates a DOM document containing the svg definitions.|
+| [buildID](#buildid) |Builds an unique ID for the requested element.|
 | [getSVG](#getsvg) |Gets the SVG - source as string.|
 | [isPrettyOutput](#isprettyoutput) |Gets the 'pretty output' mode.|
 | [output](#output) |Outputs the image preceeded by the HTTP header.|
-| [save](#save) ||
+| [save](#save) |Saves the image to a file with the given filename.|
 | [setPrettyOutput](#setprettyoutput) |Sets or resets the 'pretty output' mode.|
 | [setSize](#setsize) |Sets the size of the image.|
 | [setViewbox](#setviewbox) |Sets the viewbox for the image.|
@@ -93,30 +101,41 @@ Creates a SVG root element.
 
 
 ```php
-public SVG::__construct()
+public SVG::__construct(bool $bRoot = true)
 ```
+The svg element is a container that defines a new coordinate system and viewport.
+It is used as the outermost element of SVG documents (*-> the root*), but it can
+also be used to embed an SVG fragment inside an SVG or HTML document. <br>
+> **Note:** <br>
+> The xmlns attribute is only required on the svg root element of SVG documents,
+> or inside HTML documents with XML serialization.
 
+**Parameters:**
 
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `bRoot` | **bool**  | element is the root element of an image. |
 
 
 [[go to top]](#svg)
 
 ---
 ### addDef
-
+Adds a element to the imag definitions (`defs`).
 
 
 ```php
 public SVG::addDef(\SKien\SVGCreator\SVGElement $oElement) : \SKien\SVGCreator\SVGElement
 
 ```
-
+If the element has no ID set so far, an unique id for the element type is
+generated and set.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oElement` | **\SKien\SVGCreator\SVGElement**  |  |
+| `oElement` | **\SKien\SVGCreator\SVGElement**  | the element to add |
 
 **Return Type:** *\SKien\SVGCreator\SVGElement*
 
@@ -133,7 +152,8 @@ Adds a filter to the SVG defs.
 public SVG::addFilter(\SKien\SVGCreator\Filter\SVGFilter $oFilter) : \SKien\SVGCreator\Filter\SVGFilter
 
 ```
-> This method mainly exist for typesafe returning of the added filter.
+> This method directly calls `addDef()` and  mainly exist for typesafe returning
+> of the added filter.
 
 **Parameters:**
 
@@ -153,23 +173,29 @@ Adds global style to the image.
 
 
 ```php
-public SVG::addStyleDef(string $strStyleDef) : void
+public SVG::addStyleDef(string $strStyleDef, string $strMedia = null) : void
 
 ```
-
+A style element allows style sheets to be embedded directly within SVG content. <br>
+> **Note:** <br>
+> SVG's style element has the same attributes as the corresponding element in HTML
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strStyleDef` | **string**  |  |
+| `strStyleDef` | **string**  | content of the stylesheet |
+| `strMedia` | **string**  | an optional media query |
 
+
+**See Also:**
+- <a target="_blank" href="ht">ht</a> 
 
 [[go to top]](#svg)
 
 ---
 ### buildDOM
-Create DOM element and append it to the requested parent node.
+Creates a DOM document containing the svg definitions.
 
 
 ```php
@@ -187,7 +213,7 @@ public SVG::buildDOM() : \DOMDocument
 
 ---
 ### buildID
-Build an unique ID for the requested element.
+Builds an unique ID for the requested element.
 
 
 ```php
@@ -261,7 +287,7 @@ public SVG::output() : void
 
 ---
 ### save
-
+Saves the image to a file with the given filename.
 
 
 ```php
@@ -310,7 +336,9 @@ Sets the size of the image.
 public SVG::setSize(string|float $width, string|float $height) : void
 
 ```
-
+> **Note:** <br>
+> In an HTML document if both the viewBox and width attributes are omitted,
+> the svg element will be rendered with a width of 300px.
 
 **Parameters:**
 
@@ -344,6 +372,9 @@ and `height` represent its dimensions.
 | `width` | **float**  |  |
 | `height` | **float**  |  |
 
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox</a> 
 
 [[go to top]](#svg)
 
@@ -728,7 +759,7 @@ Scales the object by x and y.
 public SVGAttributesTrait::scale(float $x, float $y = null, float|string $xOrg = null, float|string $yOrg = null) : void
 
 ```
-If y is not provided, it is set to be equal to x.
+If `y` is not provided, it is set to be equal to `x`.
 Be aware that scaling will additionally move the element if the top left
 corner (in the element context - SVG or group) is different from 0, 0.
 <pre>

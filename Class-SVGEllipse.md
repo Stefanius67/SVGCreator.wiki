@@ -469,7 +469,7 @@ Scales the object by x and y.
 public SVGAttributesTrait::scale(float $x, float $y = null, float|string $xOrg = null, float|string $yOrg = null) : void
 
 ```
-If y is not provided, it is set to be equal to x.
+If `y` is not provided, it is set to be equal to `x`.
 Be aware that scaling will additionally move the element if the top left
 corner (in the element context - SVG or group) is different from 0, 0.
 <pre>

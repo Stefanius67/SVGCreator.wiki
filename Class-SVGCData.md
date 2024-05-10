@@ -18,9 +18,9 @@ This class is used to add style definitions to the SVG image.
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Initialization of the core element properties.|
-| [getData](#getdata) ||
-| [setData](#setdata) ||
+| [__construct](#__construct) |Creates a CData element containing the given data.|
+| [getData](#getdata) |Returns the current data.|
+| [setData](#setdata) |Sets/changes the elements data.|
 |**Inherited methods**| |
 | [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
@@ -62,7 +62,7 @@ This class is used to add style definitions to the SVG image.
 ## Methods
 
 ### __construct
-Initialization of the core element properties.
+Creates a CData element containing the given data.
 
 
 ```php
@@ -74,15 +74,15 @@ public SVGCData::__construct(string $strName, string $strData = '')
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string**  | Name of the element (Tagname of the XML-Node) |
-| `strData` | **string**  |  |
+| `strName` | **string**  | name of the element |
+| `strData` | **string**  | data to set |
 
 
 [[go to top]](#svgcdata)
 
 ---
 ### getData
-
+Returns the current data.
 
 
 ```php
@@ -100,7 +100,7 @@ public SVGCData::getData() : string
 
 ---
 ### setData
-
+Sets/changes the elements data.
 
 
 ```php
@@ -499,7 +499,7 @@ Scales the object by x and y.
 public SVGAttributesTrait::scale(float $x, float $y = null, float|string $xOrg = null, float|string $yOrg = null) : void
 
 ```
-If y is not provided, it is set to be equal to x.
+If `y` is not provided, it is set to be equal to `x`.
 Be aware that scaling will additionally move the element if the top left
 corner (in the element context - SVG or group) is different from 0, 0.
 <pre>

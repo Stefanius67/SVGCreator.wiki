@@ -5,17 +5,14 @@ Full name:     **\SKien\SVGCreator\SVGAttributesTrait**
 
 ### Trait for the maintenance of the SVG core attributes and transformations.
 
-TODO: REVIEW
+> **consideration** <br>
+> It might make sense to split this trait out into
+> - core attributes
+> - presentation attributes
+> - transformations
+> To be able to use only the needed attributes in the extending classes
 
-#### Supported transformations:
-- translate()
-- scale()
-- flipHorz()  => scale(-1, 1)
-- flipVert()  => scale(1, -1)
-- rotate()
-- skewX()
-- skewY()
-- matrix()
+TODO: REVIEW
 
 
 
@@ -256,7 +253,7 @@ Scales the object by x and y.
 public SVGAttributesTrait::scale(float $x, float $y = null, float|string $xOrg = null, float|string $yOrg = null) : void
 
 ```
-If y is not provided, it is set to be equal to x.
+If `y` is not provided, it is set to be equal to `x`.
 Be aware that scaling will additionally move the element if the top left
 corner (in the element context - SVG or group) is different from 0, 0.
 <pre>

@@ -51,7 +51,8 @@ Converts the object to a readable string to use in CSS or other style definition
 public Style::__toString() : string
 
 ```
-{@inheritDoc}
+An style property is represented by its name, which is assigned its value using the
+':' character. Multiple attributes are separated from each other by semicolon ';'.
 
 
 **Return Type:** *string*
