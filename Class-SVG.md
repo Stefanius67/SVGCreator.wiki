@@ -6,8 +6,6 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ### Class to maintain the root element of a SVG image.
 
-TODO: REVIEW
-
 An instance of this class can be used to
 - generate a '*.svg' image file using the `save()` method.
 - for direct output including appropriate http header using the `output()` method.
@@ -33,9 +31,9 @@ To get a more readable output, the 'pretty output' can be enabled.
 |<a name="length_adjust_spacing_and_glyphs">`LENGTH_ADJUST_SPACING_AND_GLYPHS`|lengthAdjust: spacing and the glyphs are adjusted|
 |<a name="render_left">`RENDER_LEFT`|Renders the text at the left side of the path|
 |<a name="render_right">`RENDER_RIGHT`|Renders the text at the left right of the path|
-|<a name="method_align">`METHOD_ALIGN`||
+|<a name="method_align">`METHOD_ALIGN`|Valid values for the method to use to render individual glyphs along a path|
 |<a name="method_stretch">`METHOD_STRETCH`||
-|<a name="glyph_spacing_auto">`GLYPH_SPACING_AUTO`||
+|<a name="glyph_spacing_auto">`GLYPH_SPACING_AUTO`|Valid values how the space between glyphs should be handled|
 |<a name="glyph_spacing_exact">`GLYPH_SPACING_EXACT`||
 
 
@@ -46,13 +44,14 @@ To get a more readable output, the 'pretty output' can be enabled.
 | [__construct](#__construct) |Creates a SVG root element.|
 | [addDef](#adddef) |Adds a element to the imag definitions (`defs`).|
 | [addFilter](#addfilter) |Adds a filter to the SVG defs.|
+| [addGradient](#addgradient) |Adds a fradient to the SVG defs.|
 | [addStyleDef](#addstyledef) |Adds global style to the image.|
 | [buildDOM](#builddom) |Creates a DOM document containing the svg definitions.|
 | [buildID](#buildid) |Builds an unique ID for the requested element.|
 | [getSVG](#getsvg) |Gets the SVG - source as string.|
 | [isPrettyOutput](#isprettyoutput) |Gets the 'pretty output' mode.|
 | [output](#output) |Outputs the image preceeded by the HTTP header.|
-| [save](#save) |Saves the image to a file with the given filename.|
+| [save](#save) |Saves the image to a file with the given filename on the server.|
 | [setPrettyOutput](#setprettyoutput) |Sets or resets the 'pretty output' mode.|
 | [setSize](#setsize) |Sets the size of the image.|
 | [setViewbox](#setviewbox) |Sets the viewbox for the image.|
@@ -82,6 +81,7 @@ To get a more readable output, the 'pretty output' can be enabled.
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
@@ -92,7 +92,7 @@ To get a more readable output, the 'pretty output' can be enabled.
 | [setValue](#setvalue) |Sets the element value.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
-| [translate](#translate) |Moves the object by y and y.|
+| [translate](#translate) |Moves the object by x and y.|
 
 ## Methods
 
@@ -101,20 +101,17 @@ Creates a SVG root element.
 
 
 ```php
-public SVG::__construct(bool $bRoot = true)
+public SVG::__construct(bool $bIsRoot = true)
 ```
 The svg element is a container that defines a new coordinate system and viewport.
 It is used as the outermost element of SVG documents (*-> the root*), but it can
-also be used to embed an SVG fragment inside an SVG or HTML document. <br>
-> **Note:** <br>
-> The xmlns attribute is only required on the svg root element of SVG documents,
-> or inside HTML documents with XML serialization.
+also be used to embed an SVG fragment inside an SVG or HTML document.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bRoot` | **bool**  | element is the root element of an image. |
+| `bIsRoot` | **bool**  |  |
 
 
 [[go to top]](#svg)
@@ -152,8 +149,14 @@ Adds a filter to the SVG defs.
 public SVG::addFilter(\SKien\SVGCreator\Filter\SVGFilter $oFilter) : \SKien\SVGCreator\Filter\SVGFilter
 
 ```
-> This method directly calls `addDef()` and  mainly exist for typesafe returning
+> This method directly calls `addDef()` and  only exist for typesafe returning
 > of the added filter.
+> It allows typesafe codesnipets like
+<pre>
+  $oFilter = $oSVG->addFilter(new SVGSaturationFilter(0.5));
+  $oCircle = $oSVG->add(new Circle(100, 100, 50));
+  $oCircle->setFilter($oFilter);
+</pre>
 
 **Parameters:**
 
@@ -162,6 +165,36 @@ public SVG::addFilter(\SKien\SVGCreator\Filter\SVGFilter $oFilter) : \SKien\SVGC
 | `oFilter` | **\SKien\SVGCreator\Filter\SVGFilter**  |  |
 
 **Return Type:** *\SKien\SVGCreator\Filter\SVGFilter*
+
+
+
+[[go to top]](#svg)
+
+---
+### addGradient
+Adds a fradient to the SVG defs.
+
+
+```php
+public SVG::addGradient(\SKien\SVGCreator\Gradients\SVGGradient $oFilter) : \SKien\SVGCreator\Gradients\SVGGradient
+
+```
+> This method directly calls `addDef()` and  only exist for typesafe returning
+> of the added gradient. <br>
+> It allows typesafe codesnipets like
+<pre>
+  $oGradient = $oSVG->addGradient(new SVGSimpleGradient('red', 'yellow', SVGSimpleGradient::LINEAR_HORZ));
+  $oCircle = $oSVG->add(new Circle(100, 100, 50));
+  $oCircle->setGradient($oGradient);
+</pre>
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `oFilter` | **\SKien\SVGCreator\Gradients\SVGGradient**  |  |
+
+**Return Type:** *\SKien\SVGCreator\Gradients\SVGGradient*
 
 
 
@@ -276,18 +309,25 @@ Outputs the image preceeded by the HTTP header.
 
 
 ```php
-public SVG::output() : void
+public SVG::output(string $strFilename = null) : void
 
 ```
+If a filename is provided, the `Content-Disposition: attachment` header is
+added that forcees the browser to display the 'file save' dialog to download
+the generated image file.
 
+**Parameters:**
 
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strFilename` | **string**  | optional filename to force the browser to show the download dialog |
 
 
 [[go to top]](#svg)
 
 ---
 ### save
-Saves the image to a file with the given filename.
+Saves the image to a file with the given filename on the server.
 
 
 ```php
@@ -963,6 +1003,39 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svg)
 
 ---
+### setPreserveAspectRatio
+Sets the way, how the element is scaled.
+
+
+```php
+public SVGAttributesTrait::setPreserveAspectRatio(string|float $preserve) : void
+
+```
+By default the aspect-ratio of the source is kept and is fit and centered
+inside the given rect. <br>
+The position inside the given rect can be set:
+- 'xMinYMin': top-left
+- 'xMinYMid': center-left
+- 'xMinYMax': bottom-left
+- 'xMidYMin': top-center
+- 'xMidYMid': center-center
+- 'xMidYMax': bottom-center
+- 'xMaxYMin': top-right
+- 'xMaxYMid': center-right
+- 'xMaxYMax': bottom-right
+or the width and height of the source is stretched to the given rect, if
+the `preserveAspectRatio`value is set to 'none'
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `preserve` | **string &#124; float**  |  |
+
+
+[[go to top]](#svg)
+
+---
 ### setRoot
 Sets the root element of the image.
 
@@ -1183,14 +1256,14 @@ public SVGAttributesTrait::skewY(float $degree) : void
 
 ---
 ### translate
-Moves the object by y and y.
+Moves the object by x and y.
 
 
 ```php
 public SVGAttributesTrait::translate(float $x, float $y = null) : void
 
 ```
-If y is not provided, it is set to be equal to x.
+If `y` is not provided, it is set to be equal to `x`.
 
 **Parameters:**
 

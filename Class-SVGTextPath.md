@@ -6,10 +6,8 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ### Element that renders text along the shape of a `path`.
 
-TODO: REVIEW
-
 The text can be rendered along any visible path (as long as the paths
-unique id is set - and known) or along a invisble path that has been
+unique id is set - and known) or along an invisible path that has been
 added to the images `defs`.
 
 The position and adjustment of the text within the path can be controled
@@ -17,10 +15,6 @@ by setting the side, the offset, the text length and the length/glyph adjustment
 
 The example below shows the different settings while all are rendered along
 the same path with same font settings:
-1. wether 'offset' nor 'texLength' set.
-2. defined 'offset' to move the text along the path.
-3. 'textLength' specified and using default length adjustment
-4. 'textLength' specified and using `LENGTH_ADJUST_SPACING_AND_GLYPHS`
 
 ![svgtextlengthadjust](./images/SVGTextLengthAdjust.png) 
 
@@ -71,6 +65,7 @@ the same path with same font settings:
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
@@ -81,7 +76,7 @@ the same path with same font settings:
 | [setValue](#setvalue) |Sets the element value.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
-| [translate](#translate) |Moves the object by y and y.|
+| [translate](#translate) |Moves the object by x and y.|
 
 ## Methods
 
@@ -831,6 +826,39 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svgtextpath)
 
 ---
+### setPreserveAspectRatio
+Sets the way, how the element is scaled.
+
+
+```php
+public SVGAttributesTrait::setPreserveAspectRatio(string|float $preserve) : void
+
+```
+By default the aspect-ratio of the source is kept and is fit and centered
+inside the given rect. <br>
+The position inside the given rect can be set:
+- 'xMinYMin': top-left
+- 'xMinYMid': center-left
+- 'xMinYMax': bottom-left
+- 'xMidYMin': top-center
+- 'xMidYMid': center-center
+- 'xMidYMax': bottom-center
+- 'xMaxYMin': top-right
+- 'xMaxYMid': center-right
+- 'xMaxYMax': bottom-right
+or the width and height of the source is stretched to the given rect, if
+the `preserveAspectRatio`value is set to 'none'
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `preserve` | **string &#124; float**  |  |
+
+
+[[go to top]](#svgtextpath)
+
+---
 ### setRoot
 Sets the root element of the image.
 
@@ -1051,14 +1079,14 @@ public SVGAttributesTrait::skewY(float $degree) : void
 
 ---
 ### translate
-Moves the object by y and y.
+Moves the object by x and y.
 
 
 ```php
 public SVGAttributesTrait::translate(float $x, float $y = null) : void
 
 ```
-If y is not provided, it is set to be equal to x.
+If `y` is not provided, it is set to be equal to `x`.
 
 **Parameters:**
 

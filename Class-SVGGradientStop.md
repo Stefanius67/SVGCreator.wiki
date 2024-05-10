@@ -43,6 +43,7 @@ TODO: REVIEW
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
@@ -53,7 +54,7 @@ TODO: REVIEW
 | [setValue](#setvalue) |Sets the element value.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
-| [translate](#translate) |Moves the object by y and y.|
+| [translate](#translate) |Moves the object by x and y.|
 
 ## Methods
 
@@ -662,6 +663,39 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svggradientstop)
 
 ---
+### setPreserveAspectRatio
+Sets the way, how the element is scaled.
+
+
+```php
+public SVGAttributesTrait::setPreserveAspectRatio(string|float $preserve) : void
+
+```
+By default the aspect-ratio of the source is kept and is fit and centered
+inside the given rect. <br>
+The position inside the given rect can be set:
+- 'xMinYMin': top-left
+- 'xMinYMid': center-left
+- 'xMinYMax': bottom-left
+- 'xMidYMin': top-center
+- 'xMidYMid': center-center
+- 'xMidYMax': bottom-center
+- 'xMaxYMin': top-right
+- 'xMaxYMid': center-right
+- 'xMaxYMax': bottom-right
+or the width and height of the source is stretched to the given rect, if
+the `preserveAspectRatio`value is set to 'none'
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `preserve` | **string &#124; float**  |  |
+
+
+[[go to top]](#svggradientstop)
+
+---
 ### setRoot
 Sets the root element of the image.
 
@@ -882,14 +916,14 @@ public SVGAttributesTrait::skewY(float $degree) : void
 
 ---
 ### translate
-Moves the object by y and y.
+Moves the object by x and y.
 
 
 ```php
 public SVGAttributesTrait::translate(float $x, float $y = null) : void
 
 ```
-If y is not provided, it is set to be equal to x.
+If `y` is not provided, it is set to be equal to `x`.
 
 **Parameters:**
 
