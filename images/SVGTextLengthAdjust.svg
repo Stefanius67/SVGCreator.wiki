@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="350" viewBox="0 0 1750 1200" preserveAspectRatio="xMinYMin">
+  <defs>
+    <filter id="filter1">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="blur"/>
+      <feOffset in="blur" dx="5" dy="5" result="offset"/>
+      <feSpecularLighting in="offset" lighting-color="#aaf" surfaceScale="8" specularConstant="0.7" specularExponent="2" result="lighting">
+        <fePointLight x="-100" y="-100" z="100"/>
+      </feSpecularLighting>
+      <feComposite in="lighting" in2="SourceAlpha" operator="in" result="comp"/>
+      <feComposite in="SourceGraphic" in2="comp" operator="arithmetic" k1="1.5" k2="0.5" k3="1" k4="0" result="paint"/>
+      <feMerge>
+        <feMergeNode in="offset"/>
+        <feMergeNode in="paint"/>
+      </feMerge>
+    </filter>
+    <path d="M 100 500 Q 1100 100, 2100 500 Z " id="path1"/>
+    <path d="M 100 1100 Q 1100 700, 2100 1100 Z " id="path2"/>
+    <path d="M 100 1700 Q 1100 1300, 2100 1700 Z " id="path3"/>
+    <path d="M 100 2300 Q 1100 1900, 2100 2300 Z " id="path4"/>
+  </defs>
+  <style><![CDATA[text {font-size: 256px; font-weight: bold; font-family: 'Arial Black';}]]></style>
+  <style><![CDATA[path {fill: none; stroke: red; stroke-width: 5; stroke-dasharray: 5 10;}]]></style>
+  <style><![CDATA[.label {font-size: 48px; font-weight: 400; fill: black; font-family: 'Arial';}]]></style>
+  <g transform="translate(400, 0) scale(0.5, 0.5)">
+    <path d="M 100 500 Q 1100 100, 2100 500 Z " id="path1"/>
+    <text filter="url(#filter1)" style="fill: black;">
+      <textPath href="#path1" startOffset="30">phpClasses</textPath>
+    </text>
+    <path d="M 100 1100 Q 1100 700, 2100 1100 Z " id="path2"/>
+    <text filter="url(#filter1)" style="fill: black;">
+      <textPath href="#path2" startOffset="230">phpClasses</textPath>
+    </text>
+    <path d="M 100 1700 Q 1100 1300, 2100 1700 Z " id="path3"/>
+    <text filter="url(#filter1)" style="fill: black;">
+      <textPath href="#path3" startOffset="30" textLength="1980">phpClasses</textPath>
+    </text>
+    <path d="M 100 2300 Q 1100 1900, 2100 2300 Z " id="path4"/>
+    <text filter="url(#filter1)" style="fill: black;">
+      <textPath href="#path4" startOffset="30" textLength="95%" lengthAdjust="spacingAndGlyphs">phpClasses</textPath>
+    </text>
+  </g>
+  <text class="label" x="20" y="50">1. Neither 'offset' nor 'texLength' is set.</text>
+  <text class="label" x="20" y="350">2. 'offset' is defined to move the text along the path.</text>
+  <text class="label" x="20" y="650">3. 'textLength' is specified and uses default length adjustment.</text>
+  <text class="label" x="20" y="950">4. 'textLength' is specified and `LENGTH_ADJUST_SPACING_AND_GLYPHS`</text>
+  <rect x="0" y="0" width="1750" height="1200" style="fill: none; stroke: black;"/>
+</svg>
