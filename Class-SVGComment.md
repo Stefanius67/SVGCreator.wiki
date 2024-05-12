@@ -6,7 +6,8 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ### Class to insert a comment to the SVG image.
 
-TODO: REVIEW
+Comments are only added to the SVG document, if the `bPrettyOutput`
+for the image root is activated.
 
 
 
@@ -17,7 +18,7 @@ TODO: REVIEW
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates a comment.|
-| [appendToDOM](#appendtodom) |Suppress comments, if the `bPrettyOutput` for the image is not set.|
+| [appendToDOM](#appendtodom) |Suppresses comments, if the `bPrettyOutput` for the image is not set.|
 |**Inherited methods**| |
 | [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
@@ -44,8 +45,10 @@ TODO: REVIEW
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -79,7 +82,7 @@ public SVGComment::__construct(string $strComment)
 
 ---
 ### appendToDOM
-Suppress comments, if the `bPrettyOutput` for the image is not set.
+Suppresses comments, if the `bPrettyOutput` for the image is not set.
 
 
 ```php
@@ -688,6 +691,27 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svgcomment)
 
 ---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
+
+[[go to top]](#svgcomment)
+
+---
 ### setPreserveAspectRatio
 Sets the way, how the element is scaled.
 
@@ -736,6 +760,27 @@ The root element represents the `[svg]` root node of the SVG defiition.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
+
+
+[[go to top]](#svgcomment)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svgcomment)

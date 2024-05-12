@@ -4,7 +4,7 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 
 ---
 
-### TODO: REVIEW
+### Creates a path for drawing or to use for rendering text along.
 
 
 
@@ -21,26 +21,26 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) ||
-| [arc](#arc) ||
-| [arcAt](#arcat) ||
+| [__construct](#__construct) |Creates a path for drawing or to use for rendering text along.|
+| [arc](#arc) |Draws an arc at given distance from current position.|
+| [arcAt](#arcat) |Draws an arc at given position.|
 | [close](#close) |Closes the path.|
-| [curve](#curve) ||
-| [curveTo](#curveto) ||
-| [horzLine](#horzline) ||
-| [horzLineTo](#horzlineto) ||
-| [line](#line) ||
-| [lineTo](#lineto) ||
-| [move](#move) ||
-| [moveTo](#moveto) ||
-| [quadraticCurve](#quadraticcurve) ||
-| [quadraticCurveTo](#quadraticcurveto) ||
-| [smoothCurve](#smoothcurve) ||
-| [smoothCurveTo](#smoothcurveto) ||
-| [smoothQuadraticCurve](#smoothquadraticcurve) ||
-| [smoothQuadraticCurveTo](#smoothquadraticcurveto) ||
-| [vertLine](#vertline) ||
-| [vertLineTo](#vertlineto) ||
+| [curve](#curve) |Draws a bézier curve by the given distance.|
+| [curveTo](#curveto) |Draws a bézier curve to the new position.|
+| [horzLine](#horzline) |Draws a horizontal line from the current position by the given x distance.|
+| [horzLineTo](#horzlineto) |Draws a horizontal line from the current position to the new x position.|
+| [line](#line) |Draws a line from the current position by the given distances.|
+| [lineTo](#lineto) |Draws a line from the current position to the new position.|
+| [move](#move) |Moves the cursor by the given distances from the current position.|
+| [moveTo](#moveto) |Moves the cursor to the given position.|
+| [quadraticCurve](#quadraticcurve) |Draws a quadratic bézier curve by the given distance.|
+| [quadraticCurveTo](#quadraticcurveto) |Draws a quadratic bézier curve to the new position.|
+| [smoothCurve](#smoothcurve) |Draws a smooth bézier curve by the given distance.|
+| [smoothCurveTo](#smoothcurveto) |Draws a smooth bézier curve to the new position.|
+| [smoothQuadraticCurve](#smoothquadraticcurve) |Draws a smooth quadratic bézier curve by the given distance.|
+| [smoothQuadraticCurveTo](#smoothquadraticcurveto) |Draws a smooth quadratic bézier curve to the new position.|
+| [vertLine](#vertline) |Draws a vertical line from the current position by the given y distance.|
+| [vertLineTo](#vertlineto) |Draws a vertical line from the current position to the new y position.|
 |**Inherited methods**| |
 | [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
@@ -68,8 +68,10 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
 | [setPathLength](#setpathlength) |Specifys a total length for the path.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -84,7 +86,7 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 ## Methods
 
 ### __construct
-
+Creates a path for drawing or to use for rendering text along.
 
 
 ```php
@@ -106,7 +108,7 @@ public SVGPath::__construct(string $strStyleOrClass = null)
 
 ---
 ### arc
-
+Draws an arc at given distance from current position.
 
 
 ```php
@@ -135,7 +137,7 @@ public SVGPath::arc(float $rx, float $ry, float $xAxisRotation, bool|int $largeA
 
 ---
 ### arcAt
-
+Draws an arc at given position.
 
 
 ```php
@@ -179,7 +181,7 @@ Draws a straight line from the current position back to the first point of the p
 
 ---
 ### curve
-
+Draws a bézier curve by the given distance.
 
 
 ```php
@@ -207,7 +209,7 @@ public SVGPath::curve(float $dx1, float $dy1, float $dx2, float $dy2, float $dx,
 
 ---
 ### curveTo
-
+Draws a bézier curve to the new position.
 
 
 ```php
@@ -235,7 +237,7 @@ public SVGPath::curveTo(float $x1, float $y1, float $x2, float $y2, float $x, fl
 
 ---
 ### horzLine
-
+Draws a horizontal line from the current position by the given x distance.
 
 
 ```php
@@ -255,7 +257,7 @@ public SVGPath::horzLine(float $dx) : void
 
 ---
 ### horzLineTo
-
+Draws a horizontal line from the current position to the new x position.
 
 
 ```php
@@ -275,7 +277,7 @@ public SVGPath::horzLineTo(float $x) : void
 
 ---
 ### line
-
+Draws a line from the current position by the given distances.
 
 
 ```php
@@ -296,7 +298,7 @@ public SVGPath::line(float $dx, float $dy) : void
 
 ---
 ### lineTo
-
+Draws a line from the current position to the new position.
 
 
 ```php
@@ -317,7 +319,7 @@ public SVGPath::lineTo(float $x, float $y) : void
 
 ---
 ### move
-
+Moves the cursor by the given distances from the current position.
 
 
 ```php
@@ -338,7 +340,7 @@ public SVGPath::move(float $dx, float $dy) : void
 
 ---
 ### moveTo
-
+Moves the cursor to the given position.
 
 
 ```php
@@ -359,14 +361,16 @@ public SVGPath::moveTo(float $x, float $y) : void
 
 ---
 ### quadraticCurve
-
+Draws a quadratic bézier curve by the given distance.
 
 
 ```php
 public SVGPath::quadraticCurve(float $dx1, float $dy1, float $dx, float $dy) : void
 
 ```
-
+The quadratic curve is actually a simpler curve than the cubic one. It requires one
+control point which determines the slope of the curve at both the start point and
+the end point.
 
 **Parameters:**
 
@@ -385,14 +389,16 @@ public SVGPath::quadraticCurve(float $dx1, float $dy1, float $dx, float $dy) : v
 
 ---
 ### quadraticCurveTo
-
+Draws a quadratic bézier curve to the new position.
 
 
 ```php
 public SVGPath::quadraticCurveTo(float $x1, float $y1, float $x, float $y) : void
 
 ```
-
+The quadratic curve is actually a simpler curve than the cubic one. It requires one
+control point which determines the slope of the curve at both the start point and
+the end point.
 
 **Parameters:**
 
@@ -411,14 +417,17 @@ public SVGPath::quadraticCurveTo(float $x1, float $y1, float $x, float $y) : voi
 
 ---
 ### smoothCurve
-
+Draws a smooth bézier curve by the given distance.
 
 
 ```php
 public SVGPath::smoothCurve(float $dx2, float $dy2, float $dx, float $dy) : void
 
 ```
-
+'Smooth' curve means that several bézier curves can be strung together to create extended,
+smooth shapes. The control point on the start side will be a reflection of the control point
+used on the end side of the previous bézier curve. <br>
+This command can only be used, if the previous command was already a full or smooth bézier curve.
 
 **Parameters:**
 
@@ -437,14 +446,17 @@ public SVGPath::smoothCurve(float $dx2, float $dy2, float $dx, float $dy) : void
 
 ---
 ### smoothCurveTo
-
+Draws a smooth bézier curve to the new position.
 
 
 ```php
 public SVGPath::smoothCurveTo(float $x2, float $y2, float $x, float $y) : void
 
 ```
-
+'Smooth' curve means that several bézier curves can be strung together to create extended,
+smooth shapes. The control point on the start side will be a reflection of the control point
+used on the end side of the previous bézier curve. <br>
+This command can only be used, if the previous command was already a full or smooth bézier curve.
 
 **Parameters:**
 
@@ -463,14 +475,18 @@ public SVGPath::smoothCurveTo(float $x2, float $y2, float $x, float $y) : void
 
 ---
 ### smoothQuadraticCurve
-
+Draws a smooth quadratic bézier curve by the given distance.
 
 
 ```php
 public SVGPath::smoothQuadraticCurve(float $dx, float $dy) : void
 
 ```
-
+'Smooth' curve means that several bézier curves can be strung together to create extended,
+smooth shapes. The control point on the start side will be a reflection of the control point
+used on the end side of the previous bézier curve. <br>
+This command can only be used, if the previous command was already a full or smooth quadratic
+bézier curve.
 
 **Parameters:**
 
@@ -487,14 +503,18 @@ public SVGPath::smoothQuadraticCurve(float $dx, float $dy) : void
 
 ---
 ### smoothQuadraticCurveTo
-
+Draws a smooth quadratic bézier curve to the new position.
 
 
 ```php
 public SVGPath::smoothQuadraticCurveTo(float $x, float $y) : void
 
 ```
-
+'Smooth' curve means that several bézier curves can be strung together to create extended,
+smooth shapes. The control point on the start side will be a reflection of the control point
+used on the end side of the previous bézier curve. <br>
+This command can only be used, if the previous command was already a full or smooth quadratic
+bézier curve.
 
 **Parameters:**
 
@@ -511,7 +531,7 @@ public SVGPath::smoothQuadraticCurveTo(float $x, float $y) : void
 
 ---
 ### vertLine
-
+Draws a vertical line from the current position by the given y distance.
 
 
 ```php
@@ -531,7 +551,7 @@ public SVGPath::vertLine(float $dy) : void
 
 ---
 ### vertLineTo
-
+Draws a vertical line from the current position to the new y position.
 
 
 ```php
@@ -1157,6 +1177,27 @@ public SVGShape::setPathLength(float|string $length) : void
 [[go to top]](#svgpath)
 
 ---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
+
+[[go to top]](#svgpath)
+
+---
 ### setPreserveAspectRatio
 Sets the way, how the element is scaled.
 
@@ -1205,6 +1246,27 @@ The root element represents the `[svg]` root node of the SVG defiition.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
+
+
+[[go to top]](#svgpath)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svgpath)

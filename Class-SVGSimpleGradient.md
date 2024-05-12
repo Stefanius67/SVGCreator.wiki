@@ -6,8 +6,6 @@ Parent class:    **[\SKien\SVGCreator\Gradients\SVGGradient](./Class-SVGGr
 
 ### Creates a simple gradient from colorFrom to colorTo.
 
-TODO: REVIEW
-
 Supported gradient types:
 - LINEAR_HORZ:   Linear gradient horizontal left to right
 - LINEAR_VERT:   Linear gradient vertical top to bottom
@@ -16,6 +14,9 @@ Supported gradient types:
 - RADIAL:        Radial gradient
 
 the linear gradients runs from 0% to 100%, the radial runs from 10% to 100%.
+
+![svgsimplegradient](./images/SVGSimpleGradient.png) 
+
 
 
 
@@ -39,7 +40,7 @@ the linear gradients runs from 0% to 100%, the radial runs from 10% to 100%.
 |**Inherited methods**| |
 | [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
-| [addStop](#addstop) ||
+| [addStop](#addstop) |Adds a color and its position and opacity|
 | [addStyle](#addstyle) |Adds the specified style property.|
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
 | [appendToDOM](#appendtodom) |Creates a DOM element and append it to the requested parent node.|
@@ -61,10 +62,15 @@ the linear gradients runs from 0% to 100%, the radial runs from 10% to 100%.
 | [setFillColor](#setfillcolor) |Sets the 'fill' attribute.|
 | [setFilter](#setfilter) |Sets a filter.|
 | [setGradient](#setgradient) |Sets a gradient.|
+| [setGradientTransform](#setgradienttransform) |Provides additional transformation to the gradient coordinate system.|
+| [setGradientUnits](#setgradientunits) |Defines the coordinate system for the gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
+| [setSize](#setsize) |Sets the size of the element.|
+| [setSpreadMethod](#setspreadmethod) |Sets how the gradient behaves if it starts or ends inside the bounds of the shape containing the gradient.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -148,11 +154,11 @@ the image is set to true.
 
 ---
 ### addStop
-
+Adds a color and its position and opacity
 
 
 ```php
-public SVGGradient::addStop(\SKien\SVGCreator\Gradients\SVGGradientStop $oStop) : \SKien\SVGCreator\Gradients\SVGGradientStop
+public SVGGradient::addStop(\SKien\SVGCreator\Gradients\SVGGradientStop|float|string $stopOrOffset, string $strColor = null, float|string $opacity = null) : \SKien\SVGCreator\Gradients\SVGGradientStop
 
 ```
 
@@ -161,7 +167,9 @@ public SVGGradient::addStop(\SKien\SVGCreator\Gradients\SVGGradientStop $oStop) 
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oStop` | **\SKien\SVGCreator\Gradients\SVGGradientStop**  |  |
+| `stopOrOffset` | **\SKien\SVGCreator\Gradients\SVGGradientStop &#124; float &#124; string**  |  |
+| `strColor` | **string**  |  |
+| `opacity` | **float &#124; string**  |  |
 
 **Return Type:** *\SKien\SVGCreator\Gradients\SVGGradientStop*
 
@@ -663,6 +671,49 @@ public SVGAttributesTrait::setGradient(string|\SKien\SVGCreator\Gradients\SVGGra
 [[go to top]](#svgsimplegradient)
 
 ---
+### setGradientTransform
+Provides additional transformation to the gradient coordinate system.
+
+
+```php
+public SVGGradient::setGradientTransform(string $strTransform) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strTransform` | **string**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Content_type#transform-list">https://developer.mozilla.org/en-US/docs/Web/SVG/Content_type#transform-list</a> 
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setGradientUnits
+Defines the coordinate system for the gradient.
+
+
+```php
+public SVGGradient::setGradientUnits(string $strUnits) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strUnits` | **string**  | `userSpaceOnUse` &#124; `objectBoundingBox` (default) |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
 ### setID
 Sets the 'id' attribute.
 
@@ -702,6 +753,27 @@ The property has only effact, if the element is a child of a `switch` element!
 
 **See Also:**
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/systemLanguage">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/systemLanguage</a> 
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
 
 [[go to top]](#svgsimplegradient)
 
@@ -754,6 +826,48 @@ The root element represents the `[svg]` root node of the SVG defiition.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
+
+
+[[go to top]](#svgsimplegradient)
+
+---
+### setSpreadMethod
+Sets how the gradient behaves if it starts or ends inside the bounds of the shape
+containing the gradient.
+
+
+```php
+public SVGGradient::setSpreadMethod(string $strMethod) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strMethod` | **string**  | `pad` (default) &#124; `reflect` &#124; `repeat` |
 
 
 [[go to top]](#svgsimplegradient)

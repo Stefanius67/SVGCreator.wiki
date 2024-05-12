@@ -7,13 +7,11 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 ### Element that creates a closed shape consisting of a set of connected straight
 lines.
 
-TODO: REVIEW
-
 The last point is connected to the first point.
 
 
 **See Also:**
-- [\SKien\SVGCreator\Shapes\SVGPolyline::__construct](Class-SVGPolyline#__construct)
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/polygon">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/polygon</a> 
 - <a target="_blank" href="https://www.w3schools.com/graphics/svg_polygon.asp">https://www.w3schools.com/graphics/svg_polygon.asp</a> 
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Basic_Shapes#polylgon">https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Basic_Shapes#polylgon</a> 
 
@@ -53,8 +51,10 @@ The last point is connected to the first point.
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
 | [setPathLength](#setpathlength) |Specifys a total length for the path.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -736,6 +736,27 @@ public SVGShape::setPathLength(float|string $length) : void
 [[go to top]](#svgpolygon)
 
 ---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
+
+[[go to top]](#svgpolygon)
+
+---
 ### setPreserveAspectRatio
 Sets the way, how the element is scaled.
 
@@ -784,6 +805,27 @@ The root element represents the `[svg]` root node of the SVG defiition.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
+
+
+[[go to top]](#svgpolygon)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svgpolygon)

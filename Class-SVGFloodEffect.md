@@ -6,8 +6,14 @@ Parent class:    **[\SKien\SVGCreator\Filter\Effects\SVGEffect](./Class-SV
 
 ### This filter fills the filter subregion with the given color and opacity.
 
-TODO: REVIEW
+> **Important** <br>
+> Since the filter subpane size is set by default to 120% of the input image,
+> it is recommended to either explicitly set the size of the filter to 100%
+> or use this effect in combination with another filter (merge, blend, ...).
 
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/feFlood">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/feFlood</a> 
 
 
 
@@ -44,9 +50,11 @@ TODO: REVIEW
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setInput](#setinput) |Sets the input image to use.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setResult](#setresult) |Sets the name of the effect result.|
 | [setRoot](#setroot) |Sets the root element of the image.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -687,6 +695,27 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svgfloodeffect)
 
 ---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
+
+[[go to top]](#svgfloodeffect)
+
+---
 ### setPreserveAspectRatio
 Sets the way, how the element is scaled.
 
@@ -757,6 +786,27 @@ The root element represents the `[svg]` root node of the SVG defiition.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
+
+
+[[go to top]](#svgfloodeffect)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svgfloodeffect)

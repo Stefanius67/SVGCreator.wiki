@@ -4,19 +4,32 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ---
 
-### TODO: REVIEW
+### Baseclass for linear and radial gradients.
 
 
 
 
 
+
+## Constants
+
+| Constant  | Description |
+|:---       |:---  |
+|<a name="units_user_space_on_use">`UNITS_USER_SPACE_ON_USE`|Valid values for the `setGradientUnits()` method|
+|<a name="units_object_bounding_box">`UNITS_OBJECT_BOUNDING_BOX`||
+|<a name="spread_method_pad">`SPREAD_METHOD_PAD`|Valid values for the `setSpreadMethod()` method|
+|<a name="spread_method_reflect">`SPREAD_METHOD_REFLECT`||
+|<a name="spread_method_repeat">`SPREAD_METHOD_REPEAT`||
 
 
 
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [addStop](#addstop) ||
+| [addStop](#addstop) |Adds a color and its position and opacity|
+| [setGradientTransform](#setgradienttransform) |Provides additional transformation to the gradient coordinate system.|
+| [setGradientUnits](#setgradientunits) |Defines the coordinate system for the gradient.|
+| [setSpreadMethod](#setspreadmethod) |Sets how the gradient behaves if it starts or ends inside the bounds of the shape containing the gradient.|
 |**Inherited methods**| |
 | [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
@@ -43,8 +56,10 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -59,11 +74,11 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Methods
 
 ### addStop
-
+Adds a color and its position and opacity
 
 
 ```php
-public SVGGradient::addStop(\SKien\SVGCreator\Gradients\SVGGradientStop $oStop) : \SKien\SVGCreator\Gradients\SVGGradientStop
+public SVGGradient::addStop(\SKien\SVGCreator\Gradients\SVGGradientStop|float|string $stopOrOffset, string $strColor = null, float|string $opacity = null) : \SKien\SVGCreator\Gradients\SVGGradientStop
 
 ```
 
@@ -72,10 +87,76 @@ public SVGGradient::addStop(\SKien\SVGCreator\Gradients\SVGGradientStop $oStop) 
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oStop` | **\SKien\SVGCreator\Gradients\SVGGradientStop**  |  |
+| `stopOrOffset` | **\SKien\SVGCreator\Gradients\SVGGradientStop &#124; float &#124; string**  |  |
+| `strColor` | **string**  |  |
+| `opacity` | **float &#124; string**  |  |
 
 **Return Type:** *\SKien\SVGCreator\Gradients\SVGGradientStop*
 
+
+
+[[go to top]](#svggradient)
+
+---
+### setGradientTransform
+Provides additional transformation to the gradient coordinate system.
+
+
+```php
+public SVGGradient::setGradientTransform(string $strTransform) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strTransform` | **string**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Content_type#transform-list">https://developer.mozilla.org/en-US/docs/Web/SVG/Content_type#transform-list</a> 
+
+[[go to top]](#svggradient)
+
+---
+### setGradientUnits
+Defines the coordinate system for the gradient.
+
+
+```php
+public SVGGradient::setGradientUnits(string $strUnits) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strUnits` | **string**  | `userSpaceOnUse` &#124; `objectBoundingBox` (default) |
+
+
+[[go to top]](#svggradient)
+
+---
+### setSpreadMethod
+Sets how the gradient behaves if it starts or ends inside the bounds of the shape
+containing the gradient.
+
+
+```php
+public SVGGradient::setSpreadMethod(string $strMethod) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strMethod` | **string**  | `pad` (default) &#124; `reflect` &#124; `repeat` |
 
 
 [[go to top]](#svggradient)
@@ -689,6 +770,27 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svggradient)
 
 ---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
+
+[[go to top]](#svggradient)
+
+---
 ### setPreserveAspectRatio
 Sets the way, how the element is scaled.
 
@@ -737,6 +839,27 @@ The root element represents the `[svg]` root node of the SVG defiition.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
+
+
+[[go to top]](#svggradient)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svggradient)

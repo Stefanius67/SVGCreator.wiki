@@ -6,9 +6,13 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ### Element that includes other images inside the SVG document.
 
-TODO: REVIEW
+It can display raster image files or other SVG files. The only image formats
+SVG software must support are JPEG, PNG, and other SVG files. Animated GIF
+behavior is undefined.
 
-It can display raster image files or other SVG files.
+Unlike an HTML 'img' element, where the size (height and width) may be determined
+from the source file, the values for the width and height must be specified for
+the SVG 'image' element.
 
 
 
@@ -45,8 +49,10 @@ It can display raster image files or other SVG files.
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -83,7 +89,6 @@ the `setPreserveAspectRatio()` method.
 
 
 **See Also:**
-- [\SKien\SVGCreator\SVGImage::setPreserveAspectRatio()](Class-SVGImage#setpreserveaspectratio)
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/image">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/image</a> 
 
 [[go to top]](#svgimage)
@@ -673,6 +678,27 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svgimage)
 
 ---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
+
+[[go to top]](#svgimage)
+
+---
 ### setPreserveAspectRatio
 Sets the way, how the element is scaled.
 
@@ -721,6 +747,27 @@ The root element represents the `[svg]` root node of the SVG defiition.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
+
+
+[[go to top]](#svgimage)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svgimage)

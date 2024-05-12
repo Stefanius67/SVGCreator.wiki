@@ -6,7 +6,7 @@ Implements:    **\Stringable**
 
 ### Class to maintain a list of styles.
 
-TODO: REVIEW
+
 
 
 

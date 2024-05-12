@@ -81,8 +81,10 @@ To get a more readable output, the 'pretty output' can be enabled.
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -111,7 +113,7 @@ also be used to embed an SVG fragment inside an SVG or HTML document.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bIsRoot` | **bool**  |  |
+| `bIsRoot` | **bool**  | element is the root element of an image. |
 
 
 [[go to top]](#svg)
@@ -176,7 +178,7 @@ Adds a fradient to the SVG defs.
 
 
 ```php
-public SVG::addGradient(\SKien\SVGCreator\Gradients\SVGGradient $oFilter) : \SKien\SVGCreator\Gradients\SVGGradient
+public SVG::addGradient(\SKien\SVGCreator\Gradients\SVGGradient $oGradient) : \SKien\SVGCreator\Gradients\SVGGradient
 
 ```
 > This method directly calls `addDef()` and  only exist for typesafe returning
@@ -192,7 +194,7 @@ public SVG::addGradient(\SKien\SVGCreator\Gradients\SVGGradient $oFilter) : \SKi
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oFilter` | **\SKien\SVGCreator\Gradients\SVGGradient**  |  |
+| `oGradient` | **\SKien\SVGCreator\Gradients\SVGGradient**  |  |
 
 **Return Type:** *\SKien\SVGCreator\Gradients\SVGGradient*
 
@@ -1003,6 +1005,27 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svg)
 
 ---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
+
+[[go to top]](#svg)
+
+---
 ### setPreserveAspectRatio
 Sets the way, how the element is scaled.
 
@@ -1051,6 +1074,27 @@ The root element represents the `[svg]` root node of the SVG defiition.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
+
+
+[[go to top]](#svg)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svg)

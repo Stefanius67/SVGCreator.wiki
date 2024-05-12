@@ -6,20 +6,25 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ### Container element for several filter effects.
 
-TODO: REVIEW
-
-A plain filter has no attributes. The `id` does not necessarily have to be
+A plain filter has no attributes. The result of a filter depends on the
+efect(s) that are added to perform special operations with the input image
+or it's alphachannel.
+The `id` to reference a created filter does not necessarily have to be
 set, as each filter automatically receives a unique ID when added to the
 SVG defs by calling `SVG::addFilter()` if not already has been set.
 
-If the result after applying the included effects is more than 10% of the
-original graphic, the size and/or position of the filter may need to be adjusted.
+The default width and height of a image resulting from a filter is 120%.
+(means, 10% 'margin' to the input image in each direction). If the result after
+applying the filtereffects is more the size and/or position of the filter may
+need to be adjusted.
 
 
 **See Also:**
-- [\SKien\SVGCreator\Filter\SVGFilter::setPos()](Class-SVGFilter#setpos)
-- [\SKien\SVGCreator\Filter\SVGFilter::setSize()](Class-SVGFilter#setsize)
+- [\SKien\SVGCreator\Filter\SVGAttributesTrait::setPos()](Class-SVGAttributesTrait#setpos)
+- [\SKien\SVGCreator\Filter\SVGAttributesTrait::setSize()](Class-SVGAttributesTrait#setsize)
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/filter">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/filter</a> 
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/width#filter">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/width#filter</a> 
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/height#filter">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/height#filter</a> 
 
 
 
@@ -30,8 +35,6 @@ original graphic, the size and/or position of the filter may need to be adjusted
 |:---  |:---         |
 | [__construct](#__construct) |Creates the container for filter effects.|
 | [addEffect](#addeffect) ||
-| [setPos](#setpos) |Sets the size of the resulting image.|
-| [setSize](#setsize) |Sets the size of the resulting image.|
 |**Inherited methods**| |
 | [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
@@ -58,8 +61,10 @@ original graphic, the size and/or position of the filter may need to be adjusted
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -106,48 +111,6 @@ public SVGFilter::addEffect(\SKien\SVGCreator\Filter\Effects\SVGEffect $oEffect,
 |-----------|------|-------------|
 | `oEffect` | **\SKien\SVGCreator\Filter\Effects\SVGEffect**  |  |
 | `strResult` | **string**  |  |
-
-
-[[go to top]](#svgfilter)
-
----
-### setPos
-Sets the size of the resulting image.
-
-
-```php
-public SVGFilter::setPos(float|string $x, float|string $y) : void
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `x` | **float &#124; string**  |  |
-| `y` | **float &#124; string**  |  |
-
-
-[[go to top]](#svgfilter)
-
----
-### setSize
-Sets the size of the resulting image.
-
-
-```php
-public SVGFilter::setSize(float|string $width, float|string $height) : void
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `width` | **float &#124; string**  |  |
-| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svgfilter)
@@ -737,6 +700,27 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svgfilter)
 
 ---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
+
+[[go to top]](#svgfilter)
+
+---
 ### setPreserveAspectRatio
 Sets the way, how the element is scaled.
 
@@ -785,6 +769,27 @@ The root element represents the `[svg]` root node of the SVG defiition.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
+
+
+[[go to top]](#svgfilter)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svgfilter)

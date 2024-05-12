@@ -6,8 +6,6 @@ Parent class:    **[\SKien\SVGCreator\Filter\Effects\SVGEffect](./Class-SV
 
 ### This filter changes colors based on a transformation matrix.
 
-TODO: REVIEW
-
 Every pixel's color value [R,G,B,A] is matrix multiplied by a 5 by 5 color matrix
 to create new color [R',G',B',A'].
 
@@ -58,9 +56,11 @@ Valid types:
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setInput](#setinput) |Sets the input image to use.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setResult](#setresult) |Sets the name of the effect result.|
 | [setRoot](#setroot) |Sets the root element of the image.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -703,6 +703,27 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svgcolormatrixeffect)
 
 ---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
+
+[[go to top]](#svgcolormatrixeffect)
+
+---
 ### setPreserveAspectRatio
 Sets the way, how the element is scaled.
 
@@ -773,6 +794,27 @@ The root element represents the `[svg]` root node of the SVG defiition.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
+
+
+[[go to top]](#svgcolormatrixeffect)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svgcolormatrixeffect)

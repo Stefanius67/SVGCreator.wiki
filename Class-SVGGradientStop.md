@@ -6,7 +6,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ### Stop element for a gradient definition.
 
-TODO: REVIEW
+
 
 
 
@@ -16,7 +16,7 @@ TODO: REVIEW
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Creates a stop elemnt for a gradient definition.|
+| [__construct](#__construct) |Sets a color and its position for a gradient definition.|
 |**Inherited methods**| |
 | [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
@@ -43,8 +43,10 @@ TODO: REVIEW
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -59,7 +61,7 @@ TODO: REVIEW
 ## Methods
 
 ### __construct
-Creates a stop elemnt for a gradient definition.
+Sets a color and its position for a gradient definition.
 
 
 ```php
@@ -75,6 +77,9 @@ public SVGGradientStop::__construct(float|string $offset, string $strColor, floa
 | `strColor` | **string**  |  |
 | `opacity` | **float &#124; string**  |  |
 
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/stop">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/stop</a> 
 
 [[go to top]](#svggradientstop)
 
@@ -663,6 +668,27 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svggradientstop)
 
 ---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
+
+[[go to top]](#svggradientstop)
+
+---
 ### setPreserveAspectRatio
 Sets the way, how the element is scaled.
 
@@ -711,6 +737,27 @@ The root element represents the `[svg]` root node of the SVG defiition.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
+
+
+[[go to top]](#svggradientstop)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svggradientstop)

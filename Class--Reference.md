@@ -57,10 +57,10 @@
 | [SVGFloodEffect](./Class-SVGFloodEffect) | This filter fills the filter subregion with the given color and opacity.|
 | [SVGGaussianBlurEffect](./Class-SVGGaussianBlurEffect) | This filter blurs the input image.|
 | [SVGLightingEffect](./Class-SVGLightingEffect) | Base class for ligting effects.|
-| [SVGMergeEffect](./Class-SVGMergeEffect) | This filter primitive composes two objects together ruled by a certain blending mode.|
-| [SVGOffsetEffect](./Class-SVGOffsetEffect) | TODO: REVIEW|
+| [SVGMergeEffect](./Class-SVGMergeEffect) | This element allows filter effects to be applied concurrently instead of sequentially.|
+| [SVGOffsetEffect](./Class-SVGOffsetEffect) | This effect allows to offset the input image.|
 | [SVGSpecularLightingEffect](./Class-SVGSpecularLightingEffect) | This effect lights an image using the alpha channel as a bump map.|
-| [SVGTurbulenceEffect](./Class-SVGTurbulenceEffect) | This effect fills the filter subregion with the given color and opacity.|
+| [SVGTurbulenceEffect](./Class-SVGTurbulenceEffect) | This effect creates an image using the Perlin turbulence function.|
 
 
 
@@ -71,9 +71,9 @@
 
 | Class | Description |
 |---    |---          |
-| [SVGGradient](./Class-SVGGradient) | TODO: REVIEW|
+| [SVGGradient](./Class-SVGGradient) | Baseclass for linear and radial gradients.|
 | [SVGGradientStop](./Class-SVGGradientStop) | Stop element for a gradient definition.|
-| [SVGLinearGradient](./Class-SVGLinearGradient) | TODO: REVIEW|
+| [SVGLinearGradient](./Class-SVGLinearGradient) | Creates a linear gradient.|
 | [SVGRadialGradient](./Class-SVGRadialGradient) | Creates a radial gradient.|
 | [SVGSimpleGradient](./Class-SVGSimpleGradient) | Creates a simple gradient from colorFrom to colorTo.|
 
@@ -101,7 +101,7 @@
 | [SVGCircle](./Class-SVGCircle) | Element to draw a circle.|
 | [SVGEllipse](./Class-SVGEllipse) | Element to draw a ellipse.|
 | [SVGLine](./Class-SVGLine) | Element to draw a line.|
-| [SVGPath](./Class-SVGPath) | TODO: REVIEW|
+| [SVGPath](./Class-SVGPath) | Creates a path for drawing or to use for rendering text along.|
 | [SVGPolygon](./Class-SVGPolygon) | Element that creates a closed shape consisting of a set of connected straight<br />lines.|
 | [SVGPolyline](./Class-SVGPolyline) | Element that creates straight lines connecting several points.|
 | [SVGRect](./Class-SVGRect) | Element to draw a rect.|

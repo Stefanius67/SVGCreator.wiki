@@ -38,7 +38,9 @@ Full name:     **\SKien\SVGCreator\SVGAttributesTrait**
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
@@ -457,6 +459,27 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svgattributestrait)
 
 ---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
+
+[[go to top]](#svgattributestrait)
+
+---
 ### setPreserveAspectRatio
 Sets the way, how the element is scaled.
 
@@ -485,6 +508,27 @@ the `preserveAspectRatio`value is set to 'none'
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `preserve` | **string &#124; float**  |  |
+
+
+[[go to top]](#svgattributestrait)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svgattributestrait)

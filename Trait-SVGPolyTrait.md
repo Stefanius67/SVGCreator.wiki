@@ -5,8 +5,6 @@ Full name:     **\SKien\SVGCreator\Shapes\SVGPolyTrait**
 
 ### Helper trait for poly elements.
 
-TODO: REVIEW
-
 - Polyline
 - Polygon
 

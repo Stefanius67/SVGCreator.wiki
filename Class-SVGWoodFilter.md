@@ -6,8 +6,6 @@ Parent class:    **[\SKien\SVGCreator\Filter\SVGFilter](./Class-SVGFilter)
 
 ### Filter that creates a wood texture.
 
-TODO: REVIEW
-
 Currently supported types
 - pine
 - beech
@@ -65,10 +63,10 @@ Currently supported types
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
-| [setPos](#setpos) |Sets the size of the resulting image.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
-| [setSize](#setsize) |Sets the size of the resulting image.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -709,11 +707,11 @@ The property has only effact, if the element is a child of a `switch` element!
 
 ---
 ### setPos
-Sets the size of the resulting image.
+Sets the size of the element.
 
 
 ```php
-public SVGFilter::setPos(float|string $x, float|string $y) : void
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
 
 ```
 
@@ -783,11 +781,11 @@ The root element represents the `[svg]` root node of the SVG defiition.
 
 ---
 ### setSize
-Sets the size of the resulting image.
+Sets the size of the element.
 
 
 ```php
-public SVGFilter::setSize(float|string $width, float|string $height) : void
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
 
 ```
 

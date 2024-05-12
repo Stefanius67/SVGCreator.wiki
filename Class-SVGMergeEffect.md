@@ -4,10 +4,15 @@ Parent class:    **[\SKien\SVGCreator\Filter\Effects\SVGEffect](./Class-SV
 
 ---
 
-### This filter primitive composes two objects together ruled by a certain blending mode.
+### This element allows filter effects to be applied concurrently instead of sequentially.
 
-TODO: REVIEW
+This is achieved by other filters storing their output via the result attribute and
+then accessing it in a <feMergeNode> child.
 
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/feMerge">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/feMerge</a> 
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/feMergeNode">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/feMergeNode</a> 
 
 
 
@@ -16,8 +21,8 @@ TODO: REVIEW
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Creates a filter effect.|
-| [addInput](#addinput) ||
+| [__construct](#__construct) |This element allows filter effects to be applied concurrently instead of sequentially.|
+| [addInput](#addinput) |Adds the result of a previous applied effect.|
 |**Inherited methods**| |
 | [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
@@ -45,9 +50,11 @@ TODO: REVIEW
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setInput](#setinput) |Sets the input image to use.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setResult](#setresult) |Sets the name of the effect result.|
 | [setRoot](#setroot) |Sets the root element of the image.|
+| [setSize](#setsize) |Sets the size of the element.|
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setStyle](#setstyle) |Sets a style definition.|
@@ -62,13 +69,13 @@ TODO: REVIEW
 ## Methods
 
 ### __construct
-Creates a filter effect.
+This element allows filter effects to be applied concurrently instead of sequentially.
 
 
 ```php
 public SVGMergeEffect::__construct(string[] $aIn = [])
 ```
-
+The filters to apply have to be added using the `addInput()`method.
 
 **Parameters:**
 
@@ -85,7 +92,7 @@ public SVGMergeEffect::__construct(string[] $aIn = [])
 
 ---
 ### addInput
-
+Adds the result of a previous applied effect.
 
 
 ```php
@@ -98,7 +105,7 @@ public SVGMergeEffect::addInput(string $strIn) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strIn` | **string**  |  |
+| `strIn` | **string**  | name of the effect to add |
 
 
 [[go to top]](#svgmergeeffect)
@@ -708,6 +715,27 @@ The property has only effact, if the element is a child of a `switch` element!
 [[go to top]](#svgmergeeffect)
 
 ---
+### setPos
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setPos(float|string $x, float|string $y) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `x` | **float &#124; string**  |  |
+| `y` | **float &#124; string**  |  |
+
+
+[[go to top]](#svgmergeeffect)
+
+---
 ### setPreserveAspectRatio
 Sets the way, how the element is scaled.
 
@@ -778,6 +806,27 @@ The root element represents the `[svg]` root node of the SVG defiition.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `oRoot` | **\SKien\SVGCreator\SVG**  | the root of the SVG image |
+
+
+[[go to top]](#svgmergeeffect)
+
+---
+### setSize
+Sets the size of the element.
+
+
+```php
+public SVGAttributesTrait::setSize(float|string $width, float|string $height) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `width` | **float &#124; string**  |  |
+| `height` | **float &#124; string**  |  |
 
 
 [[go to top]](#svgmergeeffect)
