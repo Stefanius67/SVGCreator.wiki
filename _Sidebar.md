@@ -46,6 +46,7 @@
         * [SVGGradientStop](./Class-SVGGradientStop)
         * [SVGLinearGradient](./Class-SVGLinearGradient)
         * [SVGRadialGradient](./Class-SVGRadialGradient)
+        * [SVGSimpleGradient](./Class-SVGSimpleGradient)
     * \SKien\SVGCreator\Helper
 
       * Classes
