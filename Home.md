@@ -2,8 +2,6 @@ Elements currently not supported with an explicit class. (to add an unsupported 
 just create an instance of ´SVGElement` and set the appropriate name and attributes using 
 `setAttribute()` and if needed add further childs)
 
-- `marker`  
-  https://developer.mozilla.org/en-US/docs/Web/SVG/Element/marker
 - `mask`  
   https://developer.mozilla.org/en-US/docs/Web/SVG/Element/mask
 - `pattern`  
