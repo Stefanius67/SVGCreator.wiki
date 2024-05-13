@@ -27,6 +27,7 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 | [close](#close) |Closes the path.|
 | [curve](#curve) |Draws a bézier curve by the given distance.|
 | [curveTo](#curveto) |Draws a bézier curve to the new position.|
+| [fromString](#fromstring) |Creates a new SVGPath element direct from a string definition.|
 | [horzLine](#horzline) |Draws a horizontal line from the current position by the given x distance.|
 | [horzLineTo](#horzlineto) |Draws a horizontal line from the current position to the new x position.|
 | [line](#line) |Draws a line from the current position by the given distances.|
@@ -67,6 +68,10 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setMarker](#setmarker) |Sets the marker that will be drawn at the requested position(s).|
+| [setMarkerEnd](#setmarkerend) |Sets the arrowhead or polymarker that will be drawn at the final vertex of the element.|
+| [setMarkerMid](#setmarkermid) |Sets the marker that will be drawn at all interior vertices of the element.|
+| [setMarkerStart](#setmarkerstart) |Sets the marker that will be drawn at the first vertex of the element.|
 | [setPathLength](#setpathlength) |Specifys a total length for the path.|
 | [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
@@ -232,6 +237,29 @@ public SVGPath::curveTo(float $x1, float $y1, float $x2, float $y2, float $x, fl
 
 **See Also:**
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths#curve_commands">https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths#curve_commands</a> 
+
+[[go to top]](#svgpath)
+
+---
+### fromString
+Creates a new SVGPath element direct from a string definition.
+
+
+```php
+public static SVGPath::fromString(string $strPath) : \SKien\SVGCreator\Shapes\SVGPath
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strPath` | **string**  |  |
+
+**Return Type:** *\SKien\SVGCreator\Shapes\SVGPath*
+
+
 
 [[go to top]](#svgpath)
 
@@ -1150,6 +1178,90 @@ The property has only effact, if the element is a child of a `switch` element!
 
 **See Also:**
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/systemLanguage">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/systemLanguage</a> 
+
+[[go to top]](#svgpath)
+
+---
+### setMarker
+Sets the marker that will be drawn at the requested position(s).
+
+
+```php
+public SVGShape::setMarker(string|\SKien\SVGCreator\Marker\SVGMarker $id, int $iPos) : void
+
+```
+The `$iPos` attribute can be one or a combination (binary OR) of:
+- SVGMarker::MARKER_START:   at the first vertex of the element.
+- SVGMarker::MARKER_MID:     at all interior vertices of the element.
+- SVGMarker::MARKER_END:     at the final vertex of the element.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Marker\SVGMarker**  | marker or id of the marker. |
+| `iPos` | **int**  | position(s) to draw the marker. |
+
+
+[[go to top]](#svgpath)
+
+---
+### setMarkerEnd
+Sets the arrowhead or polymarker that will be drawn at the final vertex of the element.
+
+
+```php
+public SVGShape::setMarkerEnd(string|\SKien\SVGCreator\Marker\SVGMarker $id) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Marker\SVGMarker**  | marker or id of the marker. |
+
+
+[[go to top]](#svgpath)
+
+---
+### setMarkerMid
+Sets the marker that will be drawn at all interior vertices of the element.
+
+
+```php
+public SVGShape::setMarkerMid(string|\SKien\SVGCreator\Marker\SVGMarker $id) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Marker\SVGMarker**  | marker or id of the marker. |
+
+
+[[go to top]](#svgpath)
+
+---
+### setMarkerStart
+Sets the marker that will be drawn at the first vertex of the element.
+
+
+```php
+public SVGShape::setMarkerStart(string|\SKien\SVGCreator\Marker\SVGMarker $id) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Marker\SVGMarker**  | marker or id of the marker. |
+
 
 [[go to top]](#svgpath)
 

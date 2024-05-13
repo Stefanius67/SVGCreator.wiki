@@ -44,7 +44,8 @@ To get a more readable output, the 'pretty output' can be enabled.
 | [__construct](#__construct) |Creates a SVG root element.|
 | [addDef](#adddef) |Adds a element to the imag definitions (`defs`).|
 | [addFilter](#addfilter) |Adds a filter to the SVG defs.|
-| [addGradient](#addgradient) |Adds a fradient to the SVG defs.|
+| [addGradient](#addgradient) |Adds a gradient to the SVG defs.|
+| [addMarker](#addmarker) |Adds a marker to the SVG defs.|
 | [addStyleDef](#addstyledef) |Adds global style to the image.|
 | [buildDOM](#builddom) |Creates a DOM document containing the svg definitions.|
 | [buildID](#buildid) |Builds an unique ID for the requested element.|
@@ -174,7 +175,7 @@ public SVG::addFilter(\SKien\SVGCreator\Filter\SVGFilter $oFilter) : \SKien\SVGC
 
 ---
 ### addGradient
-Adds a fradient to the SVG defs.
+Adds a gradient to the SVG defs.
 
 
 ```php
@@ -197,6 +198,29 @@ public SVG::addGradient(\SKien\SVGCreator\Gradients\SVGGradient $oGradient) : \S
 | `oGradient` | **\SKien\SVGCreator\Gradients\SVGGradient**  |  |
 
 **Return Type:** *\SKien\SVGCreator\Gradients\SVGGradient*
+
+
+
+[[go to top]](#svg)
+
+---
+### addMarker
+Adds a marker to the SVG defs.
+
+
+```php
+public SVG::addMarker(\SKien\SVGCreator\Marker\SVGMarker $oMarker) : \SKien\SVGCreator\Marker\SVGMarker
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `oMarker` | **\SKien\SVGCreator\Marker\SVGMarker**  |  |
+
+**Return Type:** *\SKien\SVGCreator\Marker\SVGMarker*
 
 
 

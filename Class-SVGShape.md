@@ -25,6 +25,10 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Overview
 | Method | Description |
 |:---  |:---         |
+| [setMarker](#setmarker) |Sets the marker that will be drawn at the requested position(s).|
+| [setMarkerEnd](#setmarkerend) |Sets the arrowhead or polymarker that will be drawn at the final vertex of the element.|
+| [setMarkerMid](#setmarkermid) |Sets the marker that will be drawn at all interior vertices of the element.|
+| [setMarkerStart](#setmarkerstart) |Sets the marker that will be drawn at the first vertex of the element.|
 | [setPathLength](#setpathlength) |Specifys a total length for the path.|
 |**Inherited methods**| |
 | [add](#add) |Adds any child element to this element.|
@@ -69,6 +73,90 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ## Methods
 
+### setMarker
+Sets the marker that will be drawn at the requested position(s).
+
+
+```php
+public SVGShape::setMarker(string|\SKien\SVGCreator\Marker\SVGMarker $id, int $iPos) : void
+
+```
+The `$iPos` attribute can be one or a combination (binary OR) of:
+- SVGMarker::MARKER_START:   at the first vertex of the element.
+- SVGMarker::MARKER_MID:     at all interior vertices of the element.
+- SVGMarker::MARKER_END:     at the final vertex of the element.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Marker\SVGMarker**  | marker or id of the marker. |
+| `iPos` | **int**  | position(s) to draw the marker. |
+
+
+[[go to top]](#svgshape)
+
+---
+### setMarkerEnd
+Sets the arrowhead or polymarker that will be drawn at the final vertex of the element.
+
+
+```php
+public SVGShape::setMarkerEnd(string|\SKien\SVGCreator\Marker\SVGMarker $id) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Marker\SVGMarker**  | marker or id of the marker. |
+
+
+[[go to top]](#svgshape)
+
+---
+### setMarkerMid
+Sets the marker that will be drawn at all interior vertices of the element.
+
+
+```php
+public SVGShape::setMarkerMid(string|\SKien\SVGCreator\Marker\SVGMarker $id) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Marker\SVGMarker**  | marker or id of the marker. |
+
+
+[[go to top]](#svgshape)
+
+---
+### setMarkerStart
+Sets the marker that will be drawn at the first vertex of the element.
+
+
+```php
+public SVGShape::setMarkerStart(string|\SKien\SVGCreator\Marker\SVGMarker $id) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Marker\SVGMarker**  | marker or id of the marker. |
+
+
+[[go to top]](#svgshape)
+
+---
 ### setPathLength
 Specifys a total length for the path.
 

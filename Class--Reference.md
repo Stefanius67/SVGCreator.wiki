@@ -92,6 +92,18 @@
 
 
 
+### Namespace: \SKien\SVGCreator\Marker
+
+#### Classes
+
+| Class | Description |
+|---    |---          |
+| [SVGArrowMarker](./Class-SVGArrowMarker) | Class to create some standard arrow markers.|
+| [SVGMarker](./Class-SVGMarker) | Class to define markers in a svg image.|
+
+
+
+
 ### Namespace: \SKien\SVGCreator\Shapes
 
 #### Classes

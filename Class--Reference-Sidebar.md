@@ -52,6 +52,11 @@
       * Classes
         * [Attrib](./Class-Attrib)
         * [Style](./Class-Style)
+    * \SKien\SVGCreator\Marker
+
+      * Classes
+        * [SVGArrowMarker](./Class-SVGArrowMarker)
+        * [SVGMarker](./Class-SVGMarker)
     * \SKien\SVGCreator\Shapes
 
       * Classes
