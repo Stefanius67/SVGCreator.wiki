@@ -6,8 +6,14 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ### Class to define markers in a svg image.
 
+The classes `SVGArrowMarker` and `SVGBasicMarker` makes it easy to create
+the most popular marker shapes that often needed.
 
 
+**See Also:**
+- [\SKien\SVGCreator\Marker\SVGArrowMarker](Class-SVGArrowMarker)
+- [\SKien\SVGCreator\Marker\SVGBasicMarker](Class-SVGBasicMarker)
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/marker">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/marker</a> 
 
 
 
@@ -18,7 +24,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 |<a name="marker_start">`MARKER_START`|Position(s) to draw a marker|
 |<a name="marker_mid">`MARKER_MID`||
 |<a name="marker_end">`MARKER_END`||
-|<a name="units_user_space_on_use">`UNITS_USER_SPACE_ON_USE`|Valid values for the `setGradientUnits()` method|
+|<a name="units_user_space_on_use">`UNITS_USER_SPACE_ON_USE`|Valid values for the `setMarkerUnits()` method|
 |<a name="units_stroke_width">`UNITS_STROKE_WIDTH`||
 
 
@@ -26,7 +32,7 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Initialization of the core element properties.|
+| [__construct](#__construct) |Creates a marker element.|
 | [setMarkerUnits](#setmarkerunits) |Defines the coordinate system for the marker.|
 | [setOrientation](#setorientation) |Defines the orientation of the marker relative to the shape it is attached to.|
 | [setRefPoint](#setrefpoint) |Sets the refenrence point of the marker.|
@@ -75,16 +81,18 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 ## Methods
 
 ### __construct
-Initialization of the core element properties.
+Creates a marker element.
 
 
 ```php
 public SVGMarker::__construct(float|string $width, float|string $height)
 ```
-The `$strStyleOrClass` parameter can be used to assign either a class or a
-style to the element at creation (in most cases only one of both is needed).
-If some styles are needed in addition to a given class (or vice versa), simply
-use the `setStyle(), addStyle()` or `setClass()` methods in addition.
+Based on a marker element as container any desired shape can be defined
+that is drawn on the vertices (first, interior, final) of a line element
+(SVGPath, SVGLine, SVGPolyline or SVGPolygon). <br>
+A created marker have to be added to the SVG's `defs` using the `addMarker()`
+method. Once added, it can be assigned to any line element using the
+`setMarker()` or `setMarkerXXX()` methods of that element.
 
 **Parameters:**
 
@@ -93,6 +101,9 @@ use the `setStyle(), addStyle()` or `setClass()` methods in addition.
 | `width` | **float &#124; string**  |  |
 | `height` | **float &#124; string**  |  |
 
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/marker">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/marker</a> 
 
 [[go to top]](#svgmarker)
 

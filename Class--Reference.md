@@ -99,6 +99,7 @@
 | Class | Description |
 |---    |---          |
 | [SVGArrowMarker](./Class-SVGArrowMarker) | Class to create some standard arrow markers.|
+| [SVGBasicMarker](./Class-SVGBasicMarker) | Class to create some popular basic markers.|
 | [SVGMarker](./Class-SVGMarker) | Class to define markers in a svg image.|
 
 
