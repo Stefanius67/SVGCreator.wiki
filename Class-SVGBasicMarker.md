@@ -93,7 +93,7 @@ Creates an basic marker of the requested shape.
 
 
 ```php
-public SVGBasicMarker::__construct(int $iType = self::DOT, float|string|array $size = 10, string $fillColor = 'context-stroke', string $strokeColor = 'none')
+public SVGBasicMarker::__construct(int $iType = self::DOT, float|string|(float|string)[] $size = 10, string $fillColor = 'context-stroke', string $strokeColor = 'none')
 ```
 
 
@@ -102,7 +102,7 @@ public SVGBasicMarker::__construct(int $iType = self::DOT, float|string|array $s
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `iType` | **int**  |  |
-| `size` | **float &#124; string &#124; array**  | float&#124;string: width=height=size; array: width=size[0], height=size[1] |
+| `size` | **float &#124; string &#124; (float &#124; string)[]**  | float&#124;string: width=height=size; array: width=size[0], height=size[1] |
 | `fillColor` | **string**  |  |
 | `strokeColor` | **string**  |  |
 
