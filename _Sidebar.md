@@ -1,30 +1,41 @@
 
   * [Home](./Home)
   * [SVGCreator Reference](./Class--Reference)
-    * \SKien\SVGCreator
-
-      * Classes
+      * Core
         * [SVG](./Class-SVG)
         * [SVGCData](./Class-SVGCData)
-        * [SVGComment](./Class-SVGComment)
         * [SVGElement](./Class-SVGElement)
+        * [SVGComment](./Class-SVGComment)
         * [SVGGroup](./Class-SVGGroup)
-        * [SVGImage](./Class-SVGImage)
-      * Traits
         * [SVGAttributesTrait](./Trait-SVGAttributesTrait)
-    * \SKien\SVGCreator\Filter
-
-      * Classes
+      * Shapes
+        * [SVGCircle](./Class-SVGCircle)
+        * [SVGEllipse](./Class-SVGEllipse)
+        * [SVGLine](./Class-SVGLine)
+        * [SVGPath](./Class-SVGPath)
+        * [SVGPolygon](./Class-SVGPolygon)
+        * [SVGPolyline](./Class-SVGPolyline)
+        * [SVGRect](./Class-SVGRect)
+        * [SVGShape](./Class-SVGShape)
+        * [SVGPolyTrait](./Trait-SVGPolyTrait)
+      * Text
+        * [SVGText](./Class-SVGText)
+        * [SVGTextPath](./Class-SVGTextPath)
+      * Image
+        * [SVGImage](./Class-SVGImage)
+      * Marker
+        * [SVGMarker](./Class-SVGMarker)
+        * [SVGArrowMarker](./Class-SVGArrowMarker)
+        * [SVGBasicMarker](./Class-SVGBasicMarker)
+      * Filter
+        * [SVGFilter](./Class-SVGFilter)
         * [SVGBlurShadowFilter](./Class-SVGBlurShadowFilter)
         * [SVGCamouflageFilter](./Class-SVGCamouflageFilter)
         * [SVGDropShadowFilter](./Class-SVGDropShadowFilter)
-        * [SVGFilter](./Class-SVGFilter)
         * [SVGRoughplasterFilter](./Class-SVGRoughplasterFilter)
         * [SVGSaturationFilter](./Class-SVGSaturationFilter)
         * [SVGWoodFilter](./Class-SVGWoodFilter)
-    * \SKien\SVGCreator\Filter\Effects
-
-      * Classes
+      * Effects
         * [SVGBlendEffect](./Class-SVGBlendEffect)
         * [SVGColorMatrixEffect](./Class-SVGColorMatrixEffect)
         * [SVGComponentTransferEffect](./Class-SVGComponentTransferEffect)
@@ -39,34 +50,12 @@
         * [SVGOffsetEffect](./Class-SVGOffsetEffect)
         * [SVGSpecularLightingEffect](./Class-SVGSpecularLightingEffect)
         * [SVGTurbulenceEffect](./Class-SVGTurbulenceEffect)
-    * \SKien\SVGCreator\Gradients
-
-      * Classes
+      * Gradients
         * [SVGGradient](./Class-SVGGradient)
         * [SVGGradientStop](./Class-SVGGradientStop)
         * [SVGLinearGradient](./Class-SVGLinearGradient)
         * [SVGRadialGradient](./Class-SVGRadialGradient)
         * [SVGSimpleGradient](./Class-SVGSimpleGradient)
-    * \SKien\SVGCreator\Helper
-
-      * Classes
+      * Helper
         * [Attrib](./Class-Attrib)
         * [Style](./Class-Style)
-    * \SKien\SVGCreator\Shapes
-
-      * Classes
-        * [SVGCircle](./Class-SVGCircle)
-        * [SVGEllipse](./Class-SVGEllipse)
-        * [SVGLine](./Class-SVGLine)
-        * [SVGPath](./Class-SVGPath)
-        * [SVGPolygon](./Class-SVGPolygon)
-        * [SVGPolyline](./Class-SVGPolyline)
-        * [SVGRect](./Class-SVGRect)
-        * [SVGShape](./Class-SVGShape)
-      * Traits
-        * [SVGPolyTrait](./Trait-SVGPolyTrait)
-    * \SKien\SVGCreator\Text
-
-      * Classes
-        * [SVGText](./Class-SVGText)
-        * [SVGTextPath](./Class-SVGTextPath)
