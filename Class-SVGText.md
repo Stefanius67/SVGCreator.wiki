@@ -33,6 +33,10 @@ and the glyph adjustment.
 |<a name="style_valign_auto">`STYLE_VALIGN_AUTO`|valid values to add text vertical align to style (!! not to use with setVAlign!!)|
 |<a name="style_valign_middle">`STYLE_VALIGN_MIDDLE`||
 |<a name="style_valign_hanging">`STYLE_VALIGN_HANGING`||
+|<a name="render_auto">`RENDER_AUTO`|valid values for the `setTextRendering()` method|
+|<a name="render_optimize_speed">`RENDER_OPTIMIZE_SPEED`||
+|<a name="render_optimize_legibility">`RENDER_OPTIMIZE_LEGIBILITY`||
+|<a name="render_geometric_precision">`RENDER_GEOMETRIC_PRECISION`||
 
 
 
@@ -46,6 +50,7 @@ and the glyph adjustment.
 | [setRotation](#setrotation) |Sets the rotation (in degrees) applied to each letter of the text.|
 | [setTextAlign](#settextalign) |Sets the vertical alignment of the text.|
 | [setTextLength](#settextlength) |Sets the width that the text must fit in.|
+| [setTextRendering](#settextrendering) |Sets hints to the renderer about what tradeoffs to make when rendering text.|
 | [setVAlign](#setvalign) |Sets the vertical alignment of the text.|
 | [shift](#shift) |Shifts the text position relative from a previous text element.|
 |**Inherited methods**| |
@@ -68,6 +73,7 @@ and the glyph adjustment.
 | [scale](#scale) |Scales the object by x and y.|
 | [setAttribute](#setattribute) |Sets any attribute.|
 | [setClass](#setclass) |Sets the 'class' attribute.|
+| [setClipPath](#setclippath) |Sets a clipppath to the element.|
 | [setDashArray](#setdasharray) |Sets the 'stroke-dasharray' attribute to define the stroke pattern.|
 | [setFillColor](#setfillcolor) |Sets the 'fill' attribute.|
 | [setFilter](#setfilter) |Sets a filter.|
@@ -249,6 +255,29 @@ glyph size can also be adjusted by setting lengthAdjust to
 
 **See Also:**
 - [\SKien\SVGCreator\Text\SVGText::setLengthAdjust()](Class-SVGText#setlengthadjust)
+
+[[go to top]](#svgtext)
+
+---
+### setTextRendering
+Sets hints to the renderer about what tradeoffs to make when rendering text.
+
+
+```php
+public SVGText::setTextRendering(string $strTextRendering) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strTextRendering` | **string**  | one of the self::RENDER_xxx consts |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/text-rendering">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/text-rendering</a> 
 
 [[go to top]](#svgtext)
 
@@ -748,6 +777,30 @@ The class have to be defined inside of a style definition using the
 
 **See Also:**
 - [\SKien\SVGCreator\SVG::addStyleDef()](Class-SVG#addstyledef)
+
+[[go to top]](#svgtext)
+
+---
+### setClipPath
+Sets a clipppath to the element.
+
+
+```php
+public SVGAttributesTrait::setClipPath(string|\SKien\SVGCreator\SVGElement $id) : void
+
+```
+To define a clippath, just create a `SVGElement('clipPath')` and add
+the elements/shapes that defines the path.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\SVGElement**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/clipPath">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/clipPath</a> 
 
 [[go to top]](#svgtext)
 

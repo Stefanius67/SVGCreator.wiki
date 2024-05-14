@@ -41,6 +41,7 @@ Parent class:    **[\SKien\SVGCreator\Gradients\SVGGradient](./Class-SVGGr
 | [scale](#scale) |Scales the object by x and y.|
 | [setAttribute](#setattribute) |Sets any attribute.|
 | [setClass](#setclass) |Sets the 'class' attribute.|
+| [setClipPath](#setclippath) |Sets a clipppath to the element.|
 | [setDashArray](#setdasharray) |Sets the 'stroke-dasharray' attribute to define the stroke pattern.|
 | [setFillColor](#setfillcolor) |Sets the 'fill' attribute.|
 | [setFilter](#setfilter) |Sets a filter.|
@@ -569,6 +570,30 @@ The class have to be defined inside of a style definition using the
 
 **See Also:**
 - [\SKien\SVGCreator\SVG::addStyleDef()](Class-SVG#addstyledef)
+
+[[go to top]](#svgradialgradient)
+
+---
+### setClipPath
+Sets a clipppath to the element.
+
+
+```php
+public SVGAttributesTrait::setClipPath(string|\SKien\SVGCreator\SVGElement $id) : void
+
+```
+To define a clippath, just create a `SVGElement('clipPath')` and add
+the elements/shapes that defines the path.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\SVGElement**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/clipPath">https://developer.mozilla.org/en-US/docs/Web/SVG/Element/clipPath</a> 
 
 [[go to top]](#svgradialgradient)
 
