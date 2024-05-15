@@ -17,15 +17,3 @@ just create an instance of ´SVGElement` and set the appropriate name and attrib
 
 
 **Animation and scripts are also not supported so far!**
-
-<details>
-<summary>Core</summary>
-### Test
-[SVG](./Class-SVG)
-[SVGCData](./Class-SVGCData)
-[SVGElement](./Class-SVGElement)
-[SVGComment](./Class-SVGComment)
-[SVGGroup](./Class-SVGGroup)
-[SVGAttributesTrait](./Trait-SVGAttributesTrait)
-</details>
-
