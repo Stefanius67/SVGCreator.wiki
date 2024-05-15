@@ -1,14 +1,3 @@
-<details>
-<summary>Core</summary>
-[SVG](./Class-SVG)
-[SVGCData](./Class-SVGCData)
-[SVGElement](./Class-SVGElement)
-[SVGComment](./Class-SVGComment)
-[SVGGroup](./Class-SVGGroup)
-[SVGAttributesTrait](./Trait-SVGAttributesTrait)
-</details>
-
-
   * [Home](./Home)
   * [SVGCreator Reference](./Class--Reference)
       * Core
