@@ -45,6 +45,7 @@ the most popular marker shapes that often needed.
 | [appendToDOM](#appendtodom) |Creates a DOM element and append it to the requested parent node.|
 | [flipHorz](#fliphorz) |Flips the element horizontal.|
 | [flipVert](#flipvert) |Flips the element vertical.|
+| [fromPolar](#frompolar) |Conversion from a given point in polar coordinates into the cartesian coordinate system.|
 | [getAttribute](#getattribute) |Gets any attribute.|
 | [getChildByName](#getchildbyname) |Gets the first child element having the requested name.|
 | [getID](#getid) |Returns the 'id' attribute.|
@@ -365,6 +366,30 @@ element to be mirrored.
 **See Also:**
 - [\SKien\SVGCreator\SVGAttributesTrait::setTransformOrigin()](Class-SVGAttributesTrait#settransformorigin)
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale</a> 
+
+[[go to top]](#svgmarker)
+
+---
+### fromPolar
+Conversion from a given point in polar coordinates into the cartesian coordinate system.
+
+
+```php
+public SVGElement::fromPolar(float $r, float $degrees) : array
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `r` | **float**  |  |
+| `degrees` | **float**  |  |
+
+**Return Type:** *array*
+
+
 
 [[go to top]](#svgmarker)
 

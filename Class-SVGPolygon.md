@@ -32,6 +32,7 @@ The last point is connected to the first point.
 | [buildPoints](#buildpoints) |Builds a list of points from an array for poly elements.|
 | [flipHorz](#fliphorz) |Flips the element horizontal.|
 | [flipVert](#flipvert) |Flips the element vertical.|
+| [fromPolar](#frompolar) |Conversion from a given point in polar coordinates into the cartesian coordinate system.|
 | [getAttribute](#getattribute) |Gets any attribute.|
 | [getChildByName](#getchildbyname) |Gets the first child element having the requested name.|
 | [getID](#getid) |Returns the 'id' attribute.|
@@ -297,6 +298,30 @@ element to be mirrored.
 **See Also:**
 - [\SKien\SVGCreator\SVGAttributesTrait::setTransformOrigin()](Class-SVGAttributesTrait#settransformorigin)
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale</a> 
+
+[[go to top]](#svgpolygon)
+
+---
+### fromPolar
+Conversion from a given point in polar coordinates into the cartesian coordinate system.
+
+
+```php
+public SVGElement::fromPolar(float $r, float $degrees) : array
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `r` | **float**  |  |
+| `degrees` | **float**  |  |
+
+**Return Type:** *array*
+
+
 
 [[go to top]](#svgpolygon)
 

@@ -69,6 +69,7 @@
         * [SVGPolyline](./Class-SVGPolyline)
         * [SVGRect](./Class-SVGRect)
         * [SVGShape](./Class-SVGShape)
+        * [SVGStar](./Class-SVGStar)
       * Traits
         * [SVGPolyTrait](./Trait-SVGPolyTrait)
     * \SKien\SVGCreator\Text

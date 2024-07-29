@@ -29,6 +29,7 @@ moved to the `SVGAttributesTrait` helper trait.
 | [addComment](#addcomment) |Adds a comment to the image.|
 | [addStyle](#addstyle) |Adds the specified style property.|
 | [appendToDOM](#appendtodom) |Creates a DOM element and append it to the requested parent node.|
+| [fromPolar](#frompolar) |Conversion from a given point in polar coordinates into the cartesian coordinate system.|
 | [getChildByName](#getchildbyname) |Gets the first child element having the requested name.|
 | [getName](#getname) |Returns the current element name.|
 | [getStyle](#getstyle) |Gets the requested style.|
@@ -177,6 +178,30 @@ public SVGElement::appendToDOM(\DOMNode $oParent) : \DOMNode|false
 **Return Type:** *\DOMNode|false*
 
 the created node
+
+[[go to top]](#svgelement)
+
+---
+### fromPolar
+Conversion from a given point in polar coordinates into the cartesian coordinate system.
+
+
+```php
+public SVGElement::fromPolar(float $r, float $degrees) : array
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `r` | **float**  |  |
+| `degrees` | **float**  |  |
+
+**Return Type:** *array*
+
+
 
 [[go to top]](#svgelement)
 

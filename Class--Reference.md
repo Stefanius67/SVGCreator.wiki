@@ -119,6 +119,7 @@
 | [SVGPolyline](./Class-SVGPolyline) | Element that creates straight lines connecting several points.|
 | [SVGRect](./Class-SVGRect) | Element to draw a rect.|
 | [SVGShape](./Class-SVGShape) | Base class for all shapes.|
+| [SVGStar](./Class-SVGStar) | Creates a group that contains a regular star.|
 
 
 #### Traits
