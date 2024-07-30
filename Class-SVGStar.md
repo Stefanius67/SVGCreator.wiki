@@ -18,32 +18,27 @@ and pass them (line) styles different from the core style.
 For a kind of 3D display, an additional style can be passed that is used for on
 half of each ray.
 
-![svgstar](./images/SVGStar.png
-
-&gt; internally we operate using polar coordinates, since this makes it much easier
-&gt; to calculate the several points needed to draw the star.
-
 In conjunction with the use of suitable filter(s), some amazing 3D effect can be
 achieved.
-&lt;pre&gt;
+<pre>
  $o3DFilter = new SVGFilter();
- $o3DFilter-&gt;addEffect(new SVGGaussianBlurEffect(SVGEffect::IN_SOURCE_ALPHA, 5), &#039;blur&#039;);
- $o3DFilter-&gt;addEffect(new SVGOffsetEffect(&#039;blur&#039;, 5, 5), &#039;offset&#039;);
- $oLighting = new SVGSpecularLightingEffect(&#039;offset&#039;, &#039;gold&#039;, 8, 0.7, 2);
- $oLighting-&gt;setPointLight(-100, -100, 100);
- $o3DFilter-&gt;addEffect($oLighting, &#039;lighting&#039;);
- $o3DFilter-&gt;addEffect(new SVGCompositeEffect(&#039;lighting&#039;, SVGEffect::IN_SOURCE_ALPHA, &#039;in&#039;), &#039;comp&#039;);
- $o3DFilter-&gt;addEffect(new SVGCompositeEffect(SVGEffect::IN_SOURCE_GRAPHIC, &#039;comp&#039;, &#039;arithmetic&#039;, 1.5, 0.5, 1, 0), &#039;paint&#039;);
- $oSVG-&gt;addDef($o3DFilter);
+ $o3DFilter->addEffect(new SVGGaussianBlurEffect(SVGEffect::IN_SOURCE_ALPHA, 5), 'blur');
+ $o3DFilter->addEffect(new SVGOffsetEffect('blur', 5, 5), 'offset');
+ $oLighting = new SVGSpecularLightingEffect('offset', 'gold', 8, 0.7, 2);
+ $oLighting->setPointLight(-100, -100, 100);
+ $o3DFilter->addEffect($oLighting, 'lighting');
+ $o3DFilter->addEffect(new SVGCompositeEffect('lighting', SVGEffect::IN_SOURCE_ALPHA, 'in'), 'comp');
+ $o3DFilter->addEffect(new SVGCompositeEffect(SVGEffect::IN_SOURCE_GRAPHIC, 'comp', 'arithmetic', 1.5, 0.5, 1, 0), 'paint');
+ $oSVG->addDef($o3DFilter);
 
- $oStar = new SVGStar(5, 150, 80, 200, 200, &#039;fill: #777;&#039;);
- $o3D = $oStar-&gt;draw3D(&#039;fill: #555;&#039;);
- $o3D-&gt;setFilter($o3DFilter);
- $oStar-&gt;setFilter($o3DFilter);
- $oSVG-&gt;add($oStar);
-&lt;/pre&gt;) 
+ $oStar = new SVGStar(5, 150, 80, 200, 200, 'fill: #777;');
+ $o3D = $oStar->draw3D('fill: #555;');
+ $o3D->setFilter($o3DFilter);
+ $oStar->setFilter($o3DFilter);
+ $oSVG->add($oStar);
+</pre>
 
-![svgstar3d](./images/SVGStar3D.png) 
+![svgstar](./images/SVGStar.png) 
 
 
 
