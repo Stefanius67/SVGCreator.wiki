@@ -1,6 +1,6 @@
 <a name="svgstar"></a>
-Full name:     **\SKien\SVGCreator\Shapes\SVGStar**    
-Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**  
+Full name:     **\SKien\SVGCreator\ExtShapes\SVGStar**    
+Parent class:    **[\SKien\SVGCreator\Shapes\SVGShape](./Class-SVGShape)**  
 
 ---
 
@@ -33,9 +33,9 @@ half of each ray.
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates a group that contains a regular star.|
-| [draw3D](#draw3d) ||
-| [drawCircumRadiuses](#drawcircumradiuses) ||
-| [drawIncircleRadiuses](#drawincircleradiuses) ||
+| [draw3D](#draw3d) |Draws parts of the star to get a 3D impression.|
+| [drawCircumRadiuses](#drawcircumradiuses) |Draws the radiuses from the center to the star pikes.|
+| [drawIncircleRadiuses](#drawincircleradiuses) |Draws the radiuses from the incircle corners.|
 |**Inherited methods**| |
 | [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
@@ -64,6 +64,11 @@ half of each ray.
 | [setGradient](#setgradient) |Sets a gradient.|
 | [setID](#setid) |Sets the 'id' attribute.|
 | [setLanguage](#setlanguage) |Sets the language(s), this element is intended for.|
+| [setMarker](#setmarker) |Sets the marker that will be drawn at the requested position(s).|
+| [setMarkerEnd](#setmarkerend) |Sets the arrowhead or polymarker that will be drawn at the final vertex of the element.|
+| [setMarkerMid](#setmarkermid) |Sets the marker that will be drawn at all interior vertices of the element.|
+| [setMarkerStart](#setmarkerstart) |Sets the marker that will be drawn at the first vertex of the element.|
+| [setPathLength](#setpathlength) |Specifys a total length for the path.|
 | [setPos](#setpos) |Sets the size of the element.|
 | [setPreserveAspectRatio](#setpreserveaspectratio) |Sets the way, how the element is scaled.|
 | [setRoot](#setroot) |Sets the root element of the image.|
@@ -106,61 +111,94 @@ public SVGStar::__construct(int $iRays, float $rCircum, float $rIncircle, float 
 
 ---
 ### draw3D
-
+Draws parts of the star to get a 3D impression.
 
 
 ```php
-public SVGStar::draw3D(string $strStyleOrClass = null) : void
+public SVGStar::draw3D(string $strStyleOrClass = null) : \SKien\SVGCreator\Shapes\SVGPath
 
 ```
+For a kind of 3D display, an additional style can be passed that is used for on
+half of each ray. <br>
+In conjunction with the use of suitable filter(s), some amazing 3D effect can be
+achieved.
+<pre>
+ ```php
+ $o3DFilter = new SVGFilter();
+ $o3DFilter->addEffect(new SVGGaussianBlurEffect(SVGEffect::IN_SOURCE_ALPHA, 5), 'blur');
+ $o3DFilter->addEffect(new SVGOffsetEffect('blur', 5, 5), 'offset');
+ $oLighting = new SVGSpecularLightingEffect('offset', 'gold', 8, 0.7, 2);
+ $oLighting->setPointLight(-100, -100, 100);
+ $o3DFilter->addEffect($oLighting, 'lighting');
+ $o3DFilter->addEffect(new SVGCompositeEffect('lighting', SVGEffect::IN_SOURCE_ALPHA, 'in'), 'comp');
+ $o3DFilter->addEffect(new SVGCompositeEffect(SVGEffect::IN_SOURCE_GRAPHIC, 'comp', 'arithmetic', 1.5, 0.5, 1, 0), 'paint');
+ $oSVG->addDef($o3DFilter);
 
+ $oStar = new SVGStar(5, 150, 80, 200, 200, 'fill: #777;');
+ $o3D = $oStar->draw3D('fill: #555;');
+ $o3D->setFilter($o3DFilter);
+ $oStar->setFilter($o3DFilter);
+ $oSVG->add($oStar);
+ ```
+</pre>
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strStyleOrClass` | **string**  |  |
+| `strStyleOrClass` | **string**  | style or class to use |
 
+**Return Type:** *\SKien\SVGCreator\Shapes\SVGPath*
+
+the created child SVGPath element
 
 [[go to top]](#svgstar)
 
 ---
 ### drawCircumRadiuses
-
+Draws the radiuses from the center to the star pikes.
 
 
 ```php
-public SVGStar::drawCircumRadiuses(string $strStyleOrClass = null) : void
+public SVGStar::drawCircumRadiuses(string $strStyleOrClass = null) : \SKien\SVGCreator\Shapes\SVGPath
 
 ```
-
+If no explicit style or class is passed, the stroke style from the star
+is used to draw the radiuses.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strStyleOrClass` | **string**  |  |
+| `strStyleOrClass` | **string**  | style or class to use |
 
+**Return Type:** *\SKien\SVGCreator\Shapes\SVGPath*
+
+the created child SVGPath element
 
 [[go to top]](#svgstar)
 
 ---
 ### drawIncircleRadiuses
-
+Draws the radiuses from the incircle corners.
 
 
 ```php
-public SVGStar::drawIncircleRadiuses(string $strStyleOrClass = null) : void
+public SVGStar::drawIncircleRadiuses(string $strStyleOrClass = null) : \SKien\SVGCreator\Shapes\SVGPath
 
 ```
-
+If no explicit style or class is passed, the stroke style from the star
+is used to draw the radiuses.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strStyleOrClass` | **string**  |  |
+| `strStyleOrClass` | **string**  | style or class to use |
 
+**Return Type:** *\SKien\SVGCreator\Shapes\SVGPath*
+
+the created child SVGPath element
 
 [[go to top]](#svgstar)
 
@@ -793,6 +831,113 @@ The property has only effact, if the element is a child of a `switch` element!
 
 **See Also:**
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/systemLanguage">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/systemLanguage</a> 
+
+[[go to top]](#svgstar)
+
+---
+### setMarker
+Sets the marker that will be drawn at the requested position(s).
+
+
+```php
+public SVGShape::setMarker(string|\SKien\SVGCreator\Marker\SVGMarker $id, int $iPos) : void
+
+```
+The `$iPos` attribute can be one or a combination (binary OR) of:
+- SVGMarker::MARKER_START:   at the first vertex of the element.
+- SVGMarker::MARKER_MID:     at all interior vertices of the element.
+- SVGMarker::MARKER_END:     at the final vertex of the element.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Marker\SVGMarker**  | marker or id of the marker. |
+| `iPos` | **int**  | position(s) to draw the marker. |
+
+
+[[go to top]](#svgstar)
+
+---
+### setMarkerEnd
+Sets the arrowhead or polymarker that will be drawn at the final vertex of the element.
+
+
+```php
+public SVGShape::setMarkerEnd(string|\SKien\SVGCreator\Marker\SVGMarker $id) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Marker\SVGMarker**  | marker or id of the marker. |
+
+
+[[go to top]](#svgstar)
+
+---
+### setMarkerMid
+Sets the marker that will be drawn at all interior vertices of the element.
+
+
+```php
+public SVGShape::setMarkerMid(string|\SKien\SVGCreator\Marker\SVGMarker $id) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Marker\SVGMarker**  | marker or id of the marker. |
+
+
+[[go to top]](#svgstar)
+
+---
+### setMarkerStart
+Sets the marker that will be drawn at the first vertex of the element.
+
+
+```php
+public SVGShape::setMarkerStart(string|\SKien\SVGCreator\Marker\SVGMarker $id) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\Marker\SVGMarker**  | marker or id of the marker. |
+
+
+[[go to top]](#svgstar)
+
+---
+### setPathLength
+Specifys a total length for the path.
+
+
+```php
+public SVGShape::setPathLength(float|string $length) : void
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `length` | **float &#124; string**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/pathLength">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/pathLength</a> 
 
 [[go to top]](#svgstar)
 

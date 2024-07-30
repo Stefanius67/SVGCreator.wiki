@@ -12,6 +12,10 @@
         * [SVGImage](./Class-SVGImage)
       * Traits
         * [SVGAttributesTrait](./Trait-SVGAttributesTrait)
+    * \SKien\SVGCreator\ExtShapes
+
+      * Classes
+        * [SVGStar](./Class-SVGStar)
     * \SKien\SVGCreator\Filter
 
       * Classes
@@ -69,7 +73,6 @@
         * [SVGPolyline](./Class-SVGPolyline)
         * [SVGRect](./Class-SVGRect)
         * [SVGShape](./Class-SVGShape)
-        * [SVGStar](./Class-SVGStar)
       * Traits
         * [SVGPolyTrait](./Trait-SVGPolyTrait)
     * \SKien\SVGCreator\Text
