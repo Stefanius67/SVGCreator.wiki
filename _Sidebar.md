@@ -28,6 +28,7 @@
 <details>
 <summary>Text</summary>
 
+* [SVGFont](./Class-SVGFont)
 * [SVGText](./Class-SVGText)
 * [SVGTextPath](./Class-SVGTextPath)
 </details>
@@ -82,7 +83,15 @@
 * [SVGSimpleGradient](./Class-SVGSimpleGradient)
 </details>
 <details>
+<summary>extended Shapes</summary>
+
+* [SVGBlockArrow](./Class-SVGBlockArrow)
+* [SVGBlockArrowDef](./Class-SVGBlockArrowDef)
+* [SVGStar](./Class-SVGStar)
+</details>
+<details>
 <summary>Helper</summary>
 
 * [Attrib](./Class-Attrib)
 * [Style](./Class-Style)
+</details>
