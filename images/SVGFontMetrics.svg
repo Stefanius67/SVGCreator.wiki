@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1700 750">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 2100 750">
   <defs>
     <marker markerWidth="15" markerHeight="15" refX="18" refY="10" markerUnits="strokeWidth" preserveAspectRatio="none" orient="auto-start-reverse" viewBox="0 0 20 20" id="marker1" style="stroke: none; fill: context-stroke;">
       <path d="M 0 0 L 20 10 L 0 20 Z"/>
