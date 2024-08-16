@@ -288,7 +288,7 @@ element to be mirrored.
 
 
 **See Also:**
-- [\SKien\SVGCreator\SVGAttributesTrait::setTransformOrigin()](Class-SVGAttributesTrait#settransformorigin)
+- [\SKien\SVGCreator\setTransformOrigin()](Class-setTransformOrigin())
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale</a> 
 
 [[go to top]](#svgeffect)
@@ -326,7 +326,7 @@ Conversion from a given point in polar coordinates into the cartesian coordinate
 
 
 ```php
-public SVGElement::fromPolar(float $r, float $degrees) : array
+public SVGElement::fromPolar(float $r, float $degrees) : float[]
 
 ```
 
@@ -338,7 +338,7 @@ public SVGElement::fromPolar(float $r, float $degrees) : array
 | `r` | **float**  |  |
 | `degrees` | **float**  |  |
 
-**Return Type:** *array*
+**Return Type:** *float[]*
 
 
 
@@ -579,7 +579,7 @@ rect(200, 200, 400, 100);
 
 
 **See Also:**
-- [\SKien\SVGCreator\SVGAttributesTrait::setTransformOrigin()](Class-SVGAttributesTrait#settransformorigin)
+- [\SKien\SVGCreator\setTransformOrigin()](Class-setTransformOrigin())
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale</a> 
 
 [[go to top]](#svgeffect)

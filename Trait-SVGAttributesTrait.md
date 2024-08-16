@@ -93,7 +93,7 @@ element to be mirrored.
 
 
 **See Also:**
-- [\SKien\SVGCreator\SVGAttributesTrait::setTransformOrigin()](Class-SVGAttributesTrait#settransformorigin)
+- [\SKien\SVGCreator\setTransformOrigin()](Class-setTransformOrigin())
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale</a> 
 
 [[go to top]](#svgattributestrait)
@@ -277,7 +277,7 @@ rect(200, 200, 400, 100);
 
 
 **See Also:**
-- [\SKien\SVGCreator\SVGAttributesTrait::setTransformOrigin()](Class-SVGAttributesTrait#settransformorigin)
+- [\SKien\SVGCreator\setTransformOrigin()](Class-setTransformOrigin())
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#scale</a> 
 
 [[go to top]](#svgattributestrait)

@@ -15,6 +15,8 @@
     * \SKien\SVGCreator\ExtShapes
 
       * Classes
+        * [SVGBlockArrow](./Class-SVGBlockArrow)
+        * [SVGBlockArrowDef](./Class-SVGBlockArrowDef)
         * [SVGStar](./Class-SVGStar)
     * \SKien\SVGCreator\Filter
 
@@ -78,5 +80,6 @@
     * \SKien\SVGCreator\Text
 
       * Classes
+        * [SVGFont](./Class-SVGFont)
         * [SVGText](./Class-SVGText)
         * [SVGTextPath](./Class-SVGTextPath)

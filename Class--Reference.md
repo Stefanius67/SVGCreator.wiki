@@ -30,6 +30,8 @@
 
 | Class | Description |
 |---    |---          |
+| [SVGBlockArrow](./Class-SVGBlockArrow) | Creates a path for drawing or to use for rendering text along.|
+| [SVGBlockArrowDef](./Class-SVGBlockArrowDef) | Base class for all SVG elements.|
 | [SVGStar](./Class-SVGStar) | Creates a group that contains a regular star.|
 
 
@@ -147,6 +149,7 @@
 
 | Class | Description |
 |---    |---          |
+| [SVGFont](./Class-SVGFont) | Loads a SVG definition from a font file.|
 | [SVGText](./Class-SVGText) | Element that draws text.|
 | [SVGTextPath](./Class-SVGTextPath) | Element that renders text along the shape of a `path`.|
 
