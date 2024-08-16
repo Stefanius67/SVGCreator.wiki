@@ -21,16 +21,17 @@ abstract square whose height is the intended distance between lines of type in t
 same type size. This square is called the em square and it is the design grid on
 which the glyph outlines are defined.
 
-There are several services on the i-net to convert existing TTF/WOFF/... fonts to SVG fonts e.g.
+There are several services on the i-net to convert existing TTF/WOFF/... fonts to SVG fonts:
+- https://www.fontconverter.io/en/ttf-to-svg
+- https://convertio.co/ttf-svg
+- ...
+
+> Inspired by https://stackoverflow.com/questions/7742148/how-to-convert-text-to-svg-paths
+> Thanks to LukLed (https://stackoverflow.com/users/179482/lukled)
 
 ![svgfontmetrics](./images/SVGFontMetrics.svg) 
 
 
-
-**See Also:**
-- <a target="_blank" href="https://www.fontconverter.io/en/ttf-to-svg">https://www.fontconverter.io/en/ttf-to-svg</a> 
-- <a target="_blank" href="https://convertio.co/ttf-svg">> Inspired by https://stackoverflow.com/questions/7742148/how-to-convert-text-to-svg-paths
-> Thanks to LukLed (https://stackoverflow.com/users/179482/lukled)</a> 
 
 
 
