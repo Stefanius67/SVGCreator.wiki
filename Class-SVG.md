@@ -42,11 +42,12 @@ To get a more readable output, the 'pretty output' can be enabled.
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Creates a SVG root element.|
-| [addDef](#adddef) |Adds a element to the imag definitions (`defs`).|
+| [addDef](#adddef) |Adds a element to the image definitions (`defs`).|
 | [addFilter](#addfilter) |Adds a filter to the SVG defs.|
 | [addGradient](#addgradient) |Adds a gradient to the SVG defs.|
 | [addMarker](#addmarker) |Adds a marker to the SVG defs.|
 | [addStyleDef](#addstyledef) |Adds global style to the image.|
+| [addSymbol](#addsymbol) |Adds a symbol to the SVG defs.|
 | [buildDOM](#builddom) |Creates a DOM document containing the svg definitions.|
 | [buildID](#buildid) |Builds an unique ID for the requested element.|
 | [getSVG](#getsvg) |Gets the SVG - source as string.|
@@ -55,7 +56,6 @@ To get a more readable output, the 'pretty output' can be enabled.
 | [save](#save) |Saves the image to a file with the given filename on the server.|
 | [setPrettyOutput](#setprettyoutput) |Sets or resets the 'pretty output' mode.|
 | [setSize](#setsize) |Sets the size of the image.|
-| [setViewbox](#setviewbox) |Sets the viewbox for the image.|
 |**Inherited methods**| |
 | [add](#add) |Adds any child element to this element.|
 | [addComment](#addcomment) |Adds a comment to the image.|
@@ -95,9 +95,11 @@ To get a more readable output, the 'pretty output' can be enabled.
 | [setTitle](#settitle) |Adds an optional title to the element.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
 | [setValue](#setvalue) |Sets the element value.|
+| [setViewbox](#setviewbox) |Sets the viewbox for the image.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
 | [translate](#translate) |Moves the object by x and y.|
+| [use](#use) |Inserts a child element by using (duplicating) the referenced element.|
 
 ## Methods
 
@@ -123,7 +125,7 @@ also be used to embed an SVG fragment inside an SVG or HTML document.
 
 ---
 ### addDef
-Adds a element to the imag definitions (`defs`).
+Adds a element to the image definitions (`defs`).
 
 
 ```php
@@ -251,6 +253,29 @@ A style element allows style sheets to be embedded directly within SVG content. 
 
 **See Also:**
 - <a target="_blank" href="ht">ht</a> 
+
+[[go to top]](#svg)
+
+---
+### addSymbol
+Adds a symbol to the SVG defs.
+
+
+```php
+public SVG::addSymbol(\SKien\SVGCreator\SVGSymbol $oSymbol) : \SKien\SVGCreator\SVGSymbol
+
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `oSymbol` | **\SKien\SVGCreator\SVGSymbol**  |  |
+
+**Return Type:** *\SKien\SVGCreator\SVGSymbol*
+
+
 
 [[go to top]](#svg)
 
@@ -415,34 +440,6 @@ public SVG::setSize(string|float $width, string|float $height) : void
 | `width` | **string &#124; float**  |  |
 | `height` | **string &#124; float**  |  |
 
-
-[[go to top]](#svg)
-
----
-### setViewbox
-Sets the viewbox for the image.
-
-
-```php
-public SVG::setViewbox(float $xMin, float $yMin, float $width, float $height) : void
-
-```
-The viewBox defines the position and dimension, in user space.
-`xMin` and `yMin` represent the top left coordinates of the viewport. `width`
-and `height` represent its dimensions.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `xMin` | **float**  |  |
-| `yMin` | **float**  |  |
-| `width` | **float**  |  |
-| `height` | **float**  |  |
-
-
-**See Also:**
-- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox</a> 
 
 [[go to top]](#svg)
 
@@ -1333,6 +1330,34 @@ public SVGElement::setValue(string $strValue) : void
 [[go to top]](#svg)
 
 ---
+### setViewbox
+Sets the viewbox for the image.
+
+
+```php
+public SVGAttributesTrait::setViewbox(float $xMin, float $yMin, float $width, float $height) : void
+
+```
+The viewBox defines the position and dimension, in user space.
+`xMin` and `yMin` represent the top left coordinates of the viewport. `width`
+and `height` represent its dimensions.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `xMin` | **float**  |  |
+| `yMin` | **float**  |  |
+| `width` | **float**  |  |
+| `height` | **float**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox</a> 
+
+[[go to top]](#svg)
+
+---
 ### skewX
 Skews the element along the x axis by a degree.
 
@@ -1393,6 +1418,34 @@ If `y` is not provided, it is set to be equal to `x`.
 
 **See Also:**
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#translate">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#translate</a> 
+
+[[go to top]](#svg)
+
+---
+### use
+Inserts a child element by using (duplicating) the referenced element.
+
+
+```php
+public SVGElement::use(string|\SKien\SVGCreator\SVGElement $id, float|int $x, float|int $y, string $strStyleOrClass = null) : \SKien\SVGCreator\SVGElement
+
+```
+The referenced element can be either a symbol that is defined within the document
+or any other shape that can be referenced by its id.
+Any property of the referenced element can be changed.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\SVGElement**  |  |
+| `x` | **float &#124; int**  |  |
+| `y` | **float &#124; int**  |  |
+| `strStyleOrClass` | **string**  |  |
+
+**Return Type:** *\SKien\SVGCreator\SVGElement*
+
+
 
 [[go to top]](#svg)
 

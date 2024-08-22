@@ -39,6 +39,7 @@ moved to the `SVGAttributesTrait` helper trait.
 | [setStyleOrClass](#setstyleorclass) |Sets either the class or style of the element.|
 | [setTitle](#settitle) |Adds an optional title to the element.|
 | [setValue](#setvalue) |Sets the element value.|
+| [use](#use) |Inserts a child element by using (duplicating) the referenced element.|
 |**Inherited methods**| |
 | [addTransformation](#addtransformation) |Adds the requested transformation.|
 | [flipHorz](#fliphorz) |Flips the element horizontal.|
@@ -64,6 +65,7 @@ moved to the `SVGAttributesTrait` helper trait.
 | [setStrokeColor](#setstrokecolor) |Sets the 'fill' attribute.|
 | [setStrokeWidth](#setstrokewidth) |Sets the 'stroke-width' attribute.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
+| [setViewbox](#setviewbox) |Sets the viewbox for the image.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
 | [translate](#translate) |Moves the object by x and y.|
@@ -394,6 +396,34 @@ public SVGElement::setValue(string $strValue) : void
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strValue` | **string**  |  |
+
+
+[[go to top]](#svgelement)
+
+---
+### use
+Inserts a child element by using (duplicating) the referenced element.
+
+
+```php
+public SVGElement::use(string|\SKien\SVGCreator\SVGElement $id, float|int $x, float|int $y, string $strStyleOrClass = null) : \SKien\SVGCreator\SVGElement
+
+```
+The referenced element can be either a symbol that is defined within the document
+or any other shape that can be referenced by its id.
+Any property of the referenced element can be changed.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\SVGElement**  |  |
+| `x` | **float &#124; int**  |  |
+| `y` | **float &#124; int**  |  |
+| `strStyleOrClass` | **string**  |  |
+
+**Return Type:** *\SKien\SVGCreator\SVGElement*
+
 
 
 [[go to top]](#svgelement)
@@ -976,6 +1006,34 @@ other point. <br>
 
 **See Also:**
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform-origin">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform-origin</a> 
+
+[[go to top]](#svgelement)
+
+---
+### setViewbox
+Sets the viewbox for the image.
+
+
+```php
+public SVGAttributesTrait::setViewbox(float $xMin, float $yMin, float $width, float $height) : void
+
+```
+The viewBox defines the position and dimension, in user space.
+`xMin` and `yMin` represent the top left coordinates of the viewport. `width`
+and `height` represent its dimensions.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `xMin` | **float**  |  |
+| `yMin` | **float**  |  |
+| `width` | **float**  |  |
+| `height` | **float**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox</a> 
 
 [[go to top]](#svgelement)
 

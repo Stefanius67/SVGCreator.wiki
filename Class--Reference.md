@@ -13,6 +13,7 @@
 | [SVGElement](./Class-SVGElement) | Base class for all SVG elements.|
 | [SVGGroup](./Class-SVGGroup) | Class to group other elements.|
 | [SVGImage](./Class-SVGImage) | Element that includes other images inside the SVG document.|
+| [SVGSymbol](./Class-SVGSymbol) | Class to define symbols in a svg image.|
 
 
 #### Traits
@@ -30,8 +31,8 @@
 
 | Class | Description |
 |---    |---          |
-| [SVGBlockArrow](./Class-SVGBlockArrow) | Creates a path for drawing or to use for rendering text along.|
-| [SVGBlockArrowDef](./Class-SVGBlockArrowDef) | Base class for all SVG elements.|
+| [SVGBlockArrow](./Class-SVGBlockArrow) | This class creates SVGPath displaying blockarrows of several types.|
+| [SVGBlockArrowDef](./Class-SVGBlockArrowDef) | This class describes the dimensions of an arrow- and head/pike created using the<br />`SVGBlockArrow` class.|
 | [SVGStar](./Class-SVGStar) | Creates a group that contains a regular star.|
 
 

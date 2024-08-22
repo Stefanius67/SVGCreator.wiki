@@ -47,6 +47,7 @@ There are several services on the i-net to convert existing TTF/WOFF/... fonts t
 | [getUnitsPerEm](#getunitsperem) |Gets the units per em for the loaded font.|
 | [getXHeight](#getxheight) |Returns the height of uppercase glyphs in the current loaded font.|
 | [load](#load) |Loads font definition from SVG font file.|
+| [symbol](#symbol) |Builds a SVG Symbol that represents the given text.|
 | [text](#text) |Builds a SVG Group element that contains one or more path elements each representing one char of the given text.|
 | [textWidth](#textwidth) |Calculates the with of the given text.|
 |**Inherited methods**| |
@@ -88,9 +89,11 @@ There are several services on the i-net to convert existing TTF/WOFF/... fonts t
 | [setTitle](#settitle) |Adds an optional title to the element.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
 | [setValue](#setvalue) |Sets the element value.|
+| [setViewbox](#setviewbox) |Sets the viewbox for the image.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
 | [translate](#translate) |Moves the object by x and y.|
+| [use](#use) |Inserts a child element by using (duplicating) the referenced element.|
 
 ## Methods
 
@@ -224,13 +227,12 @@ and additional font parameters using XMLReader.
 [[go to top]](#svgfont)
 
 ---
-### text
-Builds a SVG Group element that contains one or more path elements each representing
-one char of the given text.
+### symbol
+Builds a SVG Symbol that represents the given text.
 
 
 ```php
-public SVGFont::text(int|float $x, int|float $y, int|float $size, string $strText) : \SKien\SVGCreator\SVGGroup|null
+public SVGFont::symbol(string $strText, int|float $size = -1) : \SKien\SVGCreator\SVGSymbol|null
 
 ```
 The method takes an UTF-8 encoded string and the requested size.
@@ -240,10 +242,36 @@ A subgroup is created for each line the passed text contains.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
+| `strText` | **string**  | UTF-8 encoded text |
+| `size` | **int &#124; float**  | textsize |
+
+**Return Type:** *\SKien\SVGCreator\SVGSymbol|null*
+
+
+
+[[go to top]](#svgfont)
+
+---
+### text
+Builds a SVG Group element that contains one or more path elements each representing
+one char of the given text.
+
+
+```php
+public SVGFont::text(string $strText, int|float $size, int|float $x, int|float $y) : \SKien\SVGCreator\SVGGroup|null
+
+```
+The method takes an UTF-8 encoded string and the requested size.
+A subgroup is created for each line the passed text contains.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strText` | **string**  | UTF-8 encoded text |
+| `size` | **int &#124; float**  | textsize |
 | `x` | **int &#124; float**  | x position of the text (bottom left of the first char) |
 | `y` | **int &#124; float**  | y position of the text (bottom left of the first char) |
-| `size` | **int &#124; float**  | textsize |
-| `strText` | **string**  | UTF-8 encoded text |
 
 **Return Type:** *\SKien\SVGCreator\SVGGroup|null*
 
@@ -1162,6 +1190,34 @@ public SVGElement::setValue(string $strValue) : void
 [[go to top]](#svgfont)
 
 ---
+### setViewbox
+Sets the viewbox for the image.
+
+
+```php
+public SVGAttributesTrait::setViewbox(float $xMin, float $yMin, float $width, float $height) : void
+
+```
+The viewBox defines the position and dimension, in user space.
+`xMin` and `yMin` represent the top left coordinates of the viewport. `width`
+and `height` represent its dimensions.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `xMin` | **float**  |  |
+| `yMin` | **float**  |  |
+| `width` | **float**  |  |
+| `height` | **float**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox</a> 
+
+[[go to top]](#svgfont)
+
+---
 ### skewX
 Skews the element along the x axis by a degree.
 
@@ -1222,6 +1278,34 @@ If `y` is not provided, it is set to be equal to `x`.
 
 **See Also:**
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#translate">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#translate</a> 
+
+[[go to top]](#svgfont)
+
+---
+### use
+Inserts a child element by using (duplicating) the referenced element.
+
+
+```php
+public SVGElement::use(string|\SKien\SVGCreator\SVGElement $id, float|int $x, float|int $y, string $strStyleOrClass = null) : \SKien\SVGCreator\SVGElement
+
+```
+The referenced element can be either a symbol that is defined within the document
+or any other shape that can be referenced by its id.
+Any property of the referenced element can be changed.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\SVGElement**  |  |
+| `x` | **float &#124; int**  |  |
+| `y` | **float &#124; int**  |  |
+| `strStyleOrClass` | **string**  |  |
+
+**Return Type:** *\SKien\SVGCreator\SVGElement*
+
+
 
 [[go to top]](#svgfont)
 

@@ -4,8 +4,15 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGPath](./Class-SVGPath)**
 
 ---
 
-### Creates a path for drawing or to use for rendering text along.
+### This class creates SVGPath displaying blockarrows of several types.
 
+In contrast to many graphics programs, where the width and length of the
+arrowhead changes with the size and/or length of the arrow to be displayed, in
+this implementation the dimensions of the arrowhead are explicitly defined.
+The definition can be used for multiple arrows to ensure a uniform representation,
+e.g. in diagrams.
+
+![svgblockarrow](./images/SVGBlockArrow.png) 
 
 
 
@@ -88,6 +95,7 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGPath](./Class-SVGPath)**
 | [setTitle](#settitle) |Adds an optional title to the element.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
 | [setValue](#setvalue) |Sets the element value.|
+| [setViewbox](#setviewbox) |Sets the viewbox for the image.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
 | [smoothCurve](#smoothcurve) |Draws a smooth bézier curve by the given distance.|
@@ -95,6 +103,7 @@ Parent class:    **[\SKien\SVGCreator\Shapes\SVGPath](./Class-SVGPath)**
 | [smoothQuadraticCurve](#smoothquadraticcurve) |Draws a smooth quadratic bézier curve by the given distance.|
 | [smoothQuadraticCurveTo](#smoothquadraticcurveto) |Draws a smooth quadratic bézier curve to the new position.|
 | [translate](#translate) |Moves the object by x and y.|
+| [use](#use) |Inserts a child element by using (duplicating) the referenced element.|
 | [vertLine](#vertline) |Draws a vertical line from the current position by the given y distance.|
 | [vertLineTo](#vertlineto) |Draws a vertical line from the current position to the new y position.|
 
@@ -1449,6 +1458,34 @@ public SVGElement::setValue(string $strValue) : void
 [[go to top]](#svgblockarrow)
 
 ---
+### setViewbox
+Sets the viewbox for the image.
+
+
+```php
+public SVGAttributesTrait::setViewbox(float $xMin, float $yMin, float $width, float $height) : void
+
+```
+The viewBox defines the position and dimension, in user space.
+`xMin` and `yMin` represent the top left coordinates of the viewport. `width`
+and `height` represent its dimensions.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `xMin` | **float**  |  |
+| `yMin` | **float**  |  |
+| `width` | **float**  |  |
+| `height` | **float**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox</a> 
+
+[[go to top]](#svgblockarrow)
+
+---
 ### skewX
 Skews the element along the x axis by a degree.
 
@@ -1623,6 +1660,34 @@ If `y` is not provided, it is set to be equal to `x`.
 
 **See Also:**
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#translate">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#translate</a> 
+
+[[go to top]](#svgblockarrow)
+
+---
+### use
+Inserts a child element by using (duplicating) the referenced element.
+
+
+```php
+public SVGElement::use(string|\SKien\SVGCreator\SVGElement $id, float|int $x, float|int $y, string $strStyleOrClass = null) : \SKien\SVGCreator\SVGElement
+
+```
+The referenced element can be either a symbol that is defined within the document
+or any other shape that can be referenced by its id.
+Any property of the referenced element can be changed.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\SVGElement**  |  |
+| `x` | **float &#124; int**  |  |
+| `y` | **float &#124; int**  |  |
+| `strStyleOrClass` | **string**  |  |
+
+**Return Type:** *\SKien\SVGCreator\SVGElement*
+
+
 
 [[go to top]](#svgblockarrow)
 

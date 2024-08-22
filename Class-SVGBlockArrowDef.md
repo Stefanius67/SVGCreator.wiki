@@ -4,7 +4,8 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 
 ---
 
-### Base class for all SVG elements.
+### This class describes the dimensions of an arrow- and head/pike created using the
+`SVGBlockArrow` class.
 
 
 
@@ -59,9 +60,11 @@ Parent class:    **[\SKien\SVGCreator\SVGElement](./Class-SVGElement)**
 | [setTitle](#settitle) |Adds an optional title to the element.|
 | [setTransformOrigin](#settransformorigin) |Sets the origin for an item's transformations.|
 | [setValue](#setvalue) |Sets the element value.|
+| [setViewbox](#setviewbox) |Sets the viewbox for the image.|
 | [skewX](#skewx) |Skews the element along the x axis by a degree.|
 | [skewY](#skewy) |Skews the element along the y axis by a degree.|
 | [translate](#translate) |Moves the object by x and y.|
+| [use](#use) |Inserts a child element by using (duplicating) the referenced element.|
 
 ## Methods
 
@@ -72,10 +75,7 @@ Initialization of the core element properties.
 ```php
 public SVGBlockArrowDef::__construct(float $width, float $pikeWidth, float $pikeLength, string $strStyleOrClass = null)
 ```
-The `$strStyleOrClass` parameter can be used to assign either a class or a
-style to the element at creation (in most cases only one of both is needed).
-If some styles are needed in addition to a given class (or vice versa), simply
-use the `setStyle(), addStyle()` or `setClass()` methods in addition.
+
 
 **Parameters:**
 
@@ -84,7 +84,7 @@ use the `setStyle(), addStyle()` or `setClass()` methods in addition.
 | `width` | **float**  |  |
 | `pikeWidth` | **float**  |  |
 | `pikeLength` | **float**  |  |
-| `strStyleOrClass` | **string**  | Style(s) or classname |
+| `strStyleOrClass` | **string**  |  |
 
 
 [[go to top]](#svgblockarrowdef)
@@ -976,6 +976,34 @@ public SVGElement::setValue(string $strValue) : void
 [[go to top]](#svgblockarrowdef)
 
 ---
+### setViewbox
+Sets the viewbox for the image.
+
+
+```php
+public SVGAttributesTrait::setViewbox(float $xMin, float $yMin, float $width, float $height) : void
+
+```
+The viewBox defines the position and dimension, in user space.
+`xMin` and `yMin` represent the top left coordinates of the viewport. `width`
+and `height` represent its dimensions.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `xMin` | **float**  |  |
+| `yMin` | **float**  |  |
+| `width` | **float**  |  |
+| `height` | **float**  |  |
+
+
+**See Also:**
+- <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox</a> 
+
+[[go to top]](#svgblockarrowdef)
+
+---
 ### skewX
 Skews the element along the x axis by a degree.
 
@@ -1036,6 +1064,34 @@ If `y` is not provided, it is set to be equal to `x`.
 
 **See Also:**
 - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#translate">https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform#translate</a> 
+
+[[go to top]](#svgblockarrowdef)
+
+---
+### use
+Inserts a child element by using (duplicating) the referenced element.
+
+
+```php
+public SVGElement::use(string|\SKien\SVGCreator\SVGElement $id, float|int $x, float|int $y, string $strStyleOrClass = null) : \SKien\SVGCreator\SVGElement
+
+```
+The referenced element can be either a symbol that is defined within the document
+or any other shape that can be referenced by its id.
+Any property of the referenced element can be changed.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **string &#124; \SKien\SVGCreator\SVGElement**  |  |
+| `x` | **float &#124; int**  |  |
+| `y` | **float &#124; int**  |  |
+| `strStyleOrClass` | **string**  |  |
+
+**Return Type:** *\SKien\SVGCreator\SVGElement*
+
+
 
 [[go to top]](#svgblockarrowdef)
 

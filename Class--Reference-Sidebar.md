@@ -10,6 +10,7 @@
         * [SVGElement](./Class-SVGElement)
         * [SVGGroup](./Class-SVGGroup)
         * [SVGImage](./Class-SVGImage)
+        * [SVGSymbol](./Class-SVGSymbol)
       * Traits
         * [SVGAttributesTrait](./Trait-SVGAttributesTrait)
     * \SKien\SVGCreator\ExtShapes
