@@ -4,6 +4,9 @@
     <marker markerWidth="15" markerHeight="15" refX="18" refY="10" markerUnits="strokeWidth" preserveAspectRatio="none" orient="auto-start-reverse" viewBox="0 0 20 20" id="marker1" style="stroke: none; fill: context-stroke;">
       <path d="M 0 0 L 20 10 L 0 20 Z"/>
     </marker>
+    <symbol width="133.3984375" height="200" viewBox="0 -1638 1366 2048" id="symbol1" refX="100" refY="100">
+      <path d="M1038 0l-354 561l-354 -561h-312l488 741l-447 668h312l313 -498l313 498h310l-428 -668l469 -741h-310z" transform="scale(1, -1)"/>
+    </symbol>
   </defs>
   <style><![CDATA[text {fill: #070; text-anchor: middle; font-size: 48px; font-weight: 400; font-style: italic; font-family: 'Arial';}]]></style>
   <style><![CDATA[.dimlines {stroke: #070; stroke-width: 4; stroke-dasharray: 4 8;}]]></style>
@@ -82,10 +85,11 @@
   <text x="90" y="680" style="fill: #00f;">(x, y)</text>
   <line x1="100" y1="650" x2="300" y2="450" marker-end="url(#marker1)" style="stroke: #00f; stroke-width: 2;"/>
   <g transform="translate(300, 450)">
-    <g transform="scale(0.25, 0.25) translate(0, 0)">
-      <path d="M432 1181v-436h721v-228h-721v-517h-295v1409h1039v-228h-744z" transform="translate(0, 0) scale(1, -1)"/>
+    <g transform="scale(0.25, 0.25)">
+      <path d="M432 1181v-436h721v-228h-721v-517h-295v1409h1039v-228h-744z" transform="scale(1, -1)"/>
       <path d="M1171 542q0 -124 -34.5 -227t-103.5 -177.5t-172 -116t-240 -41.5q-132 0 -233 41t-169.5 115t-103.5 177.5t-35 228.5q0 121 33.5 223.5t101.5 177.5t171 117t241 42q146 0 249 -42t168.5 -116.5t96 -177t30.5 -224.5zM877 542q0 193 -63 280t-183 87q-124 0 -190 -88 t-66 -279q0 -97 17.5 -167t49.5 -115t77 -66.5t99 -21.5q62 0 110.5 21.5t81.5 66.5t50 115t17 167z" transform="translate(1251, 0) scale(1, -1)"/>
       <path d="M596 -434q-107 0 -188.5 21.5t-139 60t-92 92t-47.5 117.5l281 33q15 -65 64.5 -102t129.5 -37q50 0 91.5 14t71 47.5t46 88.5t16.5 136v57t1 53q1 28 1 54h-2q-49 -105 -137.5 -152t-210.5 -47q-103 0 -177.5 40.5t-123.5 113t-72.5 173t-23.5 221.5q0 125 25 226.5 t76.5 174.5t130 112.5t186.5 39.5t193.5 -46t133.5 -149h5q0 21 1.5 48.5t3.5 53t4.5 45.5t4.5 27h266q-2 -36 -4 -101t-2 -149v-799q0 -118 -34 -205.5t-99.5 -145.5t-161 -87t-217.5 -29zM831 556q0 102 -20 170t-52 109t-73.5 58t-83.5 17q-54 0 -95.5 -21t-70.5 -65 t-44 -112t-15 -162q0 -175 56 -264t167 -89q42 0 83.5 16.5t74.5 58t53 110.5t20 174z" transform="translate(2502, 0) scale(1, -1)"/>
     </g>
   </g>
+  <use href="#symbol1" x="1550" y="200" style="fill: #f00;"/>
 </svg>
